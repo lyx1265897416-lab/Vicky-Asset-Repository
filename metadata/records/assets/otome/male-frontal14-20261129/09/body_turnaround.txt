@@ -1,0 +1,22 @@
+﻿黑色碎发·全黑衬衫 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. warm sepia semi-realistic painted character art. tousled short near-black hair, warm tawny complexion, black collared shirt and black tie. Full length front, side and rear, same outfit, aligned feet and crown, natural adult proportions in this illustrative style. black tailored trousers with belt and black dress shoes. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 09 · male-frontal14-20261129
+
+原始生成提示词：
+Produce from scratch a landscape character turnaround, same adult man as supplied, entire full body front / true right-facing profile / back. First reference is the NEWLY CREATED authoritative body and outfit; second is the face. Use exclusively their style, wardrobe and identity. Render a fresh sheet with the three same-size figures completely visible, level head and feet, distinct front side rear silhouettes. In each view repeat exact naturally proportioned body of the first reference including normal size head, legs and shoulders, 7.4 heads incl hair from crown to sole. Original art style: warm sepia semi-realistic painted character art. Keep coherent colors, refined anatomy and original face. Plain white backdrop, even frontal diffuse light, no props, no illustration labels, no extra panels.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/09-body_turnaround.json
+imports/male-frontal14-20261129/visual-review.json

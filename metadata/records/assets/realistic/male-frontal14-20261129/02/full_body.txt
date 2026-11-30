@@ -1,0 +1,22 @@
+﻿栗棕中分·羊羔毛领 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. realistic studio photography. chestnut curtain waves, hazel eyes, brown shearling collar jacket and white tee. Full-length straight front studio model portrait, full crown to shoes, tall long-legged 8–9 head proportions. straight indigo jeans, dark brown boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 02 · male-frontal14-20261129
+
+原始生成提示词：
+Edit image 1 as a silhouette-locked fashion plate. It is a precisely scaled template: fill its head, shoulders, arms and legs with the individual in image 2. End result is one beautiful portrait in the exact medium of image 2: realistic studio photography. Frame and body proportions dictated by FIRST image, facial features, hair and upper costume dictated by SECOND. CRITICAL keep the small outlined head at the EXACT existing size within the first image. Entire hair top to chin must fit inside the outlined head. 1024x1536: hair top at y=35, chin exactly at y=207, shoe soles at y=1490. Do not enlarge the head to show detail. Aim 8.5 heads tall INCLUDING hair, visibly long legs. Shoulders extend wider than head, realistic fashion model anatomy, a tall, healthy adult physique. Create tailored body, accurately rendered hands. Subject chestnut curtain waves, hazel eyes, brown shearling collar jacket and white tee. Wear straight indigo jeans, dark brown boots. Preserve original face, hairstyle and artistic style. Level camera, front-facing with balanced weight, straight neck and shoulders, calm direct gaze, uncropped, arms at sides. Same pure white ground, even broad frontal soft light. All visible pixels in the figure finished in original medium, no mannequin lines, no guide, letters, marks or labels.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/02-full_body.json
+imports/male-frontal14-20261129/visual-review.json

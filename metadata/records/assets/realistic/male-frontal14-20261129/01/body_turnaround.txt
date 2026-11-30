@@ -1,0 +1,22 @@
+﻿灰棕波纹·棕皮夹克 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. realistic studio photography. ash brown airy waves, grey green eyes, brown leather jacket, ivory tee. Full length front, side and rear, same outfit, aligned feet and crown, 8–9 heads tall. dark washed straight jeans, brown boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 01 · male-frontal14-20261129
+
+原始生成提示词：
+Local proportional edit to the first reference sheet; preserve exactly the three upright front, side and back views, photographic or illustrative native style, costume, colors, lighting, white background, height and width. Use second reference for correct human proportions. In ALL THREE figures reduce entire head including hair width and height by 7%, around the center of upper neck. Smaller heads to match reference 2 precisely. Head height including hair should be 114 px within a 1024 px tall turnaround, total standing figure 973 px. Keep original adult male likeness and head shape. Long lean tall model. Professional finished landscape turnaround, identical crown and sole alignment, no text.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/01-body_turnaround.json
+imports/male-frontal14-20261129/visual-review.json

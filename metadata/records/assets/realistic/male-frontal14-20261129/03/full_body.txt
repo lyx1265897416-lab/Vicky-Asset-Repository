@@ -1,0 +1,22 @@
+﻿深棕后梳·米色衬衫 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. realistic studio photography. dark swept brown hair, loose forelock, green eyes, leather jacket and ivory shirt. Full-length straight front studio model portrait, full crown to shoes, tall long-legged 8–9 head proportions. charcoal tailored trousers and brown leather oxfords. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 03 · male-frontal14-20261129
+
+原始生成提示词：
+Make a very specific localized proportion edit to first image. Portrait 2 gives identity details only. Maintain original image size, shoe baseline, full body width, shoulders, clothing, face identity and rendering style exactly. Change just the entire HEAD INCLUDING HAIR as one unit, anchored to the neck: scale its width and height DOWN by 9 percent (current top-of-hair to chin is 188 pixels; corrected size should be 171 pixels). Redraw neck junction subtly and fill background. Give the impression of a tall adult runway model with anatomically elegant 8.5 head units including hair volume, same natural facial features. Image remains a clean centered level front full-length view, even front light, pure white.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/03-full_body.json
+imports/male-frontal14-20261129/visual-review.json

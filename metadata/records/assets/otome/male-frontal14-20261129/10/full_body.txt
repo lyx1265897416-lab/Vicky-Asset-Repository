@@ -1,0 +1,22 @@
+﻿金发蓝眼·沙色衬衫 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. golden toned painterly digital rendering. wavy golden blonde hair, bright blue eyes, loose sand beige open-collar shirt. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. white high-waisted straight trousers and brown loafers. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 10 · male-frontal14-20261129
+
+原始生成提示词：
+Create an entirely new full-length standalone original character portrait from a blank canvas. The supplied headshot is the reference for likeness, original hair, costume, artistic medium and individual palette. Invent the full figure freshly, from crown to soles. golden semi-realistic painterly adult, easy upright stance and naturally long legs. Reproduce golden toned painterly digital rendering. Preserve exact wavy golden blonde hair, bright blue eyes, loose sand beige open-collar shirt; complete the outfit with white high-waisted straight trousers and brown loafers. Proportions: a handsome, naturally tall adult from this exact genre with balanced limbs and a fuller normal-sized head, composed at roughly 7.7 heads tall including hair (crown to chin occupies about 13% of standing height). Moderate natural lengths of femur, shin and neck. Relaxed upright stance, shoulders and hips square, both arms at sides. Proportion the clothes to the new body. Vertical 2:3 centered full-length character design on clean white, consistent neutral diffuse frontal light, viewer at level with no foreshortening, full hairstyle and footwear plus clean margin. Entire work must retain the same illustrative medium, linework, shading system and material rendering as the headshot. No labels or props. Draw the complete figure fresh, no image stretching or rescaling. NEW INDEPENDENT DRAWING: emphasize visually smaller head and slightly longer legs. For 1536 tall output, fill a height of 1435 pixels; hair top at y=55 and chin at y=242, shoes at y=1490. Keep head about 187 pixels tall including hair. Stable adult body and natural shoulders. Fresh design from this headshot alone.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/10-full_body.json
+imports/male-frontal14-20261129/visual-review.json

@@ -1,0 +1,22 @@
+﻿蜜棕后梳·金棕马甲 · 正面平视 · 均匀正面光
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. luminous stylized softly painted digital illustration. honey brown tousled swept hair, amber eyes, copper waistcoat, white shirt, gold satin tie. Eye-level, straight frontal head and shoulders, complete hair visible, neutral expression. Smooth even frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 08 · male-frontal14-20261129
+
+原始生成提示词：
+Relight this exact portrait for a matched lineup of evenly lit identification photos. MAIN CHANGE: make the light utterly uniform, soft, diffuse from straight ahead at lens/eye height, neutral daylight white balance (D55); uniform white background, clear gently bright midtones and low contrast in the lit skin. Both halves of the face, both eyes, both cheeks, nose and forehead receive identical brightness; shadowless diffuse frontal fill reaching into hairline, eye sockets, under nose, chin and neck. Remove obvious directional shadows, oblique illumination, backlight, rim light, window stripes, warm/cool split, specular highlights and cinematic contrast. Preserve intrinsic skin complexion and natural local colors (black hair stays black). For drawn figures, keep the linework, original rendering medium, shape language, characteristic color fills and material details, but represent volumes with minimal soft toning, never directional drawn shadows or glossy white rim streaks. Keep the SAME individual, outfit, hair silhouette, eye shape, face structure, calm neutral expression, centered strictly full frontal head, level gaze, upright shoulders, and current ID portrait framing with complete hairstyle visible. Do not turn illustrations into photographs or vice versa. A single clean tall portrait.
+
+生成依据：
+imports/male-frontal14-20261129/front-prompts.json
+imports/male-frontal14-20261129/visual-review.json

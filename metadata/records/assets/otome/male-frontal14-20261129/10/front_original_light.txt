@@ -1,0 +1,22 @@
+﻿金发蓝眼·沙色衬衫 · 正面平视 · 原版光影
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. golden toned painterly digital rendering. wavy golden blonde hair, bright blue eyes, loose sand beige open-collar shirt. Eye-level, straight frontal head and shoulders, complete hair visible, neutral expression. Original portrait tonal modelling and lighting. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 10 · male-frontal14-20261129
+
+原始生成提示词：
+Edit the attached single character into a straight-on eye-level identification portrait, matching the reference's own exact artistic medium and individual likeness. Golden chiaroscuro semi-realistic painting with soft sculpted skin, bright blue eyes, honey blond swept hair, open beige shirt, amber lit strands. Look straight ahead. Precisely preserve face proportions, hairstyle, hair color, material rendering, line quality, complexion and costume. Rotate face AND shoulders to square front. Chin level, head vertical, eyes at equal heights looking directly at viewer. Calm expression at rest, relaxed brows and closed neutral lips. Vertical 3:4 ID head-and-shoulders composition, centered, upper chest and collar visible, whole crown and all side hair comfortably inside frame with clear margins. Reconstruct cropped crown. Seamless plain white or near-white background, retain distinctive original shading and tonal palette on character. No hands, furniture, props, text, signature, border, grid or watermark. One individual portrait.
+
+生成依据：
+imports/male-frontal14-20261129/front-prompts.json
+imports/male-frontal14-20261129/visual-review.json

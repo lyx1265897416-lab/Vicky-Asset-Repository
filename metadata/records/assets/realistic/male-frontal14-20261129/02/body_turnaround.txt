@@ -1,0 +1,22 @@
+﻿栗棕中分·羊羔毛领 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. realistic studio photography. chestnut curtain waves, hazel eyes, brown shearling collar jacket and white tee. Full length front, side and rear, same outfit, aligned feet and crown, 8–9 heads tall. straight indigo jeans, dark brown boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 02 · male-frontal14-20261129
+
+原始生成提示词：
+Vicky character reference library, same adult male as supplied portrait. Preserve exact individuality, apparent age, hair silhouette, costume and rendering technique (realistic studio photography), match original brushwork, edges, stylization and palette. Appearance: chestnut curtain waves, hazel eyes, brown shearling collar jacket and white tee. Create a THREE-VIEW full-length turnaround sheet of the same person in the first input full-body image. Second input is the approved face identity. Left: front; center: exact 90-degree side profile facing image-right; right: exact back facing away. Keep first input's exact outfit, footwear, build, leg-to-torso ratio, leg thickness, height and head-to-body scale identical across all views. Entire hair and footwear visible with generous margins, all three shoes aligned on one baseline, same crown height. Neutral stance, arms relaxed at sides, empty hands. Neutral face and eye-level perspective, no leaning or posing. Landscape native 1536x1024, pure white seamless studio and subtle foot contact shadows. Exactly three figures of ONE identity, no text or labels. Maintain the exact tall balanced natural long-leg proportions and healthy shoulder-to-head ratio of the full-body reference; no shortened legs in any view. Very important: 8.5 head units from anatomical crown to soles, natural head size. Long legs, compact torso, strong model shoulders, graceful tall runway build. Crotch at half figure height, knees around 70 percent from crown, thigh and shin lengths balanced. Feet flat, camera level, no foreshortening. Complete the outfit with straight indigo jeans, dark brown boots. Broad diffuse frontal fill, balanced brightness across face, neutral white seamless field, no backlight or hard directional shading. Do not transfer facial identity from other people. Preserve the medium of the supplied illustration or photo exactly. No labels or typography. The first image is a measured 8–9-head male model. Exact front silhouette reproduction on left, rotate it at identical scale for side and back in the middle and right. Target head (including hair through chin) 11.7% of figure height. Preserve distinct face, materials, hem and shoes, on one horizontal baseline.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/02-body_turnaround.json
+imports/male-frontal14-20261129/visual-review.json

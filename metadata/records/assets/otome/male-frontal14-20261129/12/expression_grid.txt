@@ -1,0 +1,22 @@
+﻿墨色背头·黑白线绘 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. strict flat 2D monochrome manhwa line art with cool grey cel shading. black swept hair with silver graphic highlights and long forelock, narrow pale eyes, black overcoat suit shirt and tie. Nine expressions in a 3 by 3 aligned frontal grid. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 12 · male-frontal14-20261129
+
+原始生成提示词：
+Vicky character reference library, same adult male as supplied portrait. Preserve exact individuality, apparent age, hair silhouette, costume and rendering technique (strict flat 2D monochrome manhwa line art with cool grey cel shading), match original brushwork, edges, stylization and palette. Appearance: black swept hair with silver graphic highlights and long forelock, narrow pale eyes, black overcoat suit shirt and tie. Create a 3x3 NINE-PANEL head-and-shoulder expression reference sheet of exactly the SAME character. Every cell same head scale, front-facing eye-level, upright centered head, same hair, clothes, accessories and lighting. Nine distinct natural expressions in reading order: neutral at rest; gentle closed-mouth smile; joyful open-mouth laugh; restrained anger with tense brow; quiet sadness; surprised with naturally widened eyes; worried concern; subtle disgust; playful SINGLE-EYE wink with slight smile. Facial muscles change while identity stays fixed, avoid grotesque overacting or giant eyes. Include full hair and neck in every cell, consistent white gutters, pure white background. Square native 1536x1536 image. No text, no labels, exactly nine cells.  Broad diffuse frontal fill, balanced brightness across face, neutral white seamless field, no backlight or hard directional shading. Do not transfer facial identity from other people. Preserve the medium of the supplied illustration or photo exactly. No labels or typography.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/12-expression_grid.json
+imports/male-frontal14-20261129/visual-review.json

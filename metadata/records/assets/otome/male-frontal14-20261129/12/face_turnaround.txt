@@ -1,0 +1,22 @@
+﻿墨色背头·黑白线绘 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. strict flat 2D monochrome manhwa line art with cool grey cel shading. black swept hair with silver graphic highlights and long forelock, narrow pale eyes, black overcoat suit shirt and tie. Three head views, front, profile and back. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 12 · male-frontal14-20261129
+
+原始生成提示词：
+Vicky character reference library, same adult male as supplied portrait. Preserve exact individuality, apparent age, hair silhouette, costume and rendering technique (strict flat 2D monochrome manhwa line art with cool grey cel shading), match original brushwork, edges, stylization and palette. Appearance: black swept hair with silver graphic highlights and long forelock, narrow pale eyes, black overcoat suit shirt and tie. Create a horizontal THREE-PANEL HEAD-AND-SHOULDER turnaround portrait sheet. Left: exact straight-on front face, middle: exact 90-degree side profile facing image-right, right: exact rear head/back of shoulders looking away, NO face visible in rear. SAME head at identical scale with aligned crown and chin heights and ample margins in all three evenly spaced panels. Show entire hair, ears where unobstructed, neck and clothing collar. Neutral expression in front/profile, eye-level camera. White background, landscape 3:2, native 1536x1024. No extra views, labels or borders.  Broad diffuse frontal fill, balanced brightness across face, neutral white seamless field, no backlight or hard directional shading. Do not transfer facial identity from other people. Preserve the medium of the supplied illustration or photo exactly. No labels or typography.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/12-face_turnaround.json
+imports/male-frontal14-20261129/visual-review.json

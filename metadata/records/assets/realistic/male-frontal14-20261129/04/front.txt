@@ -1,0 +1,22 @@
+﻿烟灰中分·银链 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. realistic studio photography. ashy dark hair parted with long wisps, grey green eyes, brown leather jacket white tee and fine silver chain. Eye-level, straight frontal head and shoulders, complete hair visible, neutral expression. Smooth even frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 04 · male-frontal14-20261129
+
+原始生成提示词：
+Create one individual high-resolution photorealistic neutral studio ID portrait of this specific adult male reference. Preserve the individual facial structure, proportions, eye color, hairline, haircut, clothing collar and photographic realism. Cool taupe brown, soft brushed-back center part with elongated fine strands framing brows and temples. Light grey-green eyes, white tee, leather collar and fine chain. Strict straight frontal orthogonal view, camera exactly eye level, head upright without roll pitch or yaw, chin level, gaze straight ahead, both eyes at same height, shoulders square and level. Neutral expression at rest, lips gently closed with level relaxed corners, relaxed brows, no smirk, no smile. Reconstruct full uncropped hairstyle including crown, side silhouette and nape, maintaining natural asymmetric locks. Vertical 3:4 head-and-shoulders passport-photo framing, white margin above crown ~8%, generous lateral clearance, bottom at upper chest. Clean white seamless studio background, diffuse even light, natural skin and crisp strand detail. One portrait only, edge to edge photo without text, watermarks, screenshot borders, UI elements or adjacent people.
+
+生成依据：
+imports/male-frontal14-20261129/front-prompts.json
+imports/male-frontal14-20261129/visual-review.json

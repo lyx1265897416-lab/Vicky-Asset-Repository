@@ -1,0 +1,22 @@
+﻿蜂蜜金卷·黑色西装 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. soft ethereal otome illustration. fluffy honey blonde curtain waves, dark eyes, black blazer over black crew tee and silver chain. Full length front, side and rear, same outfit, aligned feet and crown, natural adult proportions in this illustrative style. matching black trousers, black loafers. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视14人 · 11 · male-frontal14-20261129
+
+原始生成提示词：
+Draw a NEW head-to-toe 3-view character reference sheet for exactly this adult man in his original soft otome illustration style, in this black suit and crewneck. Use the completed full-length image as exact construction model and headshot as likeness reference. Copy this person's exact ordinary build and head-to-shoulder scale, natural compact legs. Front left / exact side profile center / back right. On a 1536×1024 white field, crowns on y=30, chin on y=159 (full hair to chin 129px); soles y=997. Thus a human standing 7.5 head-lengths tall including hair. This is essential. Relaxed vertical stance facing level, generous gutters, no text, no margin guides. Even gentle front lighting. Three whole figures same height and exact garments, heads and shoes uncropped.
+
+生成依据：
+imports/male-frontal14-20261129/receipts/11-body_turnaround.json
+imports/male-frontal14-20261129/visual-review.json
