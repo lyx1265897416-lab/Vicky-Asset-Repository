@@ -1,22 +1,22 @@
 ﻿深棕后梳·米色衬衫 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-29
+生成日期：2026-11-30
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：981 × 1604
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-29
+提示词整理日期：2026-11-30
 
 文生图提示词：
-One adult male. realistic studio photography. dark swept brown hair, loose forelock, green eyes, leather jacket and ivory shirt. Full-length straight front studio model portrait, full crown to shoes, tall long-legged 8–9 head proportions. charcoal tailored trousers and brown leather oxfords. Crisp facial and hair detail made in the original medium. White background.
+One adult male. realistic studio photography. dark swept brown hair, loose forelock, green eyes, leather jacket and ivory shirt. Full-length straight front studio model portrait, full crown to shoes, tall long-legged approximately 7.0 head lengths from hair crown to sole. charcoal tailored trousers and brown leather oxfords. Crisp facial and hair detail made in the original medium. White background.
 
-独立外观描述与实际图生图提示词分别保存。
+依据高清正视母版重画。三视图正面为同版全身图的原像素。
 
 
 来源：男角正视14人 · 03 · male-frontal14-20261129
 
 原始生成提示词：
-Make a very specific localized proportion edit to first image. Portrait 2 gives identity details only. Maintain original image size, shoe baseline, full body width, shoulders, clothing, face identity and rendering style exactly. Change just the entire HEAD INCLUDING HAIR as one unit, anchored to the neck: scale its width and height DOWN by 9 percent (current top-of-hair to chin is 188 pixels; corrected size should be 171 pixels). Redraw neck junction subtly and fill background. Give the impression of a tall adult runway model with anatomically elegant 8.5 head units including hair volume, same natural facial features. Image remains a clean centered level front full-length view, even front light, pure white.
+Create one photoreal full-body studio casting portrait. Reference ONE is a precise pose, proportion and framing template only. Match its relaxed symmetrical posture, human shoulder width, leg thickness and the relative heights of the head, hips, knees, shoes. Approximately 7.2 heads tall including hair. The figure must feel naturally tall, not stretched as in reference 3. The ACTOR is reference TWO, reproduce his exact face, hair and eye color, nose, eyes, eyebrows, hair strands, eye-level neutral expression and proper adult age. His actual outfit and colors are from image THREE: smooth deep brown zip jacket, tucked-in cream button-up shirt over light tee, brown belt, charcoal slacks, brown dress shoes. Entire body straight FRONT, face dead straight on, both shoes and complete hairstyle in frame. Small margins, faithful natural skin microdetail, keep eye highlights and lashes in focus at full-body scale, maximum native PNG quality, clean white studio, even frontal illumination. Single person, vertical frame, no text.
 
 生成依据：
 imports/male-frontal14-20261129/receipts/03-full_body.json
-imports/male-frontal14-20261129/visual-review.json
+imports/male-frontal14-20261129/05-balanced-proportion/final-measure.json

@@ -1,22 +1,26 @@
 ﻿墨黑后梳·蓝灰眼 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-29
+生成日期：2026-11-30
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：2010 × 1640
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-29
+提示词整理日期：2026-11-30
 
 文生图提示词：
-One adult male. cool realistic editorial photography. jet black swept back hair with a side tendril, blue grey eyes, solid black tie, white shirt, black suit. Full length front, side and rear, same outfit, aligned feet and crown, 8–9 heads tall. matching black tailored suit trousers and formal black oxfords. Crisp facial and hair detail made in the original medium. White background.
+One adult male. cool realistic editorial photography. jet black swept back hair with a side tendril, blue grey eyes, solid black tie, white shirt, black suit. Full length front, side and rear, same outfit, aligned feet and crown, approximately 7.2 head lengths from hair crown to sole. matching black tailored suit trousers and formal black oxfords. Crisp facial and hair detail made in the original medium. White background.
 
-独立外观描述与实际图生图提示词分别保存。
+依据高清正视母版重画。三视图正面为同版全身图的原像素。
 
 
 来源：男角正视14人 · 05 · male-frontal14-20261129
 
 原始生成提示词：
-Local proportional edit to the first reference sheet; preserve exactly the three upright front, side and back views, photographic or illustrative native style, costume, colors, lighting, white background, height and width. Use second reference for correct human proportions. In ALL THREE figures reduce entire head including hair width and height by 7%, around the center of upper neck. Smaller heads to match reference 2 precisely. Head height including hair should be 115 px within a 1024 px tall turnaround, total standing figure 980 px. Keep original adult male likeness and head shape. Long lean tall model. Professional finished landscape turnaround, identical crown and sole alignment, no text.
+Use reference ONE as a precisely proportioned character layout. Redraw as a pristine high-resolution, full-length studio character photograph of this man; match reference TWO for crystal-clear accurate face. Preserve reference ONE's normalized anatomical landmarks EXACTLY: hairstyle crown to chin occupies 13 percent of the whole standing height; top of head around 2%, chin around 15%, crotch around 50%, knee 73%, sole 99%. Long, elegant thighs AND shins with healthy adult thickness, broad balanced shoulders, proportional hands. Neutral level gaze, perfectly frontal neutral standing position, even white studio light, black two-button tailored suit black tie white shirt black lace-up dress shoes. Preserve full hair and both complete shoes. Every visible facial detail optically in focus in the full-body frame: eyelashes, blue-gray irises with natural catchlights, edges of eyebrows, lips, nose, individual swept-back black hair strands, realistic skin texture. Strong facial fidelity at native pixels. No blur/no skin smoothing. Maximum native resolution portrait vertical, no writing. Only one person.
+
+Single head-to-toe true LEFT-FACING 90-degree side profile, one shoulder and shoe behind the other, nose pointing left of precisely the adult man from reference 1 in the exact same suit/white shirt and tie, black shoes, distinctive swept-back black hair; reference 2 supplies face/hair identity. This is a matching turnaround panel: reproduce same full head-to-sole proportions, 7.4 heads tall, normal length limbs, waist, jacket hem, hands, knees, head level, same upright posture. Entire figure full-length on white studio cyclorama, flat even diffuse frontal studio light. Use matching scale/framing with small breathing room. Photoreal crisp native fine detail including hair, face in profile when visible, individual strands and tailoring seams. One large vertical portrait, single view, no labels or divider lines.
+
+Single head-to-toe true 180-degree BACK view, back of head and suit only, both heels visible of precisely the adult man from reference 1 in the exact same suit/white shirt and tie, black shoes, distinctive swept-back black hair; reference 2 supplies face/hair identity. This is a matching turnaround panel: reproduce same full head-to-sole proportions, 7.4 heads tall, normal length limbs, waist, jacket hem, hands, knees, head level, same upright posture. Entire figure full-length on white studio cyclorama, flat even diffuse frontal studio light. Use matching scale/framing with small breathing room. Photoreal crisp native fine detail including hair, face in profile when visible, individual strands and tailoring seams. One large vertical portrait, single view, no labels or divider lines.
 
 生成依据：
 imports/male-frontal14-20261129/receipts/05-body_turnaround.json
-imports/male-frontal14-20261129/visual-review.json
+imports/male-frontal14-20261129/05-balanced-proportion/final-measure.json
