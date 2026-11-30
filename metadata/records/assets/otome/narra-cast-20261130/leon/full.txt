@@ -1,0 +1,21 @@
+﻿Narra 定妆 · 《一票否决》Leon Ravensel · 全身定妆
+生图模型：Seedream v5.5 Edit
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 2730
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+乙游 3D 半写实 CG 单人全身定妆。《一票否决》Leon Ravensel，33 · 男主，代理 CEO。深棕中分短发、灰绿眼，黑色双排扣西装搭深灰敞领衬衫，左腕钢表。 浅灰色摄影棚背景，保留定妆稿中的五官、发型和服装。
+
+依据选中的制作原稿整理的外观描述。
+
+
+来源：Narra 定妆 · 《一票否决》 · Leon Ravensel
+
+原始生成提示词：
+ART STYLE: high-end otome game key visual CG render, semi-realistic 3D, luminous porcelain skin, finely rendered hair strands, clear bright lighting, exactly the rendering of the reference images. Reference images: image 1 = Leon, the approved chest-up render (THIS is his face and hair — match exactly); image 2 = the client's face reference for Leon; image 3 = his previous full-body costume (outfit and proportions only, ignore its face). FULL-BODY costume reference of Leon: exactly the face from image 1 (long narrow face, high cheekbones, sharp V jaw, straight dark brows, deep-set grey-green eyes, dark-brown messy layered hair with a center-parted fringe falling between the eyes). Costume: black double-breasted suit with sharp shoulders, dark-grey shirt with the top button open, no tie, no pocket square, old plain steel watch on the left wrist, black oxford shoes. Standing, three-quarter to camera, head to shoes fully in frame, eyes toward the lens, hands relaxed. Background: clean light pearl-grey studio. Only Leon. ABSOLUTELY NO readable text anywhere: no letters, no numbers, no words, no logos, no brand marks, no signage, no watermark — any screen, paper, label or dial shows only blurred abstract marks. Anatomically correct hands with exactly five fingers when hands are visible; natural poses. Everyone fully clothed. No blood, no wounds, no gore. All people are clearly adults.
+
+生成依据：
+imports/narra-cast-20261130/source-records.json
