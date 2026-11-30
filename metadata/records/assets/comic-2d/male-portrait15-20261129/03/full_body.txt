@@ -1,22 +1,21 @@
 ﻿雾黑卷发·松领西装 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-29
+生成日期：2026-11-30
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-11-29
 
 文生图提示词：
-One adult male. original 2D painted manhwa linework. tousled charcoal hair, muted hazel eyes, charcoal suit, loose black tie, white shirt; compact neck and balanced head to shoulders as revised. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. matching charcoal suit trousers, plain black leather oxfords. Crisp facial and hair detail made in the original medium. White background.
+One adult male. original 2D painted manhwa linework. tousled charcoal hair, muted hazel eyes, charcoal suit, loose black tie, white shirt; compact neck and balanced head to shoulders as revised. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. matching charcoal suit trousers, plain black leather oxfords. Crisp facial and hair detail made in the original medium. White background. Slightly reduce the entire head and hair in proportion to the existing shoulders, with the same face and natural neck. Keep original style and use even frontal lighting.
 
-独立外观描述与实际图生图提示词分别保存。
+使用本次比例修订后的全身造型。
 
 
 来源：男角正视15人 · 03 · male-portrait15-20261129
 
 原始生成提示词：
-Newly draw the same full body front-facing character, reference one for the complete outfit and physique and reference two for the face/hairstyle. Make both legs visibly longer, his stature slightly taller and the silhouette balanced: lengthen both femur and tibia by about 10 percent, retain thigh and calf substance and normal knee width, same natural head and neck, target approximately 7.5 head heights. Keep a natural adult model build, not lanky, no giant feet. Face centered, symmetrical front standing pose, clean white ground and frontal soft light. Show all hair and shoes, some clear white space. Precisely preserve his individual art style and outfit. Charcoal suit, loose dark tie, white shirt, belt and black lace-up oxfords. Tousled black waves and corrected short neck head/shoulders balance. Retain his muted elegant manhwa colors.
+Slightly reduce the entire head and hair in proportion to the existing shoulders, with the same face and natural neck. Keep original style and use even frontal lighting.
 
 生成依据：
 imports/male-portrait15-20261129/receipts/03-full_body.json
-imports/male-portrait15-20261129/visual-review.json
