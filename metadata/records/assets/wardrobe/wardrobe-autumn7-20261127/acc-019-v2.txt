@@ -1,0 +1,22 @@
+﻿秋冬7图 · 018/019 · 黑色菱格双柄梯形手提包 · 独立配饰
+生图模型：内置 ImageGen（具体模型版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-27
+
+文生图提示词：
+Photorealistic wardrobe product photograph. Pure white seamless background and soft neutral studio lighting. No person, skin, body parts, visible mannequin or stand. Entire objects visible, faithful texture. 黑色菱格双柄梯形手提包。仅此单件配饰，成对耳饰或手套作为一组，无其他物品。
+
+依据用户附件制作白底无人商品图；原附件仅作参考。遮挡处、微小首饰和未展示结构采用保守补全，不代表品牌或精确商品鉴定。参考图中的文字与品牌标志不作为商品身份依据。
+
+
+来源：秋冬7图 · 图4 r1c2 / 图4 r1c3
+
+原始生成提示词：
+Generate ONE isolated accessory product photo. ONLY OBJECT: 黑色菱格双柄梯形手提包. The attached reference collage has 2 rows and 4 columns. Extract ONLY this accessory from row 1, column 2 counted from top left. Ignore the person's entire outfit. Enlarge the accessory to fill 70% of the image, with complete handles/straps if present. Preserve this accessory's color, material and shape. Pure white square canvas, photorealistic neutral studio lighting. NO clothing, outfits, shoes, people, mannequin, limbs, skin, text, logos, or other accessories. One matching pair only if named earrings. No added decorative chains on glasses, belts or hats. The output must contain ONLY 黑色菱格双柄梯形手提包 and white space.
+
+生成依据：
+imports/wardrobe-autumn7-20261127/events/acc-019-v2.json
+imports/wardrobe-autumn7-20261127/sources.json
