@@ -1,0 +1,22 @@
+﻿雾黑卷发·松领西装 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. tousled charcoal hair, muted hazel eyes, charcoal suit, loose black tie, white shirt; compact neck and balanced head to shoulders as revised. Frontal head-and-shoulders at eye level, neutral expression, complete hairstyle with light margins, even diffuse frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 03 · male-portrait15-20261129
+
+原始生成提示词：
+Regenerate this specific character with corrected neck anatomy and improved head-to-shoulder proportions. Noticeably SHORTER compact neck: reduce chin-to-shirt opening distance roughly one third to one half. Raise the collar, loosely knotted tie and shoulder line as a unit without a shrug. Lower the head onto the neck naturally; gently enlarge the whole face with respect to the torso by about 6%, retain his age and original jaw, eyes, nose, mouth and hair volume. Avoid long swan neck. Keep normal relaxed shoulder slopes. Exact original polished painted 2D manhwa, tousled charcoal wavy hair, neutral closed lips and direct eye-level gaze, suit white shirt loose black tie. Vertical 3:4 head-and-shoulders ID portrait. Whole hair silhouette with clear white margin, white background and even soft front lighting. Make the change anatomical rather than merely zooming or cropping.
+
+生成依据：
+imports/male-portrait15-20261129/front-prompts.json
+imports/male-portrait15-20261129/visual-review.json

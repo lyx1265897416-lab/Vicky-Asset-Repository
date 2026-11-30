@@ -1,0 +1,22 @@
+﻿香槟金发·眼下痣 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. champagne-blond feathered wisps, small mole under outer eye viewer right, open white shirt and black jacket. Frontal head-and-shoulders at eye level, neutral expression, complete hairstyle with light margins, even diffuse frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 08 · male-portrait15-20261129
+
+原始生成提示词：
+Create ONE finished portrait of this exact adult male character from the supplied reference. Faithfully translate face to a perfectly straight-on, eye-level ID-photo head and shoulders portrait. Vertical 3:4 canvas, blank paper-white background. Crop at upper chest, neutral upright position, shoulders square and level, nose and chin aligned on centerline, pupils looking straight at viewer. Relaxed expressionless face, lips naturally closed, level mouth corners. Full hairstyle a priority: reconstruct cropped crown from the haircut, leave 8 percent blank breathing room above highest strand and generous margins on both sides. Retain hair color, hair asymmetry, face shape, identifying marks, garment and original specific drawing/rendering technique. Soft neutral frontal light, equal illumination of both cheeks, consistent bright exposure with only gentle local modeling. No hard shadow, side light, rim light or backlight. Hands out of frame. Clean single portrait, no panels, no lettering. Details: champagne blond layered side-parted hair with wisps framing eyes and longer nape, small mole below outer eye at viewer right, white open shirt black jacket. Preserve elegant painted manhwa.
+
+生成依据：
+imports/male-portrait15-20261129/front-prompts.json
+imports/male-portrait15-20261129/visual-review.json

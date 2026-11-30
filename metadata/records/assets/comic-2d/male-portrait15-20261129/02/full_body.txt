@@ -1,0 +1,22 @@
+﻿蓝眸墨发·橄榄绿衬衣 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. blue eyes, glossy black curtain hair, stud, olive overshirt and black tee. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. dark graphite straight jeans and charcoal low-top sneakers. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 02 · male-portrait15-20261129
+
+原始生成提示词：
+Redraw the man in the first image with subtly taller adult proportions and clearly longer legs as requested. Second reference is approved facial identity. Increase inseam and leg length approximately 10–12% spread over thigh and shin, slightly raise crotch and waist in frame, keeping the torso normal, arms relaxed, shoes actual size, head and face same shape, about 7.4 heads tall overall. Neutral full-length frontal stance, complete hair and soles inside white frame with margin. Preserve exact olive open overshirt rolled cuffs, black tee, faded charcoal straight denim and black low-top sneakers with pale laces/soles. Maintain crisp original Korean 2D manhwa style, blue eyes, black center-parted hair, neutral expression and diffuse bright frontal studio illumination. One finished full-body portrait in portrait 2:3.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/02-full_body.json
+imports/male-portrait15-20261129/visual-review.json

@@ -1,0 +1,22 @@
+﻿墨黑背头·白袋巾 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. black swept back hair, gray green eyes, black suit, neat tie and white pocket square. Six head views in a 3 by 2 grid, front, three-quarter pair, profile pair and back. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 04 · male-portrait15-20261129
+
+原始生成提示词：
+Landscape contact sheet of exactly SIX head-and-shoulder portraits in THREE columns by TWO rows. Top row front, three-quarter left, three-quarter right. Bottom row left profile, direct rear hair/back of head no face, right profile. Every portrait has centered head, same scale and a margin around entire hair. No labels. Character identity, hairstyle, face proportions, markings, original palette and exact medium locked to attached portrait. black swept back hair, gray green eyes, black suit, neat tie and white pocket square. original 2D painted manhwa linework. White seamless background, uniform bright soft frontal illumination. Polished sharp image matching the reference, maintain original asymmetric hair and tattoo placement as head rotates. No words, logos or graphic panels. 
+
+生成依据：
+imports/male-portrait15-20261129/receipts/04-head_angles.json
+imports/male-portrait15-20261129/visual-review.json

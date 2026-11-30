@@ -1,0 +1,22 @@
+﻿深棕背头·细框眼镜 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. espresso brown hair, fine metal glasses, black three piece suit with pocket square, white shirt and black tie. Full length front, side and rear, same outfit, aligned feet and crown, natural adult proportions in this illustrative style. matching black tailored trousers and plain black oxfords. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 13 · male-portrait15-20261129
+
+原始生成提示词：
+WIDE landscape full-length character model sheet with exactly THREE separate standing figures in a single horizontal row. Left front, middle true 90 degree side profile, right pure 180 degree back with back of head only. Identity from portrait; precisely match physique, head size, outfit, footwear, natural leg length, and proportions in the full body reference. Entire crown to shoe soles visible for all with matched baseline and scale and generous margins. Relaxed arms by sides. Character identity, hairstyle, face proportions, markings, original palette and exact medium locked to attached portrait. espresso brown hair, fine metal glasses, black three piece suit with pocket square, white shirt and black tie. original semi-realistic stylized CG / painterly fantasy portrait finish. Outfit for lower body: matching black tailored trousers and plain black oxfords. White seamless background, uniform bright soft frontal illumination. Polished sharp image matching the reference, maintain original asymmetric hair and tattoo placement as head rotates. No words, logos or graphic panels. 
+
+生成依据：
+imports/male-portrait15-20261129/receipts/13-body_turnaround.json
+imports/male-portrait15-20261129/visual-review.json

@@ -1,0 +1,22 @@
+﻿银白碎发·几何颈纹 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. silver-white swept hair, ice-blue eyes, long chain earrings and original angular neck tattoo and shoulder-arm tattoos, fully bare upper torso and shoulders. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. black trousers and sleek dark ankle boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 15 · male-portrait15-20261129
+
+原始生成提示词：
+Targeted character wardrobe edit to attached full-length portrait: entirely remove the large black drape from viewer LEFT shoulder, arm, side and behind the hand all the way down to its hanging lower end. Adult male is completely bare above the trouser waistband, both shoulders, arms, torso and back uncovered with natural skin. Reconstruct previously hidden left-of-image skin and arm naturally to match his physique. Preserve existing neck symbol, chest and shoulder tattoos in original positions, light silver hair, chain earrings, face and body shape, trousers, black boots and neutral centered straight-on pose. Maintain complete head and foot framing and exact rendering and white diffuse studio ground. One final image only, no material over upper body, no shawl shirt strap or jacket.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/15-full_body.json
+imports/male-portrait15-20261129/visual-review.json

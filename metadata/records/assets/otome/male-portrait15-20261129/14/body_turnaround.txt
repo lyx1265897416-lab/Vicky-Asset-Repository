@@ -1,0 +1,22 @@
+﻿墨发长刘海·兽纹银链 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. long curved black forelock, neck tattoos including jackal motif, layered silver chains, earrings and open black leather look. Full length front, side and rear, same outfit, aligned feet and crown, natural adult proportions in this illustrative style. straight black trousers and black leather boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 14 · male-portrait15-20261129
+
+原始生成提示词：
+WIDE landscape full-length character model sheet with exactly THREE separate standing figures in a single horizontal row. Left front, middle true 90 degree side profile, right pure 180 degree back with back of head only. Identity from portrait; precisely match physique, head size, outfit, footwear, natural leg length, and proportions in the full body reference. Entire crown to shoe soles visible for all with matched baseline and scale and generous margins. Relaxed arms by sides. Match first reference for revised leg length, head and shoulder balance, hips thighs calf volume; second portrait locks face. Black leather asymmetric biker jacket unzipped, black open shirt and dark belt, straight black pants, black lace-up boots, silver rings chains and distinctive neck tattoos. Keep tall well-built torso, hips and full athletic thighs. Original semi-real painted rendering. Aim for longer leg appearance in the same family as the revised silver-haired turtleneck character. Bright white backdrop, front soft light, no labels.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/14-body_turnaround.json
+imports/male-portrait15-20261129/visual-review.json

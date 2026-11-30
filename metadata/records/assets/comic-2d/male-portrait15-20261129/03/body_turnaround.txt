@@ -1,0 +1,22 @@
+﻿雾黑卷发·松领西装 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. tousled charcoal hair, muted hazel eyes, charcoal suit, loose black tie, white shirt; compact neck and balanced head to shoulders as revised. Full length front, side and rear, same outfit, aligned feet and crown, natural adult proportions in this illustrative style. matching charcoal suit trousers, plain black leather oxfords. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 03 · male-portrait15-20261129
+
+原始生成提示词：
+WIDE landscape full-length character model sheet with exactly THREE separate standing figures in a single horizontal row. Left front, middle true 90 degree side profile, right pure 180 degree back with back of head only. Identity from portrait; precisely match physique, head size, outfit, footwear, natural leg length, and proportions in the full body reference. Entire crown to shoe soles visible for all with matched baseline and scale and generous margins. Relaxed arms by sides. Match first reference for revised leg length, head and shoulder balance, hips thighs calf volume; second portrait locks face. Charcoal suit, loose dark tie, white shirt, belt and black lace-up oxfords. Tousled black waves and corrected short neck head/shoulders balance. Retain his muted elegant manhwa colors. Bright white backdrop, front soft light, no labels.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/03-body_turnaround.json
+imports/male-portrait15-20261129/visual-review.json

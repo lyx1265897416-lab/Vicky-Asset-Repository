@@ -1,0 +1,22 @@
+﻿黑发榛眸·肩纹 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. dark tousled curtain waves, hazel green eyes, shoulder tattoo at viewer left, open black outerwear. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. black straight trousers and dark leather ankle boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 07 · male-portrait15-20261129
+
+原始生成提示词：
+ONE single full-body standing character portrait, portrait 2:3. Exactly straight-on front, neutral upright stance, feet flat parallel, arms loosely at sides, entire hair to soles visible. Natural adult proportions in this original style, approx 7.2 to 7.5 head heights excluding ears; adequate head size and normal length legs and neck, relaxed shoulders. Do not elongate or undersize the head. Character identity, hairstyle, face proportions, markings, original palette and exact medium locked to attached portrait. dark tousled curtain waves, hazel green eyes, shoulder tattoo at viewer left, open black outerwear. original semi-realistic stylized CG / painterly fantasy portrait finish. Outfit for lower body: black straight trousers and dark leather ankle boots. White seamless background, uniform bright soft frontal illumination. Polished sharp image matching the reference, maintain original asymmetric hair and tattoo placement as head rotates. No words, logos or graphic panels. 
+
+生成依据：
+imports/male-portrait15-20261129/receipts/07-full_body.json
+imports/male-portrait15-20261129/visual-review.json

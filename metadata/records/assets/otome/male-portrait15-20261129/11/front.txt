@@ -1,0 +1,22 @@
+﻿浅金红眸·银链 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. pale blond hair, reddish eyes, facial moles, earrings, neck tattoos, chains and fur collar black outerwear. Preserve clean unmarked upper lip. Frontal head-and-shoulders at eye level, neutral expression, complete hairstyle with light margins, even diffuse frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 11 · male-portrait15-20261129
+
+原始生成提示词：
+Precise small local retouch on the supplied portrait only. On the viewer LEFT half of the upper lip a stray thin dark curved vertical stroke arcs down from the skin above the lip and crosses the upper lip ending at the natural horizontal mouth seam. Completely erase that stray curved stroke, smoothly restore the uninterrupted natural skin, vermilion border and pink lip texture of the immediately surrounding area. Preserve the natural horizontal mouth seam and all authentic beauty marks including the mole to viewer right. Exact facial structure, expression, lighting, hair, background, everything else identical to the original. Output full portrait in original 3:4 framing.
+
+生成依据：
+imports/male-portrait15-20261129/front-prompts.json
+imports/male-portrait15-20261129/visual-review.json

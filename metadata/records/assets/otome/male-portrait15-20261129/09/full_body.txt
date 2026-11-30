@@ -1,0 +1,22 @@
+﻿雪豹耳·银白碎发 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. white leopard ears with dark spots, silver earrings, tousled white hair, warm skin and completely bare upper body. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. bare shoulders, chest and back with black high-waisted trousers and black leather boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 09 · male-portrait15-20261129
+
+原始生成提示词：
+Regenerate a new full-body character model portrait. First and second reference are the same adult man with white leopard ears and white disheveled hair; match HIS face, piercings and original illustration. Third reference is a DIFFERENT person provided exclusively as a skeletal proportion chart: match his tall balanced shoulder-to-head size, head height, natural hip level, inseam and calf width. The current first ref has a large head on small body. REDRAW with moderately smaller anatomically sized head, broader and longer ribcage, pelvis of adequate width and longer substantial thighs and calves. His size from crown of skull excluding ear tips to soles should be about 7.4 head heights. Elegant strong adult frame; give torso real volume, shoulder width about 2.6 anatomical head widths. IMPORTANT costume change: remove the spotted fur stole completely. His ENTIRE UPPER BODY ABOVE WAIST IS BARE SKIN incl BOTH shoulders/chest/upper arms/back; no fabric, fur, sash, harness, cloak or garment on torso. Only true spotted FELINE EARS and ear jewelry remain; no fur on body. Leave same black trousers and boots as ref 1. No clothing from ref 3. One solitary centered full-length front view, stand straight looking ahead, original soft CG artwork, white background and uniform front light. Entire ears, crown and shoe soles visible.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/09-full_body.json
+imports/male-portrait15-20261129/visual-review.json

@@ -1,0 +1,22 @@
+﻿银发冰眸·黑高领 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original 2D painted manhwa linework. tan complexion, pale blue eyes, sleek swept silver-white hair, black turtleneck. Full-length straight front studio model portrait, full crown to shoes, tall long-legged natural proportions for the original illustrative style. charcoal tailored trousers and black boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 05 · male-portrait15-20261129
+
+原始生成提示词：
+Create a newly drawn full length portrait of this exact male character, slightly taller with longer balanced legs. Preserve the solid athletic volume of both thighs and calves, his full pelvis and seat, proportionate knees and ankles. Add approx 8 percent to leg length with both femur and tibia involved, keep a well supported athletic silhouette, legs equal weight and strong natural leading edges under straight-leg pants matching his shoulder and chest mass. The trouser legs should fall straight from a comfortably proportioned thigh over toned calves. His shoulders are relaxed; his natural waist is just above the hip crest. Keep natural length neck, head around 1/7.5 of total stature, intact face and swept white hair, tan skin, vivid ice blue eyes, fitted black turtleneck, charcoal tailored straight-leg pants and same black ankle boots. Reference 1 is outfit and build, reference 2 is original face. One man only in centered fully frontal standing pose, whole crown to soles with white margin. White studio, flat front illumination and original fine ink painted 2D manhwa look. Preserve shoes and natural hand size.
+
+生成依据：
+imports/male-portrait15-20261129/receipts/05-full_body.json
+imports/male-portrait15-20261129/visual-review.json

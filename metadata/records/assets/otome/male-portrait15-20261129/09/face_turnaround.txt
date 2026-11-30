@@ -1,0 +1,22 @@
+﻿雪豹耳·银白碎发 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1774 × 887
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. fantasy adult humanoid, white spotted feline ears above white fringe, ear cuff, multiple piercings, spotted fur draped on one shoulder, masculine bare shoulders. Three head views, front, profile and back. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 09 · male-portrait15-20261129
+
+原始生成提示词：
+WIDE landscape turnaround lineup of exactly THREE separate head and neck busts in ONE straight HORIZONTAL row: perfectly front, true 90-degree side profile, and true 180-degree BACK of head. In rear view absolutely no facial features, only back of hair neck and shoulders. Fully show all three crowns, napes and both edges. Same neutral expression and scale. Character identity, hairstyle, face proportions, markings, original palette and exact medium locked to attached portrait. fantasy adult humanoid, white spotted feline ears above white fringe, ear cuff, multiple piercings, spotted fur draped on one shoulder, masculine bare shoulders. original semi-realistic stylized CG / painterly fantasy portrait finish. White seamless background, uniform bright soft frontal illumination. Polished sharp image matching the reference, maintain original asymmetric hair and tattoo placement as head rotates. No words, logos or graphic panels. 
+
+生成依据：
+imports/male-portrait15-20261129/receipts/09-face_turnaround.json
+imports/male-portrait15-20261129/visual-review.json

@@ -1,0 +1,22 @@
+﻿银白碎发·几何颈纹 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-29
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-29
+
+文生图提示词：
+One adult male. original semi-realistic stylized CG / painterly fantasy portrait finish. icy silver swept hair, multiple piercings, long chain earring, bold geometric neck tattoo and shoulder tattoos, black drape. Nine expressions in a 3 by 3 aligned frontal grid. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：男角正视15人 · 15 · male-portrait15-20261129
+
+原始生成提示词：
+Square 3 by 3 expression sheet, precisely NINE fully separated head portraits of SAME character, all FRONT facing and eye level, matching head scale and complete hair. Row 1 calm neutral, joyful smile, saddened; row 2 startled, angry, quietly amused; row 3 skeptical single raised brow, worried, disgust. Make expressions legible through eyes brow mouth. No text or numbers. Character identity, hairstyle, face proportions, markings, original palette and exact medium locked to attached portrait. icy silver swept hair, multiple piercings, long chain earring, bold geometric neck tattoo and shoulder tattoos, black drape. original semi-realistic stylized CG / painterly fantasy portrait finish. White seamless background, uniform bright soft frontal illumination. Polished sharp image matching the reference, maintain original asymmetric hair and tattoo placement as head rotates. No words, logos or graphic panels. 
+
+生成依据：
+imports/male-portrait15-20261129/receipts/15-expression_grid.json
+imports/male-portrait15-20261129/visual-review.json
