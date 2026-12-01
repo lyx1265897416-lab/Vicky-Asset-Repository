@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-11-30
 时区：America/Los_Angeles
-图像尺寸：1015 × 1550
+图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-11-30
 
 文生图提示词：
-photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Complete tall standing frontal figure with natural long legs and matching footwear. Long legs with visible trouser fork to sole approximately half of total standing height, fitted jacket ending high on hip and black high-rise straight trousers.
 
-以本角色正面身份母版为准。
+依据身份胸像和男生比例参考重新生成全身，再以新版全身生成三视图。
 
 
 来源：夜色三人组 · 01
 
 原始生成提示词：
-Edit the first full body original with one subtle proportion adjustment. Add approximately 5–7 percent length to the anatomical legs from hip to sole in relation to the unchanged head and upper torso. Redistribute length naturally across femur and shin, bring the visible trouser fork a little higher and give the leg line slightly more reach. Keep the relaxed cuff break over the same black derby shoes, no platforms, no low-angle perspective. If required use a slightly taller canvas or a slightly wider framing to include the entire hairstyle and soles with small white margins. Keep the same facial identity as ref2, expression, upright frontal stance, hand size, shoulder breadth, dark suit, diagonal navy tie, purple-black hair and white background. Full length, one person.
+Generate an entirely new full-length fashion casting photograph from the FACE portrait (first image). Design the entire body, tailoring and stance anew. Reference two indicates tall runway masculine stature; person/identity and styling taken only from first image. Pure white, true frontal orthographic-feeling straight-on standing from crown to soles. Long-legged handsome adult, approximate 8 to 8.5 anatomical heads, convincing strongly elevated leg-to-torso ratio: trouser inseam/crotch landmark just ABOVE midpoint of the whole standing figure, about 53 percent of standing height from ground to crotch. High natural waist, elegant shorter torso, long thighs and long shins with realistic knee positioning. Head relatively small, naturally broad square shoulders, athletic slim frame. Cut his matte black two-button suit jacket crisply at the high hip so visible upper trouser line accentuates long legs; black high-rise pressed straight tailored trousers, no low crotch, crisp minimal break at slim black derby shoes. Original white shirt, subtly relaxed diagonal navy striped tie. Hands hang naturally, separated from thighs enough to read silhouette; no pockets. Preserve original cool editorial skin texture, face, beauty marks and insistent violet highlights through swept jet-black hair, grey-violet eyes, calm direct gaze. Entire head, hands, and shoes in frame with white margin and clear gap between shoes. Distant neutral camera, natural undistorted silhouette. This should look noticeably more long-legged than an ordinary men's suit catalog. No text.
 
 生成依据：
-imports/noir-trio-20261130/receipts/01-full_body-v2.json
+imports/noir-trio-20261130/long-leg-regeneration/full_body.json

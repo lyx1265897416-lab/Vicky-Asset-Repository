@@ -7,15 +7,15 @@
 提示词整理日期：2026-11-30
 
 文生图提示词：
-photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Front, strict side profile and rear aligned full-length views.
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Front, strict side profile and rear aligned full-length views. Long legs with visible trouser fork to sole approximately half of total standing height, fitted jacket ending high on hip and black high-rise straight trousers.
 
-以本角色正面身份母版为准。
+依据身份胸像和男生比例参考重新生成全身，再以新版全身生成三视图。
 
 
 来源：夜色三人组 · 01
 
 原始生成提示词：
-Use first reference as the exact revised body master. Create one wide white studio model sheet with THREE equally scaled full-length views: frontal, strict right-facing side profile, exact rear. Match the slightly longer anatomical legs and position of crotch, knees, waist and hem of reference 1 in all views, same black polished shoes, same black suit, white shirt and dark navy diagonal-striped tie. Exact face purple-black hairstyle, subtle beauty marks and photographic realism from ref 2. Heads aligned, feet aligned, unclipped heads and shoes, relaxed hands visible. No labels.
+New studio production turnaround photograph sheet, landscape 3:2, white seamless. Generate from scratch three precisely matched views of reference 1 with exact same runway physique, long upper and lower legs, high trouser fork, compact torso and short tailored jacket as reference 1. In the frontal figure the crotch-to-sole length occupies approximately HALF of crown-to-sole height. Use its exact head-to-body scale, leg lengths, jacket hem, hand position and stance in front, strict right-facing 90 degree profile and direct back. Match all 3 crown heights, heels, knees, hips and jacket hems along horizontal guides (invisible). Black high-rise straight trousers, black two button jacket with original lower hexagonal pocket-flap styling if visible, crisp white shirt, navy diagonal stripe tie and black derby shoes. Exact violet-black hair and original facial features from ref 2. Photorealistic cool studio portrait rendering, full hair and shoes, symmetric pose with hands relaxed, white margins with three clear gaps between silhouettes/borders. No text or diagram markings.
 
 生成依据：
-imports/noir-trio-20261130/receipts/01-body_turnaround-v2.json
+imports/noir-trio-20261130/long-leg-regeneration/body_turnaround.json
