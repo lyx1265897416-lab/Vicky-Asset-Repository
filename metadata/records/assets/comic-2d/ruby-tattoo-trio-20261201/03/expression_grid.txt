@@ -1,0 +1,21 @@
+﻿浅金纹身 · 酒红褶袖 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+precise hand-inked Korean comic drawing, soft restrained coloring and textured shadows. muscular broad-shouldered adult man, sandy blond tousled fringe and white ruffled cloth headpiece, gray-green eyes, silver hoops, double-bar silver cross pendant, intricate black thorn and botanical neck, shoulder and arm tattoos, burgundy low square-neck puff sleeve dress. Nine equal-scale frontal expressions in a square three-by-three sheet.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 03
+
+原始生成提示词：
+Character-library asset for the one adult male in reference 1. Treat its precise illustrated facial proportions and art medium as the master. precise hand-inked Korean comic drawing, soft restrained coloring and textured shadows. Exact muscular broad-shouldered adult man, sandy blond tousled fringe and white ruffled cloth headpiece, gray-green eyes, silver hoops, double-bar silver cross pendant, intricate black thorn and botanical neck, shoulder and arm tattoos, burgundy low square-neck puff sleeve dress. Square 3 by 3 grid exactly NINE independent frontal head and shoulder portraits, equal size with complete hair and accessories, plain background in every tile. Nine readable expressions by row: neutral, subtle delight, skeptical; focused, angry, surprised; concerned, sad, amused. Maintain identity and eye color in every panel. Clean seamless white background, soft even FRONT lighting, native illustrated anatomy, preserve the individual hair design, keep accessories and any tattoo landmarks consistent on rotation. No text, letters, speech bubbles, UI, frames, diagrams or watermarks.
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/receipts/03-expression_grid.json

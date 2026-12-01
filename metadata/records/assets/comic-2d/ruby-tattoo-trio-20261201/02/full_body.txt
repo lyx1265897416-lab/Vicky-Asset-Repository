@@ -1,0 +1,21 @@
+﻿灰棕碎发 · 银钉纹身 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：887 × 1774
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+muted earthy inked manhwa, fine hatching, matte taupe shading. ash taupe tousled hair, narrow gray-green eyes, tan complexion, lip stud, silver hoops, black neck tattoos visible above an oversized grey and off-white color-block stand-collar track jacket with dark shoulder piping, stone-grey underlayer. slanted black eyelet belt, deep burgundy wide-leg trousers with black side panels and silver-grey stripes, cream sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 02
+
+原始生成提示词：
+Wardrobe replacement for the same adult illustrated man as input ONE. Reference TWO is the precise clothing design. Oversized cropped zip-front technical track jacket, standing grey rib collar left open at throat, light cool grey yoke with charcoal diagonal piping shoulder to upper sleeve, broad off-white horizontal chest band and grey lower body, grey cuffs, roomy articulated light grey sleeves with dark snap tabs. Stone-grey underlayer with asymmetrical hem. Slanted broad black metal eyelet belt with rectangular metal buckle over waist. Deep burgundy/wine ultra-wide baggy trousers, broad black outer-thigh side inserts crossed by two curved silver-grey diagonal stripes; stacked creases and drape near ankles. Bone-cream low profile sneakers with layered panels and dark outsoles. Copy the cut, paneling, trim, proportions of those clothes. Render all of this in input ONE's muted sophisticated hatching/ink style. Preserve his exact ash brown tousled hair, gray-green eyes, tan complexion, lip stud, hoop earrings and neck tattoos visible above the jacket; tattoos on covered arms correctly concealed. Tall naturally long-legged proportions, calm direct gaze. One vertical studio character asset, true front standing view, entire body head to toe, neutral arms down with hands visible, white background even soft front lighting. Do not reproduce reference lettering or marks. No text.
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/receipts/02-sport-full_body.json

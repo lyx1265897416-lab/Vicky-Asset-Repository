@@ -1,0 +1,21 @@
+﻿灰棕碎发 · 银钉纹身 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+muted earthy inked manhwa, fine hatching, matte taupe shading. ash taupe tousled hair, narrow gray-green eyes, tan complexion, lip stud, silver hoops, black neck tattoos visible above an oversized grey and off-white color-block stand-collar track jacket with dark shoulder piping, stone-grey underlayer. Front, right-facing profile and rear head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 02
+
+原始生成提示词：
+Create a finished reference of this exact adult man. Ref 1 locks the face and style only, ref 2 locks the new wardrobe and anatomy in every view. Preserve the gray-brown tousled hairstyle silhouette, brown-tan complexion, narrow green-gray eyes, centered lip piercing, earrings, visible dark neck tattoos, muted matte/hatching 2D comic rendering. Draw the high grey stand collar with black vertical panels, partially unzipped to show a stone-gray crewneck, top of tattoos, light grey shoulder panel, dark diagonal shoulder stripes and broad off-white chest band as in image 2. Clothing realistically covers his chest and arms. Wide 3:1 canvas, one horizontal row of exactly THREE large heads with shoulders, same height and scale and whole hairstyle. First exact frontal, second true RIGHT-facing 90 degree profile, third strictly REAR view with back of hair and collar facing viewer, no visible face in last panel. Calm neutral expressions. White studio backdrop, soft frontal light and clear anatomy. No letters, text, or UI.
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/receipts/02-sport-face_turnaround.json

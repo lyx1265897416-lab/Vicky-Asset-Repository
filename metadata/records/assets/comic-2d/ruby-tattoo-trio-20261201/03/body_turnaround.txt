@@ -1,0 +1,21 @@
+﻿浅金纹身 · 酒红褶袖 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+precise hand-inked Korean comic drawing, soft restrained coloring and textured shadows. muscular broad-shouldered adult man, sandy blond tousled fringe and white ruffled cloth headpiece, gray-green eyes, silver hoops, double-bar silver cross pendant, intricate black thorn and botanical neck, shoulder and arm tattoos, burgundy low square-neck puff sleeve dress. fitted burgundy wrap-waist bodice, matching flowing full-length burgundy skirt with a single side slit to the knee, plain black ankle boots; shoulders and upper-chest ink visible. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 03
+
+原始生成提示词：
+Character-library asset for the one adult male in reference 1. Treat its precise illustrated facial proportions and art medium as the master. precise hand-inked Korean comic drawing, soft restrained coloring and textured shadows. Exact muscular broad-shouldered adult man, sandy blond tousled fringe and white ruffled cloth headpiece, gray-green eyes, silver hoops, double-bar silver cross pendant, intricate black thorn and botanical neck, shoulder and arm tattoos, burgundy low square-neck puff sleeve dress. Full outfit: fitted burgundy wrap-waist bodice, matching flowing full-length burgundy skirt with a single side slit to the knee, plain black ankle boots; shoulders and upper-chest ink visible. Single landscape horizontal row of three full-length figures: strict FRONT, true SIDE profile facing right, strict BACK with no face visible. Reference 2 locks all garments, lengths, colors, boots, long-leg body proportions and hair. Place crowns at same height and soles on same baseline, neutral standing pose with arms down. Every head and shoe fully visible with comfortable white margins. Clean seamless white background, soft even FRONT lighting, native illustrated anatomy, preserve the individual hair design, keep accessories and any tattoo landmarks consistent on rotation. No text, letters, speech bubbles, UI, frames, diagrams or watermarks.
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/receipts/03-body_turnaround.json

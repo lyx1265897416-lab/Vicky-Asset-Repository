@@ -1,0 +1,21 @@
+﻿浅金纹身 · 酒红褶袖 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+precise hand-inked Korean comic drawing, soft restrained coloring and textured shadows. muscular broad-shouldered adult man, sandy blond tousled fringe and white ruffled cloth headpiece, gray-green eyes, silver hoops, double-bar silver cross pendant, intricate black thorn and botanical neck, shoulder and arm tattoos, burgundy low square-neck puff sleeve dress. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 03
+
+原始生成提示词：
+未取得
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/roles.json

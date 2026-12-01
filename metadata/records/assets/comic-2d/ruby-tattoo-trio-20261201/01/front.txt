@@ -1,0 +1,21 @@
+﻿赤瞳黑羽 · 黑金礼服 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+polished fantasy manhwa, precise ink lines and luminous flat cel color. pale angular face, crimson eyes, tousled layered raven hair with cool blue glints, black feather mantle, high black gold-edged collar, braided gold cords and crimson ruby insignia. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 01
+
+原始生成提示词：
+未取得
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/roles.json

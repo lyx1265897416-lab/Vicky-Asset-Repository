@@ -1,0 +1,21 @@
+﻿赤瞳黑羽 · 黑金礼服 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+polished fantasy manhwa, precise ink lines and luminous flat cel color. pale angular face, crimson eyes, tousled layered raven hair with cool blue glints, black feather mantle, high black gold-edged collar, braided gold cords and crimson ruby insignia. Front, right-facing profile and rear head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：赤瞳与纹身三款 · 01
+
+原始生成提示词：
+Character-library asset for the one adult male in reference 1. Treat its precise illustrated facial proportions and art medium as the master. polished fantasy manhwa, precise ink lines and luminous flat cel color. Exact pale angular face, crimson eyes, tousled layered raven hair with cool blue glints, black feather mantle, high black gold-edged collar, braided gold cords and crimson ruby insignia. Wide 3:1 canvas, one horizontal row of exactly THREE large heads with shoulders, same height and scale and whole hairstyle. First exact frontal, second true RIGHT-facing 90 degree profile, third strictly REAR view with back of hair and collar facing viewer, no visible face in last panel. Calm neutral expressions. Clean seamless white background, soft even FRONT lighting, native illustrated anatomy, preserve the individual hair design, keep accessories and any tattoo landmarks consistent on rotation. No text, letters, speech bubbles, UI, frames, diagrams or watermarks.
+
+生成依据：
+imports/ruby-tattoo-trio-20261201/receipts/01-face_turnaround.json
