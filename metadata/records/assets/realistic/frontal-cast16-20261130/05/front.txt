@@ -1,0 +1,22 @@
+﻿黑发偏分·白袋巾西装 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult male. reference-matched photographic realism with detailed skin and individual hair strands. short black side-parted hair, pale grey-blue eyes, black suit, white shirt, black tie and white pocket square. Frontal head-and-shoulders at eye level, neutral expression, complete hairstyle with light margins, even diffuse frontal light. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 05 · frontal-cast16-20261130
+
+原始生成提示词：
+Create a fresh individual high-definition, true frontal casting ID portrait of the single character in the supplied reference, preserving that character's precise identity, apparent age, facial anatomy and original photoreal or semi-real rendering style. The pose is exactly straight on: eyes naturally looking into lens at eye level, both shoulders square, head upright without yaw, roll or pitch, natural proportions, calm completely neutral expression, softly closed lips. Hair is a priority: show the complete crown, flyaways, outer contour and natural ends of the haircut, with clear white space above the highest hair and both sides. Centered vertical 3:4 head-and-shoulders composition from crown to upper chest, adapting crop modestly for long hair. Plain white seamless background, flat soft diffuse front lighting, luminous consistent neutral exposure across both sides of the face, no rim light, shadows under eyes, backlight or colored cast. Sharp natural facial and hair detail. One person, single finished portrait without lettering, logos, borders or props. Styling: Neat black part with slender locks falling on forehead, pale grey-blue eyes, black tailored jacket, white shirt and dark tie. Remove hand pose and level the originally raised chin.
+
+生成依据：
+imports/frontal-cast16-20261130/front-prompts.json
+imports/frontal-cast16-20261130/visual-review.json

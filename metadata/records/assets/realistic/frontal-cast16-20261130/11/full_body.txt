@@ -1,0 +1,22 @@
+﻿黑军帽·莓红长靴 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult female. reference-matched photographic realism with detailed skin and individual hair strands. Dark long hair and wispy bangs, black cap with silver medallion, narrow crimson scarf, charcoal coat with grey fur trim, white top and cyan waist cincher. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. black velvet shorts trimmed in white lace, crimson tall boots with straps. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 11 · frontal-cast16-20261130
+
+原始生成提示词：
+Re-render one high-definition full-length vertical live-action character asset. Image 1 is the adult character, image 2 locks their detailed facial identity. Image 3 is clothing and proportions inspiration, ignore all lettering and graphic elements. Translate outfit and tall slender proportions from illustration: black peaked cap with silver medallion, dark long hair, crimson narrow scarf, charcoal oversized coat with grey faux-fur collar and cuffs, white button top, vivid turquoise waist cincher, black velvet bloomer shorts with white lace edge, tall crimson pointed boots with fine black straps and pearl studs extending above knees. Empty hands, no handbag, bag strap or purse. Orthographic-like, true frontal, centered, neutral expression, level shoulders, standing with arms relaxed, full hair and shoes visible, clean white studio. Keep identity, face detail and skin texture clear. Single photograph, no text.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/11-full_body.json
+imports/frontal-cast16-20261130/visual-review.json

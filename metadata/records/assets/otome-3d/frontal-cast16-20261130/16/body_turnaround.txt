@@ -1,0 +1,22 @@
+﻿铂金长发·银坠黑高领 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult male. reference-matched soft semi-realistic otome rendering. long platinum hair with centered part, cool grey eyes, androgynous features, black turtleneck and slim silver drops. Full length front, side and rear, same outfit, aligned feet and crown, proportions matching the final body reference. black tailored trousers and black leather boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 16 · frontal-cast16-20261130
+
+原始生成提示词：
+Character library asset. Use the supplied identity master exactly: long platinum hair with centered part, cool grey eyes, androgynous features, black turtleneck and slim silver drops. Preserve the included reference's individual face, its true age, exact hairstyle, styling, iris and complexion, matched reference rendering style (reference-matched soft semi-realistic otome rendering). White seamless studio background and even neutral front light, sharp features, natural skin and individual hairs. Precisely three complete full-length views side by side in order: FRONT, true 90-degree LEFT-FACING PROFILE, BACK. Rotate the identical model in the second reference. Match exact head-to-body ratio, inseam and knees, lengths of shoes, posture, garment cut, hems, accessories and hair. Align all crowns and all soles. White space between figures. Landscape 3:2. Complete outfit: black tailored trousers and black leather boots. Single finished image sheet with no text, numbers, captions, border or extraneous props. Professionally consistent model across views.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/16-body_turnaround.json
+imports/frontal-cast16-20261130/visual-review.json

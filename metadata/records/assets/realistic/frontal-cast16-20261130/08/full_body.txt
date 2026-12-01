@@ -1,0 +1,22 @@
+﻿白发箍·格纹短裙 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult female. reference-matched photographic realism with detailed skin and individual hair strands. Broad white headband, long dark waves, white lace camisole, grey fitted corset, music pendant and pale coat. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. tan plaid mini with crossed belts, pale blue socks and white boots. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 08 · frontal-cast16-20261130
+
+原始生成提示词：
+Re-render one high-definition full-length vertical live-action character asset. Image 1 is the adult character, image 2 locks their detailed facial identity. Image 3 is clothing and proportions inspiration, ignore all lettering and graphic elements. Use illustration only for slim long-legged proportions and outfit: broad white headband with long dark waves, white lace camisole and fitted grey boned button-front corset, fine pale blue striped tabs, cropped waist, tan plaid mini with crossed black eyelet belts, oversized pale gray-white coat draped open, pale-blue scallop socks, white boots dark toe caps, pearls and musical pendant. Empty hands. Absolutely no handbag, purse or bag strap. Orthographic-like, true frontal, centered, neutral expression, level shoulders, standing with arms relaxed, full hair and shoes visible, clean white studio. Keep identity, face detail and skin texture clear. Single photograph, no text.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/08-full_body.json
+imports/frontal-cast16-20261130/visual-review.json

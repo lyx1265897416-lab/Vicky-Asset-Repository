@@ -1,0 +1,22 @@
+﻿深棕偏分·星芒亮片裙 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult female. reference-matched photographic realism with detailed skin and individual hair strands. Side swept long espresso waves, tilted crystal cap, silver garnet earrings, pearl collar, black lace sleeves, sequined mini dress and four-point silver hip star. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. midnight chiffon stole, black crystal cuff thigh boots with sturdy heels and defined soles. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 04 · frontal-cast16-20261130
+
+原始生成提示词：
+Generate a fresh high-resolution white studio full length frontal character photo. Image 1 is the previous narrow hip, elegantly parallel forward-pointing stance she liked. Image 2 for boot construction only. Image 3 fixes the face identity. The FIRST priority is both boot toes EXACTLY straight ahead facing camera; both feet parallel like two rail tracks, zeros degrees turnout, both medial edges vertical in image and toe tips directly beneath each ankle and kneecap. Symmetric narrow comfortable stance with small gap between feet. Natural adult foot size, broad enough forefoot and visible slim sole, stable true heel and forefoot ground contact. Second priority: distinctly taller and genuinely longer-legged than ref 2; distribute about 6% extra length between femurs and tibias, naturally proportionate head and hands, compact high hip line, crown and soles fully visible. Do not create height via taller heels. Highly resolved face, calm expression and same photoreal skin, sidelong brown waves, tilted hat, pearl collar, black lace and sequins, four pointed hip star, silver-cuff black velvet thigh boots, navy gauze wrap. Full white background, arms down, lens level. No text.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/04-full_body.json
+imports/frontal-cast16-20261130/visual-review.json

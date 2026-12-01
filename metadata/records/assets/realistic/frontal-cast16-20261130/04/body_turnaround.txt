@@ -1,0 +1,22 @@
+﻿深棕偏分·星芒亮片裙 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult female. reference-matched photographic realism with detailed skin and individual hair strands. Side swept long espresso waves, tilted crystal cap, silver garnet earrings, pearl collar, black lace sleeves, sequined mini dress and four-point silver hip star. Full length front, side and rear, same outfit, aligned feet and crown, proportions matching the final body reference. midnight chiffon stole, black crystal cuff thigh boots with sturdy heels and defined soles. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 04 · frontal-cast16-20261130
+
+原始生成提示词：
+Native detailed landscape photographic character turnaround from final locked full-body front reference 1, reference 2 for facial detail only. Three equally tall photoreal renderings in a single horizontal row: straight front, exact side, straight back. Front view MUST exactly match latest tall, long-legged proportions of reference 1 and parallel feet with BOTH BOOT TOES FACING STRAIGHT AHEAD; side faces exactly right, rear faces directly away. Precisely match all clothes, fitted black glitter star mini dress, pearl collar, hat, boots with silver cuffs, navy sheer wrap on forearms, hem, heels and almond toe shape. Head, soles, hand positions, hip, knee levels aligned across views. White seamless background, large crisp face, soft light, no text.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/04-body_turnaround.json
+imports/frontal-cast16-20261130/visual-review.json

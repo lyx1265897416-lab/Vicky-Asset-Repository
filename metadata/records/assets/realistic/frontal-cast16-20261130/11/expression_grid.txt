@@ -1,0 +1,22 @@
+﻿黑军帽·莓红长靴 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult female. reference-matched photographic realism with detailed skin and individual hair strands. Dark long hair and wispy bangs, black cap with silver medallion, narrow crimson scarf, charcoal coat with grey fur trim, white top and cyan waist cincher. Nine expressions in a 3 by 3 aligned frontal grid. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 11 · frontal-cast16-20261130
+
+原始生成提示词：
+Photographic reference sheet for one single adult character. First image is exact final design, body proportions, haircut, outfit, jewelry and footwear to reproduce across all views. Second image is only for sharply resolved facial identity; costume and hairstyle must follow image 1. Square 3 by 3 regular grid of nine distinct frontal facial expressions, neutral, joy, anger, worry, surprise, disgust, fear, sadness, amused. All nine equally sized. Soft even white studio, calm gaze for neutral shots, maximum fine native detail of eye lashes, eyes, skin and hair. No labels or dividers or graphical elements. Same person in every panel.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/11-expression_grid.json
+imports/frontal-cast16-20261130/visual-review.json

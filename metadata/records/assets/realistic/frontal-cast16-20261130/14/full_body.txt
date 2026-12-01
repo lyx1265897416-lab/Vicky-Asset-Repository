@@ -1,0 +1,22 @@
+﻿暖棕碎卷·雾蓝针织 · 正面全身照
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+One adult male. reference-matched photographic realism with detailed skin and individual hair strands. warm cinnamon loose tousled curls, hazel eyes, smoke blue crewneck knit. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. dark straight navy trousers and grey low-top sneakers. Crisp facial and hair detail made in the original medium. White background.
+
+独立外观描述与实际图生图提示词分别保存。
+
+
+来源：正视角色16人 · 14 · frontal-cast16-20261130
+
+原始生成提示词：
+Re-render one high-definition full-length vertical live-action character asset. Image 1 is the adult character, image 2 locks their detailed facial identity. Taller adult male, visibly lengthen both thighs and calves; target crotch-to-floor 49% of standing height versus prior shorter 44%. Preserve natural leg width and shoulder width, normal-sized head. Proportion reference #3 only for anatomy. Preserve #1 clothes, face and colors. Orthographic-like, true frontal, centered, neutral expression, level shoulders, standing with arms relaxed, full hair and shoes visible, clean white studio. Keep identity, face detail and skin texture clear. Single photograph, no text.
+
+生成依据：
+imports/frontal-cast16-20261130/receipts/14-full_body.json
+imports/frontal-cast16-20261130/visual-review.json
