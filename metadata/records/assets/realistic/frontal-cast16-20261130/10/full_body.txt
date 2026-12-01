@@ -1,22 +1,21 @@
 ﻿蜜金卷发·米白针织 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult male. reference-matched photographic realism with detailed skin and individual hair strands. tousled honey blond curls, grey blue eyes, cream crewneck knit. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. stone straight jeans and light taupe suede shoes. Crisp facial and hair detail made in the original medium. White background.
+Long-legged adult male with tousled honey-blond curls, blue-grey eyes, a loose black half-zip pullover, layered silver pendants, wide black trousers pooling over black shoes. Full-length front pose, hands in trouser pockets on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 10 · frontal-cast16-20261130
 
 原始生成提示词：
-Character library asset. Use the supplied identity master exactly: tousled honey blond curls, grey blue eyes, cream crewneck knit. Preserve the included reference's individual face, its true age, exact hairstyle, styling, iris and complexion, matched reference rendering style (reference-matched photographic realism with detailed skin and individual hair strands). White seamless studio background and even neutral front light, sharp features, natural skin and individual hairs. One figure only, full-length straight frontal neutral standing pose, crown and entire shoes with minimal margins, arms resting at sides, gaze at eye level. Balanced tall adult model anatomy with substantial thighs and calves, natural head-shoulder ratio, neither exaggerated long legs nor squat proportions. Crisp recognizable face at native detail. Vertical 2:3. Complete outfit: stone straight jeans and light taupe suede shoes. Single finished image sheet with no text, numbers, captions, border or extraneous props. Professionally consistent model across views.
+Fresh maximum-native-resolution photoreal studio full-body photograph, tall 2:3, request 2048 x 3072 or higher native. Reference 1 tightly controls identity and natural photographic sharpness. Match the actual grey-blue irises, eyelid shape, eyebrows, lip contours, fine honey-blond curls, natural skin texture to that high-resolution headshot precisely. Reference 2 has the APPROVED final body, crop, proportions, pose, garments, every silhouette and degree of draping. Replicate it closely while rendering from scratch with clean native facial detail, sharp eye focus, defined lashes and subtle iris catchlights, fine texture rather than aggressive sharpening. Exact same height, leg length, head size, stance and clothes: black relaxed half zip pullover, round and rectangular silver necklaces, puffy gathered sleeves and hem, wide pooling black trousers with substantial deep folds across the black shoes. Hands in pockets. Same camera/framing with face large enough within full body photograph. Photographic lighting white background, straight eye-level, crown and soles completely included. Avoid redesign, low resolution facial texture or blurring. One photo, no inset portraits, no text.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/10-full_body.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/10-black-final-20261201/sources.json
