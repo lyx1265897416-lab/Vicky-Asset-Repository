@@ -1,0 +1,21 @@
+﻿青缎侧马尾·黑绿机车 · 正面全身 · 蓝色丝带
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+黑色中分低侧马尾，角色左侧系雾蓝色丝带，头顶同色窄发带；灰瞳、珍珠耳钉。黑色挺肩皮夹克、绿扣颈环、橄榄绿内搭、浅绿肩包、浅绿毛边牛仔短裤、银链腰带、右膝饰和黑色尖头长靴。白底精细赛璐璐漫画，正面平视，完整肩线、高挑长腿。 构图为正面全身。
+
+蓝色丝带配色版本，原生生成 PNG。
+
+
+来源：白底漫画角色 · 青缎侧马尾·黑绿机车
+
+原始生成提示词：
+Create ONE full length pure FRONT character model illustration on plain pure white, vertical canvas. Character identity and rendering exclusively from ref1: exact same adult woman, serene neutral mouth closed with gaze straight ahead, black center-parted hair with broad strands and low side ponytail on viewer RIGHT with dusty blue ribbon, pearl studs, warm ivory skin, grey eyes, refined clean restrained tonal cel shading. Head in perfect frontal eye-level orientation, upright, shoulder line level and both sides of face balanced, with natural neck length. Fix too-large-head proportions. Graceful tall adult ~8 heads tall with long anatomically credible legs, substantial ribcage, healthy shoulder span about 2.5 face widths, relaxed straight standing front view. Feet entirely visible, separation between boots. Ref2 ONLY wardrobe: reproduce specifically the cropped black polished angular-shoulder long sleeve fitted jacket, wide black choker collar and round green clasp, patch pockets, olive green V bralette, pale sage distressed denim short shorts with green lacing and silver chain belt, pale acid-green shoulder bag on viewer left, asymmetrical silver leg details and knee-high angular slouchy cutout black pointed heel boots with subtle green accents. Arms relaxed slightly away from body. Finely drawn polished manhwa cel-shaded illustration in ref1 style. Keep ample margin above crown and below heels, straight-on model sheet, no text, no second views or panels. No green hair.
+
+生成依据：
+imports/blue-ribbon-20261130/sources.json
