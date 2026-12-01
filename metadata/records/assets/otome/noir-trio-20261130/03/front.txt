@@ -1,0 +1,21 @@
+﻿玫光黑发·银蓝吊坠 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+luminous polished romantic semi-realistic 3D digital portrait with painterly pink and cool blue edge highlights. voluminous dark swept loose hair, wispy strand over forehead, rose and lilac rim light, muted warm brown eyes, silver earrings on both ears, oval pale blue gem pendant, glossy open-collar pearl white shirt. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 03
+
+原始生成提示词：
+未取得
+
+生成依据：
+imports/noir-trio-20261130/roles.json

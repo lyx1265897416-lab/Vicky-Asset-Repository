@@ -1,0 +1,21 @@
+﻿紫曜黑发·藏蓝斜纹领带 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 01
+
+原始生成提示词：
+Use first reference as the exact revised body master. Create one wide white studio model sheet with THREE equally scaled full-length views: frontal, strict right-facing side profile, exact rear. Match the slightly longer anatomical legs and position of crotch, knees, waist and hem of reference 1 in all views, same black polished shoes, same black suit, white shirt and dark navy diagonal-striped tie. Exact face purple-black hairstyle, subtle beauty marks and photographic realism from ref 2. Heads aligned, feet aligned, unclipped heads and shoes, relaxed hands visible. No labels.
+
+生成依据：
+imports/noir-trio-20261130/receipts/01-body_turnaround-v2.json

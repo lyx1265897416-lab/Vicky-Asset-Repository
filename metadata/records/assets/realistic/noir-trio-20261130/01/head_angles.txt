@@ -1,0 +1,21 @@
+﻿紫曜黑发·藏蓝斜纹领带 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 01
+
+原始生成提示词：
+One precise 3 columns by 2 rows studio sheet, six distinct equally framed head-and-shoulders views: front, left-facing three-quarter, right-facing three-quarter; strict left-facing profile, strict right-facing profile, exact back of head. Natural unsmiling expression. Show entire crown of every head. No labels. White seamless background, no words, no frame, no watermark. Preserve exactly the identity, the original hair shape and hair colour, skin rendering, eye shape and age of reference 1, and its own visual medium. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. photographic editorial realism with cool flash lighting and fine grain. 
+
+生成依据：
+imports/noir-trio-20261130/receipts/01-head_angles.json

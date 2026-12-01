@@ -1,0 +1,21 @@
+﻿玫光黑发·银蓝吊坠 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+luminous polished romantic semi-realistic 3D digital portrait with painterly pink and cool blue edge highlights. voluminous dark swept loose hair, wispy strand over forehead, rose and lilac rim light, muted warm brown eyes, silver earrings on both ears, oval pale blue gem pendant, glossy open-collar pearl white shirt. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 03
+
+原始生成提示词：
+One precise 3 columns by 2 rows studio sheet, six distinct equally framed head-and-shoulders views: front, left-facing three-quarter, right-facing three-quarter; strict left-facing profile, strict right-facing profile, exact back of head. Natural unsmiling expression. Show entire crown of every head. No labels. White seamless background, no words, no frame, no watermark. Preserve exactly the identity, the original hair shape and hair colour, skin rendering, eye shape and age of reference 1, and its own visual medium. voluminous dark swept loose hair, wispy strand over forehead, rose and lilac rim light, muted warm brown eyes, silver earrings on both ears, oval pale blue gem pendant, glossy open-collar pearl white shirt. luminous polished romantic semi-realistic 3D digital portrait with painterly pink and cool blue edge highlights. 
+
+生成依据：
+imports/noir-trio-20261130/receipts/03-head_angles.json

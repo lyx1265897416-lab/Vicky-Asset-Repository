@@ -1,0 +1,21 @@
+﻿紫曜黑发·藏蓝斜纹领带 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. Nine equal-scale frontal expressions in a square three-by-three sheet.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 01
+
+原始生成提示词：
+One regular 3 by 3 sheet of nine equal-scale eye-level front head-and-shoulder images of the SAME man, visible entire hairstyle each time. Nine clearly differentiated facial expressions: neutral, tender smile, teasing smirk; surprised, concerned, irritated; sad, determined, genuine open-mouth laugh. Keep proportions, hairstyle and wardrobe consistent. White seamless background, no words, no frame, no watermark. Preserve exactly the identity, the original hair shape and hair colour, skin rendering, eye shape and age of reference 1, and its own visual medium. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. photographic editorial realism with cool flash lighting and fine grain. 
+
+生成依据：
+imports/noir-trio-20261130/receipts/01-expression_grid.json

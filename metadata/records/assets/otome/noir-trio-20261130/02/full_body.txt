@@ -1,0 +1,21 @@
+﻿墨黑背发·绯红领带 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+sophisticated semi-realistic digitally painted portrait with subtle brushwork, warm-cool facial modelling and illustrated fabric. sculpted glossy black swept-back hair with fine forehead strands, calm brown eyes, softly angular face, charcoal fine silver pinstripe suit, matching waistcoat, white shirt and deep burgundy satin tie. matching charcoal pinstripe tailored trousers and black leather oxford shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 02
+
+原始生成提示词：
+One standing upright full-length direct frontal production master, gaze straight at camera, balanced shoulders and hips, arms at sides, both shoes and entire hairstyle visible. Reference 2 ONLY gives masculine body proportions and scale: anatomical head relatively small, long legs, natural crotch height, balanced shoulder span, adult slim athletic frame. Do not copy the face, clothes or accessories of image 2. Eye-level neutral perspective.  White seamless background, no words, no frame, no watermark. Preserve exactly the identity, the original hair shape and hair colour, skin rendering, eye shape and age of reference 1, and its own visual medium. sculpted glossy black swept-back hair with fine forehead strands, calm brown eyes, softly angular face, charcoal fine silver pinstripe suit, matching waistcoat, white shirt and deep burgundy satin tie. sophisticated semi-realistic digitally painted portrait with subtle brushwork, warm-cool facial modelling and illustrated fabric. matching charcoal pinstripe tailored trousers and black leather oxford shoes.
+
+生成依据：
+imports/noir-trio-20261130/receipts/02-full_body.json

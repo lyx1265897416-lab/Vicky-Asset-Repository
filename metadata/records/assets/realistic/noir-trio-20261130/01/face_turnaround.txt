@@ -1,0 +1,21 @@
+﻿紫曜黑发·藏蓝斜纹领带 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1850 × 850
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. Front, side and back head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 01
+
+原始生成提示词：
+One wide horizontal head and shoulders turnaround sheet with exactly three equally sized heads: straight frontal centered, strict profile nose pointing right, strict back of head. Whole hairstyle and adequate white margin for each. Calm expression, identical neck and shoulders. White seamless background, no words, no frame, no watermark. Preserve exactly the identity, the original hair shape and hair colour, skin rendering, eye shape and age of reference 1, and its own visual medium. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. photographic editorial realism with cool flash lighting and fine grain. 
+
+生成依据：
+imports/noir-trio-20261130/receipts/01-face_turnaround.json

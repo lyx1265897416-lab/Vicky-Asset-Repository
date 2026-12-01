@@ -1,0 +1,21 @@
+﻿紫曜黑发·藏蓝斜纹领带 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-11-30
+时区：America/Los_Angeles
+图像尺寸：1015 × 1550
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-11-30
+
+文生图提示词：
+photographic editorial realism with cool flash lighting and fine grain. cool pale finely textured skin, sharply angled eyebrows, violet-grey eyes, small beauty marks, jet black swept wavy hair with distinct violet streaks, black suit jacket, white shirt, slightly loosened dark navy diagonal striped tie. matching straight black tailored trousers, black polished derby shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：夜色三人组 · 01
+
+原始生成提示词：
+Edit the first full body original with one subtle proportion adjustment. Add approximately 5–7 percent length to the anatomical legs from hip to sole in relation to the unchanged head and upper torso. Redistribute length naturally across femur and shin, bring the visible trouser fork a little higher and give the leg line slightly more reach. Keep the relaxed cuff break over the same black derby shoes, no platforms, no low-angle perspective. If required use a slightly taller canvas or a slightly wider framing to include the entire hairstyle and soles with small white margins. Keep the same facial identity as ref2, expression, upright frontal stance, hand size, shoulder breadth, dark suit, diagonal navy tie, purple-black hair and white background. Full length, one person.
+
+生成依据：
+imports/noir-trio-20261130/receipts/01-full_body-v2.json
