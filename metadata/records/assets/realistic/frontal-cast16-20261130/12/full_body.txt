@@ -1,22 +1,21 @@
 ﻿浅金乱发·沙色衬衫 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult male. reference-matched photographic realism with detailed skin and individual hair strands. champagne blond windswept layers with dark brows, olive hazel eyes, beige open shirt over white tee. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. dark brown chinos and brown leather derby shoes. Crisp facial and hair detail made in the original medium. White background.
+Blond tousled hair, hazel eyes, normal balanced male proportions, charcoal vehicle-print T-shirt over white undershirt, washed gray wide jeans, silver wallet chain, white low-top sneakers. Full-length front pose, hands in pockets on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 12 · frontal-cast16-20261130
 
 原始生成提示词：
-Character library asset. Use the supplied identity master exactly: champagne blond windswept layers with dark brows, olive hazel eyes, beige open shirt over white tee. Preserve the included reference's individual face, its true age, exact hairstyle, styling, iris and complexion, matched reference rendering style (reference-matched photographic realism with detailed skin and individual hair strands). White seamless studio background and even neutral front light, sharp features, natural skin and individual hairs. One figure only, full-length straight frontal neutral standing pose, crown and entire shoes with minimal margins, arms resting at sides, gaze at eye level. Balanced tall adult model anatomy with substantial thighs and calves, natural head-shoulder ratio, neither exaggerated long legs nor squat proportions. Crisp recognizable face at native detail. Vertical 2:3. Complete outfit: dark brown chinos and brown leather derby shoes. Single finished image sheet with no text, numbers, captions, border or extraneous props. Professionally consistent model across views.
+Create a completely NEW photographic casting full-length portrait from scratch. Use image 1 ONLY for this specific young adult blond man's identity, hazel eyes, facial features, complexion, brows and tousled hair. Use image 2 for clothing design only. Construct a fresh realistic male skeleton with the natural proportions of a tall fit adult fashion model in a standard fitting-room lookbook: proportional healthy shoulders, ribcage, pelvis with real volume, upper arms and forearms and regular-sized hands and feet. At full height include roughly 7.5–7.8 human head lengths incl skull, head and shoulders well scaled together. Crown to anatomical crotch just OVER half of standing height, crotch-to-floor just UNDER half, knee centers roughly 28% of stature above floor, natural waist around 41% down from crown. Thighs and shins anatomically plausible, equal leg length both sides. Aim for the balanced build of a tall man wearing straight-leg black tailored trousers, translate that anatomy into baggy streetwear without artificially lengthening legs or compressing chest or waist. Relaxed level shoulders, frontal upright with both thumbs casually hooked into front pockets or hands partly in pockets, face calmly gazing straight at camera. Charcoal washed oversized elbow-length T-shirt printed with fine light grey blueprint of wheeled vehicle, white undershirt sliver at lower hem, roomy gray cargo/workwear jeans with patch pockets and a curved diagonal knee seam, natural draping on the white low top sneakers, right hip silver wallet chain, silver chain necklace, black cord wrist wraps. Tee lightly gathers at upper hip with enough room below ribs; the actual crotch stays naturally situated. Absolutely bag-free and no shoulder straps. A normal long-lens photograph from straight ahead, white seamless cyclorama with soft even front light, full crown to both soles with margin. No digital vertical stretch, no tiny head, no elongated calves or mile-long trousers, no exaggerated anime anatomy, no UI or words. Portrait format.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/12-full_body.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/12-streetwear-20261201/sources.json
