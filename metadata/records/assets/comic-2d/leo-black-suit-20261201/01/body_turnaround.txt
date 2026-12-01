@@ -1,0 +1,21 @@
+﻿Leo · 黑发黑西装 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Fine-lined monochrome 2D manhwa portrait, soft even frontal light on a white field. narrow angular face, silver-gray eyes, swept-back black hair with fine loose strands, tailored plain black single-breasted suit, white shirt and solid black tie. long straight black suit trousers and black lace-up Oxford shoes. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：Leo · 01
+
+原始生成提示词：
+Create Leo's full-body three-view turnaround sheet, exactly three fully visible figures on a shared white seamless ground, one horizontal row: true front, true 90-degree left profile, true back. Reference 1 is identity master, reference 2 locks the suit fit, hair silhouette, black Oxford shoes, physique, very long slim legs and waist/knee positions. Identical height, straight natural standing pose, relaxed hands down, level shoulders, heels on the same baseline, full hair and soles plus margins. Matte evenly diffused front and fill lighting, no backlight, faithful grayscale illustrated rendering, calm face. No text, no decorative elements.
+
+生成依据：
+imports/leo-black-suit-20261201/receipts/01-body_turnaround.json

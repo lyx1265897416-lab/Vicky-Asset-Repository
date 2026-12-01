@@ -1,0 +1,21 @@
+﻿Leo · 黑发黑西装 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Fine-lined monochrome 2D manhwa portrait, soft even frontal light on a white field. narrow angular face, silver-gray eyes, swept-back black hair with fine loose strands, tailored plain black single-breasted suit, white shirt and solid black tie. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：Leo · 01
+
+原始生成提示词：
+未取得
+
+生成依据：
+imports/leo-black-suit-20261201/roles.json

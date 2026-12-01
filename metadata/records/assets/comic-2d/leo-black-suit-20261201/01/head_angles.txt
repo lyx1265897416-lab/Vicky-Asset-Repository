@@ -1,0 +1,21 @@
+﻿Leo · 黑发黑西装 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Fine-lined monochrome 2D manhwa portrait, soft even frontal light on a white field. narrow angular face, silver-gray eyes, swept-back black hair with fine loose strands, tailored plain black single-breasted suit, white shirt and solid black tie. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：Leo · 01
+
+原始生成提示词：
+Create a finished Vicky character reference asset of the precise illustrated adult man Leo in reference 1. Match his narrow angular face, sculpted slim jaw, hooded silver-gray eyes, full sculpted swept-back black hair with two stray fine locks, grayscale hand-rendered polished manhwa ink lines, very subtle warm-gray shading, identical black suit, pointed white collar and neat solid black tie. Matte clean white seamless studio field, even diffused light from the front, no backlight or rim glow, no contrasty dramatic shadows. No lettering or labels, borders or UI. Wide 3-column by 2-row sheet, exactly SIX independent head and upper-shoulder views, all equal scale and spacious full hair: face facing straight forward, 45 degrees left, true left profile; 45 degrees right, true right profile, back of head. Anatomical rotation, level camera, calm closed mouth.
+
+生成依据：
+imports/leo-black-suit-20261201/receipts/01-head_angles.json
