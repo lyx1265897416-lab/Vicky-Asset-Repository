@@ -1,22 +1,21 @@
 ﻿深胡桃卷发·棕麂皮 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult male. reference-matched photographic realism with detailed skin and individual hair strands. dark walnut loose side swept waves, olive eyes, espresso suede jacket, stone tee. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. faded charcoal jeans and brown leather boots. Crisp facial and hair detail made in the original medium. White background.
+Long-legged adult male with dark walnut waves, olive eyes, brown suede jacket, stone T-shirt, faded charcoal jeans and brown lace-up boots. Full-length front pose, arms relaxed at sides on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 13 · frontal-cast16-20261130
 
 原始生成提示词：
-Character library asset. Use the supplied identity master exactly: dark walnut loose side swept waves, olive eyes, espresso suede jacket, stone tee. Preserve the included reference's individual face, its true age, exact hairstyle, styling, iris and complexion, matched reference rendering style (reference-matched photographic realism with detailed skin and individual hair strands). White seamless studio background and even neutral front light, sharp features, natural skin and individual hairs. One figure only, full-length straight frontal neutral standing pose, crown and entire shoes with minimal margins, arms resting at sides, gaze at eye level. Balanced tall adult model anatomy with substantial thighs and calves, natural head-shoulder ratio, neither exaggerated long legs nor squat proportions. Crisp recognizable face at native detail. Vertical 2:3. Complete outfit: faded charcoal jeans and brown leather boots. Single finished image sheet with no text, numbers, captions, border or extraneous props. Professionally consistent model across views.
+Create a new full-body white studio casting photograph from scratch based on the FACE of reference 1. He is a tall long-legged young adult male, a lean 190 cm menswear model with a relatively compact trunk and long femurs AND tibias. His legs must be unmistakably long even in flat boots. Compose at level camera with minimal perspective so close to half of his overall standing height is visibly BELOW the crotch seam. On the vertical portrait the crotch seam should be at the center line of the whole frame. The waist is above this, and the jacket hem lands high on the hip. Crucial visual pose: keep his feet hip-width apart so the starting point of the inseams is clearly visible. Natural-sized face and neck, masculine shoulder span, lifelike hands and boots. Copy reference's precise facial structure, olive eyes, shaggy dark walnut hair and relaxed neutral expression looking straight ahead. His specific clothes: dark chocolate matte suede collared short zip jacket worn unzipped over plain stone taupe crew-neck T-shirt, naturally high-waisted faded charcoal classic straight jeans, brown leather lace-up boots with flat soles. Jeans fully long to boot tops. Photo from head to soles, full hair included and small margins. High-detail realistic studio photography, vertical 2:3, centered standing pose with hands at sides, white seamless background, soft frontal light. No writing, panels, elongating camera distortion or graphics.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/13-full_body.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/13-suede-20261201/sources.json
