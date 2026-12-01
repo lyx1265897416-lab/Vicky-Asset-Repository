@@ -1,22 +1,21 @@
 ﻿暖棕碎卷·雾蓝针织 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult male. reference-matched photographic realism with detailed skin and individual hair strands. warm cinnamon loose tousled curls, hazel eyes, smoke blue crewneck knit. Full length front, side and rear, same outfit, aligned feet and crown, proportions matching the final body reference. dark straight navy trousers and grey low-top sneakers. Crisp facial and hair detail made in the original medium. White background.
+Warm brown curly hair, hazel eyes, naturally proportioned male build, navy windowpane vest with sage hood, white shirt with burgundy bow, layered belts, blue plaid waist wrap, pale wide jeans and red sneakers. Full-length front, true side and back aligned on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 14 · frontal-cast16-20261130
 
 原始生成提示词：
-Photographic reference sheet for one single adult character. First image is exact final design, body proportions, haircut, outfit, jewelry and footwear to reproduce across all views. Second image is only for sharply resolved facial identity; costume and hairstyle must follow image 1. Wide landscape, exactly THREE separate aligned FULL-BODY views, front, true right profile, straight rear. Crown and full shoes visible every view, identical proportions and footwear as reference 1, feet and crown aligned. Render native crisp faces. Soft even white studio, calm gaze for neutral shots, maximum fine native detail of eye lashes, eyes, skin and hair. No labels or dividers or graphical elements. Same person in every panel.
+Generate a NEW single landscape photographic character turnaround sheet, three equal-sized full-length studio photographs in one horizontal row. LEFT straight front, CENTER true 90-degree right-facing profile, RIGHT straight back. The subject is the exact young adult man with tousled warm brown curls from these references, same facial features, build, shoulder width, head size, natural torso, thighs and shins exactly matching the first newly approved-proportion full-length reference. Three normal adult physiques, same scale and body, all soles and hair included with breathing room. Arms relaxed down in every view, no hands in pockets. Reconstruct the specific outfit from the first image in realistic cloth: sage hood and patch pocket on navy windowpane sleeveless vest, white long sleeve shirt with button details and burgundy bow cord, layered tan rope, red and diagonal brown belts, asymmetrical blue tartan shirt tied at hips, pale washed blue loose full-length jeans with ankle eyelets, red and white sneakers. Show back of hood and tied shirt as worn; consistent accessories laterality. White seamless background and soft frontal studio lighting, parallel camera, same neutral expression. No labels, letters, arrows, panel borders or dividers. Avoid fashion illustration elongation; natural realistic proportions.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/14-body_turnaround.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/14-plaid-20261201/sources.json

@@ -1,22 +1,21 @@
 ﻿暖棕碎卷·雾蓝针织 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult male. reference-matched photographic realism with detailed skin and individual hair strands. warm cinnamon loose tousled curls, hazel eyes, smoke blue crewneck knit. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. dark straight navy trousers and grey low-top sneakers. Crisp facial and hair detail made in the original medium. White background.
+Warm brown curly hair, hazel eyes, naturally proportioned male build, navy windowpane vest with sage hood, white shirt with burgundy bow, layered belts, blue plaid waist wrap, pale wide jeans and red sneakers. Full-length front pose, arms relaxed at sides on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 14 · frontal-cast16-20261130
 
 原始生成提示词：
-Re-render one high-definition full-length vertical live-action character asset. Image 1 is the adult character, image 2 locks their detailed facial identity. Taller adult male, visibly lengthen both thighs and calves; target crotch-to-floor 49% of standing height versus prior shorter 44%. Preserve natural leg width and shoulder width, normal-sized head. Proportion reference #3 only for anatomy. Preserve #1 clothes, face and colors. Orthographic-like, true frontal, centered, neutral expression, level shoulders, standing with arms relaxed, full hair and shoes visible, clean white studio. Keep identity, face detail and skin texture clear. Single photograph, no text.
+Generate from scratch a single full-body natural studio photograph of the BROWN CURLY haired adult male in reference 1, wearing the layered clothes of reference 2. Use reference 3 (blond adult in gray) ONLY as an anatomical yardstick: copy its head-size-to-height, healthy shoulder span, naturally substantial trunk and pelvis, correct reach of arms and realistic thigh and shin proportions. Keep correct adult scale, neither abnormally elongated legs nor shortened legs. Anatomical crotch just below halfway from crown to floor; belt at natural waist, not high against ribs. No digital stretching. Image 1 alone sets his precise face, hazel eyes, chestnut tousled wavy curl pattern, neutral resting expression, full pink lips. Centered straight-on stance with relaxed arms hanging to sides, feet facing forward. Recreate ref 2 in real materials: white point-collar shirt with loose pearly button-trimmed sleeves and broad cuffs, slim burgundy neck cord tied into a bow, navy windowpane-check sleeveless vest with sage hood and sage patch pocket, sand wrap belt with tails, slim red belt and low diagonal broad brown belt. Blue plaid shirt tied draping asymmetrically at hips, black tab, pale washed-blue wide full-length jeans with metal eyelets near lower legs, red and white low-top sneakers. Keep a natural chest and abdomen length underneath the layers. Both soles and complete hair visible with modest headroom, vertical 2:3, level studio perspective and soft front light, plain white background and subtle contact shadow. No text, logos or reference art panels.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/14-full_body.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/14-plaid-20261201/sources.json
