@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-fine sparse line art with muted gold tones. short textured golden blond hair and light eyes, bare shoulders and characteristic bold floral tattoos. grey drawstring joggers and grey athletic shoes; shirtless with chest and upper arm tattoos matching original. Complete tall standing frontal figure with natural long legs and matching footwear.
+Athletic muscular man with tousled golden blond short hair, gray-olive eyes, tan skin, charcoal peony tattoos across both pectorals, shoulders, upper arms and upper back. Tall long-legged proportion, shirtless, warm grey wide-leg drawstring trousers with open hems falling over grey mesh running shoes. Full-length front on white.
 
-以本角色正面身份母版为准。
+全身沿用用户选定的宽裤长腿版本。侧背参考该正面和原有肩背花纹分别生成，三面统一比例排版。
 
 
 来源：白底插画角色37人 · 35
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; fine sparse line art with muted gold tones. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: grey drawstring joggers and grey athletic shoes; shirtless with chest and upper arm tattoos matching original.
+Draw a fresh finished full-color, full-length character illustration from a blank canvas. Image 1 cropped bust = identity, tattoo placements, colors and drawing style. Image 2 full figure = reference exclusively for anatomical silhouette, shoulder-to-head ratio, high waist, long lower body and relaxed wide trousers. Study the silhouette of image 2: small head, long elegant neck and collarbones, wide shoulders, tapering athletic V torso, narrow high hips and notably long legs. Place waistband at about 40% of full standing height from top, soles at bottom; leave a long run of fabric to the floor. Accurately translate that tall athletic frame onto the man from image 1. Retain HIS face, bare uncovered grey olive eyes looking at camera, tousled honey blond waved hair, tan skin, strong pectorals and distinct charcoal peony and curling floral tattoos on both pecs and upper arms. Calm closed lips. Hands relaxed by sides, front view, both feet planted, full crown through soles with slim margin. Outfit: shirtless, warm ash-gray loose drapey wide-leg drawstring pants with a gathered waistband, continuous broad fabric from thighs to open hems and a few large elegant vertical folds, slightly pooling across the tops of understated grey running shoes. No ribbed ankle cuffs. Preserve the fine warm manga contours and subtle cel shading of image 1 throughout, crisp facial details, seamless pure white background. Do not copy image 2's white hair, blindfold, facial identity, signature or monochrome sketch style. One centered vertical full body, no text.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/35-full_body.json
+imports/frontal-illustrated37-20261202/35-wide-leg-20261202/sources.json

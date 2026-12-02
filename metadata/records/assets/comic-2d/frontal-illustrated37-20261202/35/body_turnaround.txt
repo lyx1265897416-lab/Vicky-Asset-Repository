@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1890 × 1584
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-fine sparse line art with muted gold tones. short textured golden blond hair and light eyes, bare shoulders and characteristic bold floral tattoos. grey drawstring joggers and grey athletic shoes; shirtless with chest and upper arm tattoos matching original. Front, strict side profile and rear aligned full-length views.
+Athletic muscular man with tousled golden blond short hair, gray-olive eyes, tan skin, charcoal peony tattoos across both pectorals, shoulders, upper arms and upper back. Tall long-legged proportion, shirtless, warm grey wide-leg drawstring trousers with open hems falling over grey mesh running shoes. Matched front, strict left profile and rear views. Baselines aligned on white.
 
-以本角色正面身份母版为准。
+全身沿用用户选定的宽裤长腿版本。侧背参考该正面和原有肩背花纹分别生成，三面统一比例排版。
 
 
 来源：白底插画角色37人 · 35
 
 原始生成提示词：
-Match the attached male character identity, hair, eyes, skin, wardrobe and fine sparse line art with muted gold tones, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Render ONE full length true rear view. Back of skull, nape, paired shoulder blades, muscular dorsal anatomy, lumbar spine, glutes draped in trousers, backs of knees beneath loose cloth, heel counters of sneakers. No face, drawstrings, toe caps or shoelaces visible from behind for an orthographic character sheet. First image is the definitive full body model. Reproduce its EXACT high-rise broad and long taupe warm grey loose WIDE-LEG drawstring trousers with uninterrupted wide hems draping over grey trainers, same waistband height, same torso-to-leg and head-to-height proportions, same tan skin, golden blond wavy short hair and tattooed muscular shoulders. The second image indicates only original tattoo paths across rear shoulder blades and arms and profile face; ignore its previous shorter silhouette and tight ribbed cuff joggers. Both garments and proportions across all views MUST follow image 1. Bare torso. Keep upper back double matching dark peony floral motif wrapping over deltoids and down both upper arms. Neutral straight-on stance relative to the view, hands relaxed, straight posture, head level. Entire crown and soles, centered narrow figure against pure white, thin clear margin above crown and below feet. Same refined warm manga linework and restrained cel coloring as first. Single standing figure filling height, 2:3 vertical canvas; no labels, lines, shadows behind figure or additional figures.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/35-body_turnaround.json
+imports/frontal-illustrated37-20261202/35-wide-leg-20261202/sources.json
