@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-01
 
 文生图提示词：
-Long-legged adult male with dark walnut waves, olive eyes, brown suede jacket, stone T-shirt, faded charcoal jeans and brown lace-up boots. Full-length front pose, arms relaxed at sides on white.
+Long-legged adult male with dark walnut waves, olive eyes, open brown suede jacket and untucked taupe tee, faded charcoal jeans and brown lace-up boots. Full-length front pose, arms relaxed at sides on white.
 
-正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
+正面全身图采用用户确认的原始 PNG，三视图以该图为唯一参考生成。
 
 
 来源：正视角色16人 · 13 · frontal-cast16-20261130
 
 原始生成提示词：
-Create a new full-body white studio casting photograph from scratch based on the FACE of reference 1. He is a tall long-legged young adult male, a lean 190 cm menswear model with a relatively compact trunk and long femurs AND tibias. His legs must be unmistakably long even in flat boots. Compose at level camera with minimal perspective so close to half of his overall standing height is visibly BELOW the crotch seam. On the vertical portrait the crotch seam should be at the center line of the whole frame. The waist is above this, and the jacket hem lands high on the hip. Crucial visual pose: keep his feet hip-width apart so the starting point of the inseams is clearly visible. Natural-sized face and neck, masculine shoulder span, lifelike hands and boots. Copy reference's precise facial structure, olive eyes, shaggy dark walnut hair and relaxed neutral expression looking straight ahead. His specific clothes: dark chocolate matte suede collared short zip jacket worn unzipped over plain stone taupe crew-neck T-shirt, naturally high-waisted faded charcoal classic straight jeans, brown leather lace-up boots with flat soles. Jeans fully long to boot tops. Photo from head to soles, full hair included and small margins. High-detail realistic studio photography, vertical 2:3, centered standing pose with hands at sides, white seamless background, soft frontal light. No writing, panels, elongating camera distortion or graphics.
+Brand new full-body photographic casting plate. Build the underlying body first, tall and realistically long-legged, adult male fashion model with the standing proportions of the user's male reference: about 7.7 anatomical head lengths tall (exclude the thick wavy hair volume), neck normal in length, moderately broad straight shoulders, defined rib cage and pelvis. Natural crotch near 51 percent down from crown to soles, just below midpoint of height. Long thigh and lower leg both contribute to stride. Waist near the elbows; fingertips rest onto upper thighs. Hip line and crotch should read high enough to give the legs a visibly long but entirely plausible line. Straight-on white studio photograph in a vertical 2:3 frame. Male identity is reference 1 exclusively: faithful deep brown side-swept shaggy hair, olive eyes, neutral closed mouth, fair skin. Reference 2 shows general shoulder/head/hip balance only. Style the man in chocolate-brown unzipped suede collared jacket ending at upper hip (clean straight hem), greige crewneck tee, dark charcoal straight jeans that sit naturally at waist and run long to instep, dark brown lace boots. The most important visual is the distance from the crotch to boot sole, nearly half the entire head-to-toe silhouette, with a compact natural torso. Full hair and boots comfortably inside frame, arms relaxed at sides, facing dead ahead. Soft neutral even lighting, white seamless, lifelike natural human anatomy, no bag or other garments, no type or chart.
 
 生成依据：
-imports/frontal-cast16-20261130/13-suede-20261201/sources.json
+imports/frontal-cast16-20261130/13-suede-20261201-selected/sources.json

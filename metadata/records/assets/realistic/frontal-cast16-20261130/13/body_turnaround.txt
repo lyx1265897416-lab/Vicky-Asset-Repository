@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-01
 
 文生图提示词：
-Long-legged adult male with dark walnut waves, olive eyes, brown suede jacket, stone T-shirt, faded charcoal jeans and brown lace-up boots. Full-length front, true side and back aligned on white.
+Long-legged adult male with dark walnut waves, olive eyes, open brown suede jacket and untucked taupe tee, faded charcoal jeans and brown lace-up boots. Full-length front, true side and back aligned on white.
 
-正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
+正面全身图采用用户确认的原始 PNG，三视图以该图为唯一参考生成。
 
 
 来源：正视角色16人 · 13 · frontal-cast16-20261130
 
 原始生成提示词：
-A new landscape photographic turnaround sheet for the exact character in reference 1. Three equally sized, full-length photos on a common white studio floor: left direct FRONT looking forward, middle precisely 90 degree right-facing profile, right true BACK. Match reference 1 exactly, in particular the visibly LONG LEGS, relatively compact torso, same standing height, shoulder width, waist placement. In all three poses keep the jacket hem and pelvis at exactly matching height, visible inseam to boot soles just under half of standing height. Align crown heights, shoulders, hips, knees and soles across the three views. Hands relaxed by sides, share a single baseline. Reference 2 for facial identity. Walnut shaggy hair, olive eyes, neutral expression. Faithful replication of the unzipped short espresso brown suede collared jacket with subtle zip and two welt pockets, taupe crewneck tee tucked into high-waisted charcoal straight jeans and flat brown leather lace boots. Natural realistic adult proportions, neutral even studio illumination, generous full hair and sole visibility. No labels, dividers or type. One landscape image, clean reference photography.
+A single photorealistic studio character turnaround of the exact adult man in the user-selected full-body photograph. Reproduce the selected photograph faithfully in the left-hand front view and rotate that same model for the other two. Landscape layout: three complete standing views, front, true right-facing side profile and straight back. Scale ground to crown identically for all three, matching the reference's own head size, shoulder span, trunk and especially inseam-to-floor proportion: the crotch is approximately 54% down from crown to floor; the visible leg length is about 46% of total standing height. Use the selected proportions directly. All feet, full hair and soles in frame, neutral white seamless studio lighting like reference. Copy the tousled walnut hairstyle, narrow neutral face, olive eyes, espresso brown suede collared zip jacket worn open, taupe crewneck tee with untucked hem covering waistband, washed charcoal straight-leg jeans gathering lightly at the ankles, brown flat lace-up boots. Reproduce the model's hip-length jacket with plain straight hem and full sleeves stopping at wrists; back and profile consistent with the selected front. Neutral standing pose; feet parallel, arms relaxed, body square to respective camera, no hip tilt. Align jacket hem, knee and boot height. Single photographic triptych, no layout lines, text or accessories.
 
 生成依据：
-imports/frontal-cast16-20261130/13-suede-20261201/sources.json
+imports/frontal-cast16-20261130/13-suede-20261201-selected/sources.json
