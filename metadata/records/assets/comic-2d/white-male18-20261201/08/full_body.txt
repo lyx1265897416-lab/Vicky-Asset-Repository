@@ -1,0 +1,21 @@
+﻿玫粉狼尾·银耳环 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+delicate loose pink manga linework. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt. pale grey jeans and white canvas sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 08
+
+原始生成提示词：
+Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt; delicate loose pink manga linework. Complete outfit with pale grey jeans and white canvas sneakers. One vertical full-length neutral straight-on standing portrait with arms at sides. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+
+生成依据：
+imports/white-male18-20261201/receipts/08-full_body.json

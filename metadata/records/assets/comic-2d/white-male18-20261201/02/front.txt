@@ -1,0 +1,21 @@
+﻿银发侧分·黑白西装 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+monochrome graphite and textured ink wash. swept-back silver hair, long side fringe, black suit, white shirt and black tie. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 02
+
+原始生成提示词：
+Create ONE 3:4 portrait matching the supplied illustrated character identity and drawing style precisely. Mandatory seamless flat pure digital WHITE (#FFFFFF, RGB 255 255 255) background edge to edge, also between flyaway hairs; no shadows or gradients or texture on backdrop. Strictly pure front view as for passport photo, looking directly at camera, eye-level lens, no rotation, tilt or raised/lowered chin; both shoulders squared to camera. Expression neutral, brows relaxed, lips gently closed with no smile or tongue visible. Crop at upper chest with generous 7% white clearance above crown and margin at both sides, complete entire hairstyle including flyaways and nape. Preserve original hair, facial proportions, eye color, skin tone, clothing, worn glasses/earphones/earrings if present. Preserve exact drawing, ink or paint texture, coloring style and light on the character (if monochrome, retain monochrome). Hands, props, furniture, lettering outside frame. Single finished white background portrait.
+
+生成依据：
+imports/white-male18-20261201/receipts/02-front.json

@@ -1,0 +1,21 @@
+﻿蓝瞳银框·敞领黑外套 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+soft luminous digital illustration. swept black hair, blue eyes, silver rectangular glasses, white open-collar shirt and black coat. charcoal tailored trousers, black leather shoes. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 06
+
+原始生成提示词：
+Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. swept black hair, blue eyes, silver rectangular glasses, white open-collar shirt and black coat; soft luminous digital illustration. Complete outfit with charcoal tailored trousers, black leather shoes. A landscape triptych: three full-length figures, exact front view, strict right-facing profile, exact rear; copy second input full-body outfit and silhouette. All same scale, heads and feet aligned. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+
+生成依据：
+imports/white-male18-20261201/receipts/06-body_turnaround.json

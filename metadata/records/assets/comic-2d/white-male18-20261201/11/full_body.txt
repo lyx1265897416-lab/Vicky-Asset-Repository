@@ -1,0 +1,21 @@
+﻿铜红碎发·有线耳机 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：887 × 1774
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+warm colored fine line manhwa. copper tousled hair, russet eyes, white wired earbuds, black track jacket and white tee. black track pants and white sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 11
+
+原始生成提示词：
+Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. warm colored fine line manhwa. copper tousled hair, russet eyes, white wired earbuds, black track jacket and white tee. Lower outfit: black track pants and white sneakers. One single full-length figure, straight front-facing standing full-body, neutral expression; entire crown through both shoes, both arms down and both hands visible. Tall mature fashion figure, approximately 7.6-8 anatomical head-lengths tall, natural long legs and torso. Vertical portrait. Wear the specified trousers and footwear. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+
+生成依据：
+imports/white-male18-20261201/receipts/11-full_body.json

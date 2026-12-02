@@ -1,0 +1,21 @@
+﻿浅金粉瞳·炭灰马甲 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+delicate pale pastel manhwa. pale blond curtain hair, rose-pink eyes, charcoal shirt and waistcoat, black tie. Front, right-facing profile and rear head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 10
+
+原始生成提示词：
+Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. delicate pale pastel manhwa. pale blond curtain hair, rose-pink eyes, charcoal shirt and waistcoat, black tie. Horizontal head and shoulders triptych, exactly three equal panels arranged left to right: neutral straight frontal face looking at camera, strict right-facing 90 degree profile showing a single eye, and exact back of head with nape and no facial features visible. Same size, entire hair, equal white space between portraits. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+
+生成依据：
+imports/white-male18-20261201/receipts/10-face_turnaround.json

@@ -1,0 +1,21 @@
+﻿栗发绿瞳·白色衬衫 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+warm softly lit digital illustration. chestnut layered fringe, green eyes, golden warm complexion, open-neck white shirt. Nine equal-scale frontal expressions in a square three-by-three sheet.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 16
+
+原始生成提示词：
+Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. warm softly lit digital illustration. chestnut layered fringe, green eyes, golden warm complexion, open-neck white shirt. Square 3-by-3 expression sheet, nine complete equally sized front-facing portraits, 3 columns 3 rows, each at identical eye-level framing with full hair. Distinct expressions in order: neutral resting face, subtle warm smile, joyful laugh; mild surprise, worry, sadness; restrained anger, skeptical raised eyebrow, playful smirk. Make each believable and specific to the subject, preserve facial anatomy. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+
+生成依据：
+imports/white-male18-20261201/receipts/16-expression_grid.json

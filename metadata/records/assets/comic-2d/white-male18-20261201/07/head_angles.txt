@@ -1,0 +1,21 @@
+﻿雾粉短发·红瞳黑衫 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+fine mauve ink and soft flat colors. dusty pink short curtain hair, red irises, black wide crewneck. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 07
+
+原始生成提示词：
+Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. fine mauve ink and soft flat colors. dusty pink short curtain hair, red irises, black wide crewneck. Landscape 3-column by 2-row contact sheet, exactly six equally sized complete head-and-shoulder drawings. Top: straight front, 45 degrees facing left, 45 degrees facing right. Bottom: strict left profile, strict right profile, exact back view. Accurate ear positions and nape, identical clothes. Complete hair fully visible with margins in all six cells. Calm closed lips. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+
+生成依据：
+imports/white-male18-20261201/receipts/07-head_angles.json

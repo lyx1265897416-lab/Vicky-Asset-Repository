@@ -1,0 +1,21 @@
+﻿灰金蓝瞳·黑色战术服 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1088 × 1445
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+fine ink cel shading. ash blond long bangs, ice-blue eyes, fitted black high-neck technical uniform with chest harness and buckle. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：白底男角18人 · 00
+
+原始生成提示词：
+Edit the supplied manga illustration into a faithful standalone front elevation ID portrait of the exact same adult male character in the exact original illustration style. Strictly en face, camera at eye level, zero yaw pitch or roll, gaze directly into lens, neck straight, level eyes ears and shoulders, bridge of nose centered on vertical facial midline, both sides of jaw equally visible. Natural hair asymmetry is essential: same voluminous layered ash blond parted fringe, irregular long tapered center locks draping between his eyes, swept temple pieces and short nape. Match exact recognizable angular slim jaw, narrow icy blue eyes, eyebrow shape and adult male proportions. Neutral relaxed face, resting eyebrows, lips gently closed, no smile or frown. Drop raised hand entirely out of frame. Same black high neck tactical uniform, shoulder straps, horizontal chest strap and black buckle. Vertical ID-photo composition centered from upper chest up, generous 7% clean margin above highest hair tuft and enough on each side to show the complete hairstyle without any cropping, against flat off-white background. Preserve finely tapered dark manga linework, restrained cool muted colors, original hard edged cel shading, fine parallel ink hatching, original detailed dark fabric highlights. No photography or 3D, no text, just one finished portrait.
+
+生成依据：
+imports/white-male18-20261201/receipts/00-front.json
