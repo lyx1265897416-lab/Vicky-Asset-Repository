@@ -1,21 +1,21 @@
 ﻿蓝黑中分·墨色高领 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：3105 × 6210
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-02
 
 文生图提示词：
-cool painterly digital illustration. glossy blue-black parted hair, dark eyes, cool pale face, black high-neck top. black tailored trousers and dark leather ankle boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Blue-black parted hair, dark eyes, bare face without eyeglasses; gray pinstripe double-breasted suit, white shirt, red tie, polished black shoes, long black overcoat with wine-red lining draped over shoulders, silver lapel pin. Single full-length direct front, neutral pose. Re-render head detail guided by the approved face master. Composite at print resolution.
 
-以本角色正面身份母版为准。
+依已确认的无眼镜脸部母版重绘全身及高清头部，合成于纯白背景；三视图的正面与单人全身图一致。
 
 
 来源：白底男角18人 · 15
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. cool painterly digital illustration. glossy blue-black parted hair, dark eyes, cool pale face, black high-neck top. Lower outfit: black tailored trousers and dark leather ankle boots. One single full-length figure, straight front-facing standing full-body, neutral expression; entire crown through both shoes, both arms down and both hands visible. Tall mature fashion figure, approximately 7.6-8 anatomical head-lengths tall, natural long legs and torso. Vertical portrait. Wear the specified trousers and footwear. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+未取得
 
 生成依据：
-imports/white-male18-20261201/receipts/15-full_body.json
+imports/white-male18-20261201/15-coat-no-glasses-20261202/sources.json
