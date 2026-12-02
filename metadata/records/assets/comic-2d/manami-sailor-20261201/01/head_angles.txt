@@ -1,0 +1,21 @@
+﻿白石麻奈美 · 藏青水手服 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Full-color Japanese manga with clean fine lines and soft cel shading on white. Long straight blue-black hair, gently arched crown, blunt bangs, chestnut almond eyes, tiny mole below her left eye, ivory sailor blouse with navy double-stripe collar and wine neckerchief. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：水手服日漫角色 · 01
+
+原始生成提示词：
+Use the attached approved full-color 2D Japanese manga face as exact model sheet. Keep her facial structure, narrow brown almond eyes, tiny mole below outer corner of anatomical LEFT eye (viewer right only on front), thick sectioned blunt bangs, glossy long straight blue-black hair with subtle cool highlights, warm peach skin. Ivory sailor blouse with navy collar with TWO white stripes and wine-red triangular neckerchief. Match reference line weights, colors and cel shading. White studio background, crisp fine linework. No text, border, symbols or labels. The hair crown is rounded and modest, intermediate height just like reference. Wide 3-column by 2-row evenly spaced character head rotation sheet. Exactly six aligned equal-scale head and shoulder drawings, complete crowns and equal margins inside each cell. Row 1: straight front, three-quarter nose facing the left edge of the sheet, strict profile nose left. Row 2: three-quarter nose facing right, strict profile nose right, straight rear with no visible face. Calm closed lips on all. Preserve sided beauty mark.
+
+生成依据：
+imports/manami-sailor-20261201/receipts/01-head_angles.json

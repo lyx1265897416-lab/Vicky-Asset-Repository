@@ -1,0 +1,21 @@
+﻿白石麻奈美 · 藏青水手服 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Full-color Japanese manga with clean fine lines and soft cel shading on white. Long straight blue-black hair, gently arched crown, blunt bangs, chestnut almond eyes, tiny mole below her left eye, ivory sailor blouse with navy double-stripe collar and wine neckerchief. Navy knee-length pleated skirt, white calf socks and black loafers. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：水手服日漫角色 · 01
+
+原始生成提示词：
+Redraw the first reference full-body standing cel manga illustration in the same frontal pose at high resolution with two clear proportion corrections. The head including skull and facial features scales down uniformly by about 16% relative to shoulders and body, maintaining her gently curved crown and thin jaw; face exactly like second identity portrait, no flattening of skull. Make the legs visibly longer, distribute length between femur and lower legs, with hips slightly higher in composition and natural knee position. Aim elegant 7–7.5 head-length figure including whole head/hair. Knee-length navy pleated skirt remains knee length, same hem in relation to the knees. Keep the original school uniform cuts, colors, drape, long hair, and facial detail. Small grounding shadow, straight-on eye level, flat white seamless background, both shoes point forward and both soles/crown fully visible with a little margin. Full body, single figure, no text or panels. The change must be clear at thumbnail scale, but anatomically harmonious.
+
+生成依据：
+imports/manami-sailor-20261201/receipts/01-full_body.json

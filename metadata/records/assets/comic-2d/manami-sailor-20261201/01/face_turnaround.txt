@@ -1,0 +1,21 @@
+﻿白石麻奈美 · 藏青水手服 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Full-color Japanese manga with clean fine lines and soft cel shading on white. Long straight blue-black hair, gently arched crown, blunt bangs, chestnut almond eyes, tiny mole below her left eye, ivory sailor blouse with navy double-stripe collar and wine neckerchief. Front, right-facing profile and rear head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：水手服日漫角色 · 01
+
+原始生成提示词：
+Use the attached approved full-color 2D Japanese manga face as exact model sheet. Keep her facial structure, narrow brown almond eyes, tiny mole below outer corner of anatomical LEFT eye (viewer right only on front), thick sectioned blunt bangs, glossy long straight blue-black hair with subtle cool highlights, warm peach skin. Ivory sailor blouse with navy collar with TWO white stripes and wine-red triangular neckerchief. Match reference line weights, colors and cel shading. White studio background, crisp fine linework. No text, border, symbols or labels. The hair crown is rounded and modest, intermediate height just like reference. A single wide model sheet with exactly three equal sized head-and-shoulders bust illustrations in ONE horizontal row left to right: true frontal with direct gaze, strict 90-degree profile nose pointing right, exact rear view showing back of hair. All show complete crown, same chin height, neutral closed lips, eye level, identical head size, ample separation, no face visible from rear.
+
+生成依据：
+imports/manami-sailor-20261201/receipts/01-face_turnaround.json
