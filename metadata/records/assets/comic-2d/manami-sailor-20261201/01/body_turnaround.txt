@@ -2,12 +2,12 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-01
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：3072 × 1536
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-01
 
 文生图提示词：
-Full-color Japanese manga with clean fine lines and soft cel shading on white. Long straight blue-black hair, gently arched crown, blunt bangs, chestnut almond eyes, tiny mole below her left eye, ivory sailor blouse with navy double-stripe collar and wine neckerchief. Navy knee-length pleated skirt, white calf socks and black loafers. Front, strict side profile and rear aligned full-length views.
+Full-color Japanese manga with clean fine lines and soft cel shading on white. Long straight blue-black hair, gently arched crown, blunt bangs, chestnut almond eyes, tiny mole below her left eye, ivory sailor blouse with navy double-stripe collar and wine neckerchief. Navy knee-length pleated skirt, white calf socks and black loafers. Front, strict side profile and rear aligned full-length views. Match the approved shorter leg proportions.
 
 以本角色正面身份母版为准。
 
@@ -15,7 +15,7 @@ Full-color Japanese manga with clean fine lines and soft cel shading on white. L
 来源：水手服日漫角色 · 01
 
 原始生成提示词：
-Full body orthographic character turnaround model sheet of the exact revised full body from reference 1. Three evenly separated same-scale full figures side by side, left straight front, center TRUE 90 degree right-facing profile, right exact straight back: no face in back. All same head size, body height, shoulder and skirt hem height, sock tops and shoe soles on a level baseline. Maintain the long legs, petite proportionate head and calf length of the attached figure. Both arms down, empty hands, relaxed feet. Match reference 1 exactly for all outfit details, including dark navy double white stripe square sailor collar and cuffs on ivory long sleeve blouse, wine red tie, knee-length navy pleated skirt, white calf socks and black loafers. Long blue-black straight hair to waist at the back, neat blunt bangs, nuanced curved crown, dark brown eyes and mole below her anatomical left eye as in face reference 2. Full-color crisp Japanese manga cel illustration; background plain white. Landscape clean sheet with no labels, grids, text or frames. All three complete from hair through shoes.
+Native-scale front, true right-facing side and rear on white. Front is the approved shorter-leg source; side and rear were generated independently from that same source and assembled horizontally.
 
 生成依据：
-imports/manami-sailor-20261201/receipts/01-body_turnaround.json
+imports/manami-sailor-20261201/leg-revision/sources.json
