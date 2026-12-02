@@ -1,22 +1,21 @@
 ﻿栗棕短发·象牙白针织 · 正面全身照
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-11-30
+生成日期：2026-12-01
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-30
+提示词整理日期：2026-12-01
 
 文生图提示词：
-One adult female. reference-matched photographic realism with detailed skin and individual hair strands. jaw length chestnut bob and feather fringe, soft brown eyes, ivory round-neck cardigan. Full-length straight front studio model portrait, full crown to shoes, tall long-legged proportions matching the final body reference. warm taupe pleated midi skirt and cream ballet flats. Crisp facial and hair detail made in the original medium. White background.
+Adult woman with a compact chestnut bob, brown eyes, no headwear, taupe checked blazer, ivory ruffled jabot, wine bubble skirt, asymmetric stockings and ivory ankle boots. Full-length front pose, empty hands relaxed at her sides on white.
 
-独立外观描述与实际图生图提示词分别保存。
+正面全身图以面部和穿搭参考重新生成；全身三视图依新版全身图生成。
 
 
 来源：正视角色16人 · 06 · frontal-cast16-20261130
 
 原始生成提示词：
-Character library asset. Use the supplied identity master exactly: jaw length chestnut bob and feather fringe, soft brown eyes, ivory round-neck cardigan. Preserve the included reference's individual face, its true age, exact hairstyle, styling, iris and complexion, matched reference rendering style (reference-matched photographic realism with detailed skin and individual hair strands). White seamless studio background and even neutral front light, sharp features, natural skin and individual hairs. One figure only, full-length straight frontal neutral standing pose, crown and entire shoes with minimal margins, arms resting at sides, gaze at eye level. Balanced tall adult model anatomy with substantial thighs and calves, natural head-shoulder ratio, neither exaggerated long legs nor squat proportions. Crisp recognizable face at native detail. Vertical 2:3. Complete outfit: warm taupe pleated midi skirt and cream ballet flats. Single finished image sheet with no text, numbers, captions, border or extraneous props. Professionally consistent model across views.
+Regenerate full-length studio photograph of the woman from original frontal facial portrait and illustrated wardrobe reference; smaller head relative to shoulders, complete chestnut bob with bare crown, tailored checked blazer and wine bubble skirt, asymmetric calf styling, hands empty.
 
 生成依据：
-imports/frontal-cast16-20261130/receipts/06-full_body.json
-imports/frontal-cast16-20261130/visual-review.json
+imports/frontal-cast16-20261130/06-plaid-final-20261201/sources.json
