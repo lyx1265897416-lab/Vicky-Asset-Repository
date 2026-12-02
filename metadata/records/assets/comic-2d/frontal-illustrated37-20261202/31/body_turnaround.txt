@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-softly modeled athletic manhwa. piecey long black fringe, ice-blue eyes and dark singlet, crop to head and shoulders. dark tapered athletic pants and black trainers. Front, strict side profile and rear aligned full-length views.
+Full-length athletic adult male character with tousled black fringe, icy blue eyes, muscular broad shoulders, balanced long legs, charcoal tank, black tapered joggers and black trainers. Clean colored manhwa linework on pure white. Full-body front, profile and rear views.
 
-以本角色正面身份母版为准。
+正面沿用用户选定的黑色背心运动装全身原图；全身三视图依此全身图与角色正面头像生成。
 
 
 来源：白底插画角色37人 · 31
 
 原始生成提示词：
-Match the attached male character identity, hair, eyes, skin, wardrobe and softly modeled athletic manhwa, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Create the matching production turnaround for the approved full-body athlete in reference 1. Reference 2 is solely the canonical face and hair detail. Single landscape sheet on pure white with exactly THREE head-to-sole drawings, left directly front, center precise 90-degree profile looking right, right directly back. Shared ground line, same height, head width, shoulder mass, arm length, knee height and identical long leg-to-torso proportions as the approved figure. Do not shorten the legs or enlarge the head in conversion to landscape. Give figures sufficient white space all around and between. Duplicate this specific tousled black fringe, blue eyes, neutral angular face, muscular athletic arms, the dark charcoal sleeveless scoop-neck tank with layered untucked hem folds, matte black tapered joggers, and black lace-up running shoes. Reconstruct a simple matching athletic tank back and matching jogger seams, modest ankle folds and black soles; no logos, jewelry, stripes, captions or extra accessories. Relaxed arms by thighs, hips level, straight stable standing, orthographic eye-level, consistent scale, crisp and clean colored manhwa illustration, emphasis on likeness and tailoring.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/31-body_turnaround.json
+imports/frontal-illustrated37-20261202/31-athletic-20261202/sources.json
