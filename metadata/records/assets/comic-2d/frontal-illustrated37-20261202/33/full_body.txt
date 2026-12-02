@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-fine spare ink with flat muted colors. ink-drawn man, wavy dark curtains, floral neck tattoo, bare shoulders. charcoal workout pants and dark trainers; bare chest and neck tattoo. Complete tall standing frontal figure with natural long legs and matching footwear.
+Tall athletic adult man, warm beige skin, tousled center-parted black hair, narrow dark eyes and a charcoal botanical rose on his right neck extending to the collarbone. Bare muscular torso, long legs, black straight-leg drawstring trousers with open hems and black sneakers. Clean warm-shaded manga drawing on pure white. Full body, straight frontal view.
 
-以本角色正面身份母版为准。
+正面沿用已确认的长腿定稿，独立生成右侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 33
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; fine spare ink with flat muted colors. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal workout pants and dark trainers; bare chest and neck tattoo.
+Create ONE NEW full-length front-view character illustration from scratch with newly drawn anatomy. Image ONE is identity master and drawing style: black tousled center-parted fringe, narrow dark eyes, warm beige skin, slim angular jaw, fine charcoal botanical rose ONLY on HIS RIGHT neck (viewer left) toward right collarbone. Exactly his facial features, sharp clean face/hair line detail, soft warm cel shading. Rest of chest, arms and torso clear skin. Image TWO is exclusively the approved body proportions ruler: reproduce its tall elegant silhouette, small head in relation to muscular broad shoulders, long clavicles, flat tapered waist, high pelvis, very long balanced thighs and calves. Use same relative pixel landmarks for head size, shoulder, waistband, knee and heel as second image. Approximately eight head lengths. Anatomically convincing mature athletic man, defined pecs and abs. No blond hair, arm or chest tattoos from image 2. Retain character one's clothing: shirtless, soft black relaxed straight-leg athletic pants with black drawstring elastic waistband at high hip, natural vertical drape, loose open hems resting on black lace-up sneakers; these pants are straight fit rather than billowing palazzo. Neutral eye-level full frontal standing, level gaze, calm expression, fingers relaxed at sides ending at upper to mid thigh, both shoes on same ground line. Centered 2:3 full body design sheet including all hair and shoe soles, solid white background, no graphics/text. Prioritize accurate long-legged body ratio matching image 2 while preserving character 1's identity and mature muscle structure.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/33-full_body.json
+imports/frontal-illustrated37-20261202/33-long-leg-20261202/sources.json
