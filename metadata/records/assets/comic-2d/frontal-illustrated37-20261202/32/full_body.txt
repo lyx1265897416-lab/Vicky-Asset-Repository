@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-glossy high-definition cel rendering. dark swept-back short hair, olive eyes, olive tee. olive fatigue pants and black combat boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Athletic adult man with tan skin, brushed-back blue-black hair, olive eyes and a calm face. Olive crewneck T-shirt, olive cargo trousers with flap thigh pockets and bloused cuffs, black lace-up combat boots. Balanced head size and leg length following the approved revised front, crisp warm manga rendering on white. Frontal full-length view.
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，独立生成右侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 32
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; glossy high-definition cel rendering. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: olive fatigue pants and black combat boots.
+Draw the final refined version of this exact standing man, same full-body portrait size and same character design. Make a SMALL correction. Body should still look tall, with long legs. If his hair to chin is currently 180 pixels, target 200 pixels. If his crotch is currently at 690 pixels in a 1536-high image, target 750 pixels. Keep top of hair around y=18 and the soles at y=1518. Shorten leg length from hip to ground just 7%, divided between thigh and shin, subtly lengthen torso accordingly; slightly enlarge head by 10% in both dimensions for a balanced ~7.5-head proportion. Keep overall shoulder width, fitness and same well-defined face. Regenerate as a clean fresh illustration preserving likeness, olive green narrow eyes, slick brushed back black hair with blue sheen, tan skin, fitted olive tee worn over matching olive cargo trousers with pair of flapped thigh pockets, black lace-up combat boots, perfectly frontal, eye level, hands relaxed at sides, neutral face, seamless pure white background. Precise facial linework and same glossy colored manga rendering. Vertical 2:3 frame, entire figure from top of hair to soles. Single finished portrait.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/32-full_body.json
+imports/frontal-illustrated37-20261202/32-olive-revised-20261202/sources.json
