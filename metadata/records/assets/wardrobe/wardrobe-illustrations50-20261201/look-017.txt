@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图17 · 灰毛领短外套与粉带格衬燕尾裙 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1051 × 1496
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 灰色毛领毛袖口收腰上衣、双排扣粉色交叉系带长后摆格衬罩裙、黑色短衬裙、不对称灰白袜、粉黑拼色细跟鞋。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图17
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use the one outfit shown; inset portraits are the same outfit. Show just the clothes and footwear as a coherent naturally worn hollow outfit. 灰色毛领毛袖口收腰上衣、双排扣粉色交叉系带长后摆格衬罩裙、黑色短衬裙、不对称灰白袜、粉黑拼色细跟鞋。Exclude all of these detachable accessories: 浅灰贝雷帽；心形胸针。
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/look-017.json
+imports/wardrobe-illustrations50-20261201/sources.json

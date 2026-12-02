@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图24 · 白狼披肩黑金礼服 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1064 × 1479
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 黑金礼仪制服外套、黑长裤、银黑护膝长靴与宝蓝内衬披风。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图24
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use the one outfit shown; inset portraits are the same outfit. Show just the clothes and footwear as a coherent naturally worn hollow outfit. 黑金礼仪制服外套、黑长裤、银黑护膝长靴与宝蓝内衬披风。Exclude all of these detachable accessories: 白色仿狼毛肩披；银色礼仪护臂；金属蓝石手杖；黑色单眼罩；金色流苏腰链。
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/look-024.json
+imports/wardrobe-illustrations50-20261201/sources.json

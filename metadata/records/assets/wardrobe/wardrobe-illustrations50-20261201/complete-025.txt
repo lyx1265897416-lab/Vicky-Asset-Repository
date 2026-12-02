@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图25 · 粉白珍珠束带鱼尾礼服 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 白色泡袖高领礼服、粉白缎面束身上衣、十字袖带和扣襻、束带窄裙接褶裥鱼尾。配饰：串珠环腰链与深色水滴坠；白色软帽
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图25
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use the one outfit shown; inset portraits are the same outfit. Complete outfit hero photo. Show a single coherent hollow styled outfit with empty neckline and sleeves: 白色泡袖高领礼服、粉白缎面束身上衣、十字袖带和扣襻、束带窄裙接褶裥鱼尾。Arrange its matching accessories on outfit or neatly to the side: 串珠环腰链与深色水滴坠；白色软帽。
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/complete-025.json
+imports/wardrobe-illustrations50-20261201/sources.json

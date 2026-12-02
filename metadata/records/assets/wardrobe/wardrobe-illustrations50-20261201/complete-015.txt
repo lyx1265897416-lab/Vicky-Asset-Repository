@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图15 · 荧光绿滚边黑披肩与十字牛仔裤 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1051 × 1496
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 尖角黑披肩式短外套、白色内搭、做旧蓝色十字镂空牛仔裤、黑色宽筒褶靴。配饰：长耳形黑色铆钉帽；荧光绿手套；菱形扣荧光绿腰带；银色多扣颈饰
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图15
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use the one outfit shown; inset portraits are the same outfit. Complete outfit hero photo. Show a single coherent hollow styled outfit with empty neckline and sleeves: 尖角黑披肩式短外套、白色内搭、做旧蓝色十字镂空牛仔裤、黑色宽筒褶靴。Arrange its matching accessories on outfit or neatly to the side: 长耳形黑色铆钉帽；荧光绿手套；菱形扣荧光绿腰带；银色多扣颈饰。
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/complete-015.json
+imports/wardrobe-illustrations50-20261201/sources.json

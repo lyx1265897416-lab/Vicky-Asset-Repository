@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图01 · 夜蓝流苏黑金闪纹短裙 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1040 × 1512
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 黑金闪纹贴身短裙、黑色透蕾丝高领长袖、银色靴口的黑色高筒靴。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图01
+
+原始生成提示词：
+Photorealistic e-commerce studio photograph, portrait white seamless background, clothing hollow invisible mannequin, with no mannequin parts, person, skin, text or graphics. Reconstruct only the garments and footwear from this fashion illustration: black glitter fitted mini dress with lace sleeves, tall black boots with silver cuffs. Preserve sewn details. Omit cape-like detachable scarf, jewelry, handbag, headwear and all detached accessories. Show entire ensemble straight on.
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/look-001.json
+imports/wardrobe-illustrations50-20261201/sources.json

@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图28右 · 金肩章灰西装与正红衬衣 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1061 × 1482
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 灰色金肩章长西装、驼色菱纹马甲、红衬衣和黑领带、灰阔腿裤和深色尖头靴。配饰：红框墨镜；棕色皮手套；银色腕表；银色装饰腰链
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图28右
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use ONLY the outfit of the right person in this two-person image. Ignore the other person. Complete outfit hero photo. Show a single coherent hollow styled outfit with empty neckline and sleeves: 灰色金肩章长西装、驼色菱纹马甲、红衬衣和黑领带、灰阔腿裤和深色尖头靴。Arrange its matching accessories on outfit or neatly to the side: 红框墨镜；棕色皮手套；银色腕表；银色装饰腰链。
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/complete-029.json
+imports/wardrobe-illustrations50-20261201/sources.json

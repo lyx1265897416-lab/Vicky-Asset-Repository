@@ -1,0 +1,22 @@
+﻿时装插画50图 · 图40 · 黑色丝绒颈带 · 独立配饰
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-01
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-01
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 黑色丝绒颈带。仅画此件配饰，成对单品并列。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。原画署名、展示标记保留于本批独立参考。
+
+
+来源：时装插画50图 · 图40
+
+原始生成提示词：
+product-mockup. Make one photorealistic catalogue photograph, neutral studio lighting, pure white background, full uncropped objects front view with comfortable margins. No people, skin, bodies, visible mannequins, stands, illustration, background graphics or typography. Reference is only visual design input. Exclude all animals, weapons, handheld electronics except named fashion accessories, incidental props and background decoration. Reconstruct the obscured seams conservatively. Use the one outfit shown; inset portraits are the same outfit. Isolate ONLY this exact fashion accessory: 黑色丝绒颈带。Closely match its design, colors and proportions shown on the outfit. Frame it large, show the entire product; matched gloves or earrings as a pair. No outfit, no clothing or other objects.
+
+生成依据：
+imports/wardrobe-illustrations50-20261201/events/acc-140.json
+imports/wardrobe-illustrations50-20261201/sources.json
