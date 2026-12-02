@@ -1,21 +1,21 @@
 ﻿深肤乱发·白色圆领 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：9315 × 6210
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-02
 
 文生图提示词：
-bold lively ink and cel shading. tousled spiky black hair, deep brown eyes, warm tan skin, white T-shirt. faded blue jeans and white low sneakers. Front, strict side profile and rear aligned full-length views.
+Warm tan complexion, tousled black hair, dark eyes. Orange short-sleeved uniform shirt, navy POLICE vest, blue cap with pizza emblem, orange motif and black checks, plain crown without mascot, no sunglasses. Blue-grey utility trousers, belt and thigh pouches, fingerless gloves, empty hands, black boots with orange laces. Matched front, right profile and rear views, complete heels on rear. High-resolution facial detail, plain white background.
 
-以本角色正面身份母版为准。
+依已确认的无眼镜脸部母版重绘全身及高清头部，合成于纯白背景；三视图的正面与单人全身图一致。
 
 
 来源：白底男角18人 · 14
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. bold lively ink and cel shading. tousled spiky black hair, deep brown eyes, warm tan skin, white T-shirt. Lower outfit: faded blue jeans and white low sneakers. Wide horizontal full-body turnaround sheet of precisely three complete equal-height figures in one row: perfectly frontal, strict side profile facing right, and exact rear. Second input is the canonical full-length figure and wardrobe. Replicate its proportions, outfit length, colors and shoes. Keep 7.6-8 head-length body proportions. Arms down, all hair and all shoes fully in frame. Matched scale and baseline. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Correct anatomical errors in THIS rear-view drawing. Keep complete identical character and exact existing scale, position, cap/head, whole upper body, proportions, original ink and color and pure white background. The LOWER body was accidentally drawn partly front-facing. Redraw from belt down as a true back view of a man standing with his back to us. Show the plain BACK of the utility belt and belt loops, buckle is on his belly and invisible. Seat seam and two rear trouser pockets, rear wrinkles behind knees and calves; utility pouches are on lateral outer thighs, straps go around backs. CRUCIAL: show the smooth solid BLACK HEEL COUNTERS, straight vertical back seams and rear soles of both boots. NO shoelaces, no orange laces seen from behind, no toes pointing toward viewer, no boot tongues visible. Both feet point away from viewer. Keep exactly matching leg length and height relative to first image, complete feet. This is ONLY the single rear silhouette for a 3-view model sheet. Cap top plain blue, no white mascot; hands empty; preserve original face-hidden rear head and collar placement.
 
 生成依据：
-imports/white-male18-20261201/receipts/14-body_turnaround.json
+imports/white-male18-20261201/14-orange-cap-20261202/sources.json

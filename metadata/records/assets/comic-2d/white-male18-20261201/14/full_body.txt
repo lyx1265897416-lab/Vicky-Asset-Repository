@@ -1,21 +1,21 @@
 ﻿深肤乱发·白色圆领 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：3105 × 6210
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-02
 
 文生图提示词：
-bold lively ink and cel shading. tousled spiky black hair, deep brown eyes, warm tan skin, white T-shirt. faded blue jeans and white low sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Warm tan complexion, tousled black hair, dark eyes. Orange short-sleeved uniform shirt, navy POLICE vest, blue cap with pizza emblem, orange motif and black checks, plain crown without mascot, no sunglasses. Blue-grey utility trousers, belt and thigh pouches, fingerless gloves, empty hands, black boots with orange laces. Full-length straight front. High-resolution facial detail, plain white background.
 
-以本角色正面身份母版为准。
+依已确认的无眼镜脸部母版重绘全身及高清头部，合成于纯白背景；三视图的正面与单人全身图一致。
 
 
 来源：白底男角18人 · 14
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. bold lively ink and cel shading. tousled spiky black hair, deep brown eyes, warm tan skin, white T-shirt. Lower outfit: faded blue jeans and white low sneakers. One single full-length figure, straight front-facing standing full-body, neutral expression; entire crown through both shoes, both arms down and both hands visible. Tall mature fashion figure, approximately 7.6-8 anatomical head-lengths tall, natural long legs and torso. Vertical portrait. Wear the specified trousers and footwear. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Perform a precision edit and high-resolution redraw of the FIRST square tile, which is a head crop from a full-length design. REMOVE THE ENTIRE SMALL WHITE ANIMAL OBJECT sitting on the UPPER RIGHT CROWN of the blue cap. Reconstruct continuous smooth unadorned dark teal-blue baseball cap fabric there, following the natural dome outline, white backdrop above. No white bumps, mascot, white badge, or patch there. Keep existing pizza-slice patch, orange logo, black checks and brim in exactly their original places. Use image 2 as the exact reference for face identity and eye/eyebrow and hair line detail: warm tan guy, dark half-lidded eyes, strong brows, tousled black hair. No glasses. Refine original 2D ink lines and iris and hair edges crisply at portrait resolution while staying faithful to original flat cel-colored manga style. Same neutral expression, eye-level front, same orange collar and vest straps. Output SQUARE image with exactly same visual scale, framing and placement as image 1, with shoulders intersecting lower corners same as image 1. Highest native resolution. Pure solid white #FFFFFF background. No other changes.
 
 生成依据：
-imports/white-male18-20261201/receipts/14-full_body.json
+imports/white-male18-20261201/14-orange-cap-20261202/sources.json
