@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：709 × 2216
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-loose ink drawing with muted warm washes. spare ink and warm paper-toned skin rendering, slick parted dark hair, pale shirt, black tie and dark suspender straps. black tailored trousers and black oxfords. Complete tall standing frontal figure with natural long legs and matching footwear.
+Warm finely inked white-background illustration of the same mature man with swept black hair, one loose forehead lock, narrow brown eyes, calm angular face. Tall balanced model proportions. Open-collar burgundy shirt with rolled cuffs, black pointed waistcoat with shoulder harness, two horizontal buckled straps and upper arm bands, black gloves, wristwatch, tailored black trousers and polished lace-up black boots. Single standing front view.
 
-以本角色正面身份母版为准。
+正面沿用用户选定的酒红衬衫黑马甲全身原图；全身三视图依此全身图与角色正面头像生成。
 
 
 来源：白底插画角色37人 · 36
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; loose ink drawing with muted warm washes. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: black tailored trousers and black oxfords.
+Commission a fresh full-length white-background fashion character illustration of the man in the first PORTRAIT reference, dressed in the second reference's burgundy shirt, harness waistcoat, gloves, tailored black slacks and polished black laceup boots. Show him STANDING straight head to toe. Straight front elevation with calm gaze, horizontal eyes, square shoulders and arms hanging naturally by thighs. Center figure near full frame. Anatomy: build on an EIGHT-HEAD men's fashion figure, from the top of hair to chin = exactly one eighth of the figure height. At 1600 units standing height, head is 200 units high including all hair, shoulder span 440 units, crotch about 790 from crown, soles at 1600; shoulder line gently slopes, defined pectoral cage and lean waist. Face and hair all match reference 1: olive beige skin, dark sweptback hair with one thin falling lock, hooded almond-shaped brown eyes, black brows, angular jaw and neutral closed lips. Very finely resolved inkwork, carefully detailed irises eyelids brows and individual hair strands, reference 1's elegant softly shaded hand-drawn ink style. Outfit as worn standing: wine-red open collar shirt, long sleeves with crisp turned up forearm cuffs, black V-neck tailored vest pointed hem, twin narrow leather shoulder straps with buckles, two thin horizontal buckle belts high and low across the vest, a neat silver-buckled armband on each bicep, watch at left wrist, black gloves. Trousers straight slim with natural break at boots. Minimal white margin around crown and soles, level ground, feet parallel forward. One figure only.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/36-full_body.json
+imports/frontal-illustrated37-20261202/36-burgundy-20261202/sources.json

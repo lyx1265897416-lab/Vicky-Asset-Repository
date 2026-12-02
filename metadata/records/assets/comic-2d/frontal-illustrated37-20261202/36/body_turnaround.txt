@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-loose ink drawing with muted warm washes. spare ink and warm paper-toned skin rendering, slick parted dark hair, pale shirt, black tie and dark suspender straps. black tailored trousers and black oxfords. Front, strict side profile and rear aligned full-length views.
+Warm finely inked white-background illustration of the same mature man with swept black hair, one loose forehead lock, narrow brown eyes, calm angular face. Tall balanced model proportions. Open-collar burgundy shirt with rolled cuffs, black pointed waistcoat with shoulder harness, two horizontal buckled straps and upper arm bands, black gloves, wristwatch, tailored black trousers and polished lace-up black boots. Aligned front, side and rear views.
 
-以本角色正面身份母版为准。
+正面沿用用户选定的酒红衬衫黑马甲全身原图；全身三视图依此全身图与角色正面头像生成。
 
 
 来源：白底插画角色37人 · 36
 
 原始生成提示词：
-Match the attached male character identity, hair, eyes, skin, wardrobe and loose ink drawing with muted warm washes, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Produce a single landscape high resolution production character turnaround sheet on pure white. Exactly three equal-height full-length drawings of the SAME man from image 1, left strict front elevation, middle strict 90-degree side profile facing right, right strict back view. Hair tops and boot soles perfectly aligned on shared lines, equal scale, space between silhouettes, full hair and shoes visible. Image 1 is the approved absolute authority for body proportions, outfit, boots and pose; image 2 is for facial identity and fine facial ink detail only. Faithfully reproduce the exact standing long-legged fashion male, slicked dark hair with loose frontal lock, calm angular face, burgundy open collar shirt, folded wine cuffs, black fitted pointed hem waistcoat, shoulder harness with silver buckles, upper arm bands and TWO horizontal leather belts over the vest, black gloves and left wristwatch, long black straight trousers, black lace-up boots. Interpret harness consistently around sides and back, keep back of vest clean, anatomically sized hands. Relaxed arms down in every view. Flat eye-level orthographic, ink detail and warm shading matches reference, no text, numbers, labels, board lines or insets.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/36-body_turnaround.json
+imports/frontal-illustrated37-20261202/36-burgundy-20261202/sources.json
