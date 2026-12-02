@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图08三 · 浅蓝工装夹克与星形贴布阔腿裤 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 棕翻领天蓝工装夹克，粉色细格衬衣叠奶油色V领针织背心，浅蓝阔腿裤带卡通星形和火箭贴布，黑色厚底鞋。配饰：青蓝星纹装饰领带；彩色圆徽章组；蓝框胸牌；银色双垂裤链；格纹拼条纹腰挂带；蓝绿色手提包；银色十字垂饰与细发夹组
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图08三
+
+原始生成提示词：
+Single photorealistic front-facing catalogue studio product photograph on pure white. The attached illustration is fashion design input. Use ONLY the third from left outfit in a five-person lineup. Match specific silhouettes, fabric colors, proportions and constructions. No figures, mannequins, body parts, skin, hair, ears, tail, lettering, signatures, brand logos, electronics other than listed accessories, food, mugs, or background. Leave small margins around entire product. Show the complete look, invisible-mannequin garments in wearable arrangement, plus just one of each accessory neatly arranged to the side or worn. 棕翻领天蓝工装夹克，粉色细格衬衣叠奶油色V领针织背心，浅蓝阔腿裤带卡通星形和火箭贴布，黑色厚底鞋。Accessories: 青蓝星纹装饰领带；彩色圆徽章组；蓝框胸牌；银色双垂裤链；格纹拼条纹腰挂带；蓝绿色手提包；银色十字垂饰与细发夹组。No unshown shoes.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/complete-021.json
+imports/wardrobe-campus8-20261202/sources.json

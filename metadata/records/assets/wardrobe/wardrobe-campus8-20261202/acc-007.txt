@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图01上右 · 细线有线耳机 · 独立配饰
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Single catalogue product photo of one pair of very fine off-white wired earbuds with two tiny earpieces and one lightly coiled thin ivory cord. Object fills the frame, completely isolated on pure white. Soft neutral lighting, entire item visible, no model or other objects.
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图01上右
+
+原始生成提示词：
+Single catalogue product photo of one pair of very fine off-white wired earbuds with two tiny earpieces and one lightly coiled thin ivory cord. Object fills the frame, completely isolated on pure white. Soft neutral lighting, entire item visible, no model or other objects.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/acc-007-review.json
+imports/wardrobe-campus8-20261202/sources.json

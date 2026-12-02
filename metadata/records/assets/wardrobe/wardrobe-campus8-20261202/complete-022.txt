@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图08四 · 黑色运动连帽衫与蓝格衬衣叠搭 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 黑色连帽拉链外套袖侧暗蓝双线，浅蓝高领内搭，蓝色格纹衬衫系腰，灰色星纹宽裤和黑色运动鞋。配饰：粉白包耳耳机；圆框眼镜；粉色背包；银色双垂裤链
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图08四
+
+原始生成提示词：
+Single photorealistic front-facing catalogue studio product photograph on pure white. The attached illustration is fashion design input. Use ONLY the fourth from left outfit in a five-person lineup. Match specific silhouettes, fabric colors, proportions and constructions. No figures, mannequins, body parts, skin, hair, ears, tail, lettering, signatures, brand logos, electronics other than listed accessories, food, mugs, or background. Leave small margins around entire product. Show the complete look, invisible-mannequin garments in wearable arrangement, plus just one of each accessory neatly arranged to the side or worn. 黑色连帽拉链外套袖侧暗蓝双线，浅蓝高领内搭，蓝色格纹衬衫系腰，灰色星纹宽裤和黑色运动鞋。Accessories: 粉白包耳耳机；圆框眼镜；粉色背包；银色双垂裤链。No unshown shoes.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/complete-022.json
+imports/wardrobe-campus8-20261202/sources.json

@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图04右 · 米色双排扣短风衣与雾白褶裙 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 米色高领双排扣短风衣，配套同布腰带和袖袢、深色纽扣，雾白及膝宽褶裙、白短袜和深灰踝靴。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图04右
+
+原始生成提示词：
+Single photorealistic front-facing catalogue studio product photograph on pure white. The attached illustration is fashion design input. Use ONLY the right outfit . Match specific silhouettes, fabric colors, proportions and constructions. No figures, mannequins, body parts, skin, hair, ears, tail, lettering, signatures, brand logos, electronics other than listed accessories, food, mugs, or background. Leave small margins around entire product. Hollow invisible-mannequin garments and footwear only: 米色高领双排扣短风衣，配套同布腰带和袖袢、深色纽扣，雾白及膝宽褶裙、白短袜和深灰踝靴。Omit detached items: 藏蓝短檐八角帽；浅蓝波点蝴蝶结发饰；蝴蝶结翻盖手提包。No unshown shoes.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/look-012.json
+imports/wardrobe-campus8-20261202/sources.json

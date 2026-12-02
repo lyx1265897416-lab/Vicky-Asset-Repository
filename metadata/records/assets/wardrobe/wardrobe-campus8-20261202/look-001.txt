@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图01上左 · 蓝绿滚边白T与按扣阔腿运动裤 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1078 × 1459
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 白色修身短袖T恤，青蓝色领口袖缘与肩条，黑色抽绳超宽运动裤带灰色三侧条与分段按扣，灰白系带运动鞋。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图01上左
+
+原始生成提示词：
+Edit the supplied complete outfit catalogue photo. Remove the column of accessories from the right. Keep one single front view of the white teal-trim ringer tee, black drawstring side-snap wide leg track pants and grey-white sneakers, as one ghost-display ensemble centered on pure white. All pieces completely visible. The silhouette, proportions, colors and construction must match the supplied clothing exactly. No bag, cap, wristbands. No alternate views. This is one front view only.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/look-001-review.json
+imports/wardrobe-campus8-20261202/sources.json

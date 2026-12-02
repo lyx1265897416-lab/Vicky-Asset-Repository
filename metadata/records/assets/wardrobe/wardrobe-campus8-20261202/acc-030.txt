@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图07左 · 银色小耳圈 · 独立配饰
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+A product photograph of one pair of small sterling silver hoop earrings. One isolated product on a completely white seamless background for a store selling this exact object. Fill 80% of the frame. Show the entire object in sharp focus with realistic materials, soft neutral light and minimal contact shadow. No other objects, no model, no hands, no typography. 银色小耳圈。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图07左
+
+原始生成提示词：
+A product photograph of one pair of small sterling silver hoop earrings. One isolated product on a completely white seamless background for a store selling this exact object. Fill 80% of the frame. Show the entire object in sharp focus with realistic materials, soft neutral light and minimal contact shadow. No other objects, no model, no hands, no typography. 银色小耳圈。
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/acc-030-review.json
+imports/wardrobe-campus8-20261202/sources.json

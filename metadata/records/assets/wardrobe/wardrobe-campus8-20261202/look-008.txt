@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图02右 · 薄荷星纹连帽衫与蝴蝶结长裤 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 灰白条纹薄荷星纹拉链连帽开衫，黑色亨利领长袖白边内搭，黑色微喇蝴蝶结长裤与黑系带平底鞋。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图02右
+
+原始生成提示词：
+Single photorealistic front-facing catalogue studio product photograph on pure white. The attached illustration is fashion design input. Use ONLY the right outfit . Match specific silhouettes, fabric colors, proportions and constructions. No figures, mannequins, body parts, skin, hair, ears, tail, lettering, signatures, brand logos, electronics other than listed accessories, food, mugs, or background. Leave small margins around entire product. Hollow invisible-mannequin garments and footwear only: 灰白条纹薄荷星纹拉链连帽开衫，黑色亨利领长袖白边内搭，黑色微喇蝴蝶结长裤与黑系带平底鞋。Omit detached items: 黑色细长方框眼镜；白色星纹双蝴蝶结腋下包。No unshown shoes.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/look-008.json
+imports/wardrobe-campus8-20261202/sources.json

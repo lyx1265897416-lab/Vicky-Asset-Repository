@@ -1,0 +1,22 @@
+﻿运动学院8图 · 图07右 · 海军蓝短夹克与叠穿工装裤 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1139 × 1381
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic wardrobe product catalogue, white seamless background and soft neutral studio light. Entire item visible with its colors, textures and construction. Hollow display without person or mannequin. 海军蓝短款拉链外套内叠灰色连帽衫和黑T，深蓝侧袋工装长裤，深灰运动鞋。只展示服装与鞋袜，省略可拆卸配件。
+
+依据本批用户提供的时装插画制作白底商品图。材质、遮挡结构和背面细节为制作推定。参考来源由附件指纹和图中位置标记。
+
+
+来源：运动学院8图 · 图07右
+
+原始生成提示词：
+Single photorealistic front-facing catalogue studio product photograph on pure white. The attached illustration is fashion design input. Use ONLY the right outfit . Match specific silhouettes, fabric colors, proportions and constructions. No figures, mannequins, body parts, skin, hair, ears, tail, lettering, signatures, brand logos, electronics other than listed accessories, food, mugs, or background. Leave small margins around entire product. Hollow invisible-mannequin garments and footwear only: 海军蓝短款拉链外套内叠灰色连帽衫和黑T，深蓝侧袋工装长裤，深灰运动鞋。Omit detached items: 黑色弯檐运动帽；白色有线入耳耳机；银色小耳圈。No unshown shoes.
+
+生成依据：
+imports/wardrobe-campus8-20261202/events/look-018.json
+imports/wardrobe-campus8-20261202/sources.json
