@@ -1,0 +1,21 @@
+﻿浅金短发·双肩花纹 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+fine sparse line art with muted gold tones. short textured golden blond hair and light eyes, bare shoulders and characteristic bold floral tattoos. grey drawstring joggers and grey athletic shoes; shirtless with chest and upper arm tattoos matching original. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 35
+
+原始生成提示词：
+Match the attached male character identity, hair, eyes, skin, wardrobe and fine sparse line art with muted gold tones, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/35-body_turnaround.json

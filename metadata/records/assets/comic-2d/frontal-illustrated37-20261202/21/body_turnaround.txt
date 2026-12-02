@@ -1,0 +1,21 @@
+﻿冰蓝瞳·黑色短上衣 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+sharp sculpted cel rendering. long dark brown hair and light blue eyes, black long-sleeved crewneck. charcoal tailored pants and black loafers. Front, strict side profile and rear aligned full-length views.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 21
+
+原始生成提示词：
+Match the attached female character identity, hair, eyes, skin, wardrobe and sharp sculpted cel rendering, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/21-body_turnaround.json

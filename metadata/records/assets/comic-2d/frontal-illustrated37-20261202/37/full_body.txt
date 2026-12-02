@@ -1,0 +1,21 @@
+﻿褐色碎发·松领深蓝领带 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：887 × 1774
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+soft muted painterly manhwa. painterly taupe shirt, charcoal necktie, silver hoop earrings, soft tousled brown hair. charcoal dress trousers, black belt and polished derby shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 37
+
+原始生成提示词：
+Use attached illustrated character as exact identity and original style master. One male character; soft muted painterly manhwa. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal dress trousers, black belt and polished derby shoes.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/37-full_body.json

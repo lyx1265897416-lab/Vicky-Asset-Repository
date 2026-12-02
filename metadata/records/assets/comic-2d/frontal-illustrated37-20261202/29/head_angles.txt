@@ -1,0 +1,21 @@
+﻿金绿瞳·凌乱黑发 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+dark textured manga rendering. piecey dark fringe, gold-green eyes, athletic neck, black tee. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 29
+
+原始生成提示词：
+Match the attached male character identity, hair, eyes, skin, wardrobe and dark textured manga rendering, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. Landscape exact six head and shoulder busts in three columns by two rows, frontal / left three-quarter / left profile / right three-quarter / right profile / back of head. Equal head size and height in each cell, neutral expression and complete crowns.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/29-head_angles.json

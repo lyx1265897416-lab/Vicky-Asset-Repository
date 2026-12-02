@@ -1,0 +1,21 @@
+﻿蓝黑齐刘海·深青衬衫 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+cool moody soft shaded comic. blue-black long straight hair with rounded brow-length bangs, teal-black buttoned collar. Nine equal-scale frontal expressions in a square three-by-three sheet.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 20
+
+原始生成提示词：
+Match the attached female character identity, hair, eyes, skin, wardrobe and cool moody soft shaded comic, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. Square EXACTLY nine head and shoulder portraits in a THREE by THREE grid showing distinct expressions: neutral, joyful smile, surprise; sadness, anger, worry; embarrassment, skepticism and determination. All frontal, eye level, fixed camera, full hair crowns in each cell, matching face and color in every panel.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/20-expression_grid.json

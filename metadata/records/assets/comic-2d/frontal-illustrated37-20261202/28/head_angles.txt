@@ -1,0 +1,21 @@
+﻿墨绿西装·金纹领带 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+richly modeled semi-realistic illustration. painterly handsome face, loose short dark hair, forest-green jacket with matching tie. Six head angles with a front, two oblique, two side and a rear view.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 28
+
+原始生成提示词：
+Use attached illustrated character as exact identity and original style master. One male character; richly modeled semi-realistic illustration. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Horizontal model sheet in a 3-column 2-row grid of EXACTLY SIX equally sized, separately drawn head-and-shoulder views. First row: front, three-quarter nose left, true profile nose left. Second row: three-quarter nose right, true profile nose right, exact rear showing back of head. Neutral expression, evenly aligned head scale, complete crown per cell.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/28-head_angles.json

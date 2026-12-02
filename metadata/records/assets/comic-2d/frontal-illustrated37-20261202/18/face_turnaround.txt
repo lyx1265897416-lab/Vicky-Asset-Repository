@@ -1,0 +1,21 @@
+﻿齐刘海·银钉叠戴 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+fine pencil-textured manga ink. short blunt fringe, black shoulder-framing layers, intricate silver ear piercings. Front, right-facing profile and rear head turnaround.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 18
+
+原始生成提示词：
+Use attached illustrated character as exact identity and original style master. One female character; fine pencil-textured manga ink. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Horizontal precisely three-panel head-and-shoulders rotation, from left to right frontal, strict 90 degree nose pointing RIGHT, direct back of head with NO face visible. Same head scale, crown and shoulder height; complete hair crown in each cell and white gutters.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/18-face_turnaround.json

@@ -1,0 +1,21 @@
+﻿中分长直·金环白衬衫 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+clean flat cel shading. rich brown skin, precise center part and straight long hair, gold hoops and white shirt. Nine equal-scale frontal expressions in a square three-by-three sheet.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 07
+
+原始生成提示词：
+Use attached illustrated character as exact identity and original style master. One female character; clean flat cel shading. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Square EXACTLY 3 by 3 sheet: nine busts of the same character, straight front eye-level with matching face and hair, fully visible crowns, expressive natural face acting: neutral, joyful smile, surprised; sad, angry, anxious; embarrassed, skeptical one eyebrow, determined. Distinct readable expression per tile. White gutters, no writing.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/07-expression_grid.json

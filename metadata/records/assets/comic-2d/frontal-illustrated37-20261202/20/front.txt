@@ -1,0 +1,21 @@
+﻿蓝黑齐刘海·深青衬衫 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1123 × 1400
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+cool moody soft shaded comic. blue-black long straight hair with rounded brow-length bangs, teal-black buttoned collar. Eye-level straight frontal portrait, neutral expression, direct gaze and pure white background.
+
+以本角色正面身份母版为准。
+
+
+来源：白底插画角色37人 · 20
+
+原始生成提示词：
+Create one finished individual vertical ID-style illustrated character portrait of the SAME person as this sole reference. Precisely retain the source's distinct drawing medium, facial design, original skin tone, line weight, edge softness, highlights, shadow rendering and palette. Redraw in absolute front elevation, eye-level camera, perfectly upright head, shoulders squared and level, face on central vertical axis, gaze straight at viewer, both eyes equally visible. Relax forehead and brows, quietly neutral expression, lips naturally closed and level. Showcase the hairstyle: reconstruct entire crown for cropped references, preserve asymmetrical parting and characteristic tips, leave at least 6 percent clean pure WHITE #FFFFFF margin above the highest strand and at both sides; for long hair frame down to chest so its shape and taper can be read. Conventional head-and-shoulders ID framing with face large and clear. Even frontal illumination retaining the original illustrated modeling. Pure opaque seamless white background. Remove all hands, gestures, props, writing, screen elements, scenery. No labels, border, text or collage. Specific distinguishing details: blue-black long straight hair with rounded brow-length bangs, teal-black buttoned collar.
+
+生成依据：
+imports/frontal-illustrated37-20261202/receipts/20-front.json
