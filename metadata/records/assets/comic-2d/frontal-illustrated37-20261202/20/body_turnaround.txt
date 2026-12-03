@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-cool moody soft shaded comic. blue-black long straight hair with rounded brow-length bangs, teal-black buttoned collar. straight dark slacks and black ankle boots. Front, strict side profile and rear aligned full-length views.
+White-background front, side and back turnaround of the same woman with black ribbon braids, silver oval glasses, pearl and cross necklaces, black track jacket, layered ruffles, dotted black pleated skirt over blue wide-leg jeans, asymmetric cross patches and black/white shoes.
 
-以本角色正面身份母版为准。
+全身正面沿用确认稿，按此稿生成正面、朝右侧面和背面。
 
 
 来源：白底插画角色37人 · 20
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and cool moody soft shaded comic, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Single finished landscape character turnaround sheet, three complete equal-scale figures on pure white, arranged strictly FRONT, exact 90-degree PROFILE looking right, and BACK. All are the same woman from the approved full-length reference, same height and proportions, crown and soles on common horizontal levels, relaxed neutral stance. Fine crisp original manhwa drawing. Copy her small pale angular face, gray-green eyes, black bangs, silver oval glasses, two black braids braided with white ribbon, lengths and placement exactly like the image. Keep braids drawn forward in front of shoulders: back view shows parted hair feeding into the two braids and ribbon bows at the sides, not an extra curtain of loose hair. Black high-neck zip track top with double white sleeve stripes, silver cross and pearl necklaces, layered white pleated ruffle and asymmetrical pale blue hip layer, black pleated short skirt dotted with white, long wide dusty blue denim flaring and folding over rounded black-white shoes. Reproduce cross patches ONLY where indicated in front: high on character LEFT thigh, low on character RIGHT shin, continue accurately in profile and plain denim at rear. Match sleeve length, skirt hem, hip position and shoe bulk across views. Orthographic eye-level, hands empty in every pose. Entire body unobstructed, distinct silhouettes separated by breathing room, no bag or shoulder strap, no words, no decorative layout.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/20-body_turnaround.json
+imports/frontal-illustrated37-20261202/20-braids-denim-20261202/sources.json
