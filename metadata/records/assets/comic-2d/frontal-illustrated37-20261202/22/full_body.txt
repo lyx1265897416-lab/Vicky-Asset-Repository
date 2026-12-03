@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-airy pastel romance illustration. pale pink long layered hair, rose irises, beauty mark and dark round neck shirt. dark gray athletic track pants with twin white side stripes and white sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult woman with chest-length loose pale cherry-pink waves, rose almond eyes, fine eyeliner and a small beauty mark below her left eye. Delicate manhwa linework, luminous skin and gentle shading. Cropped taupe leopard jacket with fluffy lapels, ivory corset with bright rose-pink bow and lacing, studded choker and black mini skirt, blush pink stockings matching her hair, cream crossed ribbons on anatomical left thigh, leopard ankle warmers and pointed dark heels. Empty hands and neutral upright stance on white. Single full-length front view.
 
-以本角色正面身份母版为准。
+正面为用户确认的粉发角色新版，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 22
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; airy pastel romance illustration. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: dark gray athletic track pants with twin white side stripes and white sneakers.
+Create a NEW portrait-oriented native high definition full-body anime character master on white canvas 900x2160 or taller. STRICT STYLE MATCH to the cropped pink haired face in first reference. Carry her face (half-lidded fine rose eyes, mole at viewer right, pale ivory skin, fine pink brown lines, elegant light shading), loose chest-length waves, vivid clean hair strands and 2D brushwork throughout her body and clothing. Body template second photo used for stance and long legs only; increase head size by 8% relative to photo proportion. For 1900 pixel body, crown-to-chin about 280 pixels, 6.8 heads tall. With bodily height from crown 0% to sole 100%, CHIN EXACTLY at 14.7% of standing height, shoulders near 19%, natural waist at 38%, skirt hem at 51%, knees at 67%, ankles at 93%. Neutral frontal upright stance with hands lowered relaxed & empty, feet planted. Character face head-on like portrait. Original outfit design from third image: cropped loose long-sleeve beige-gray leopard print jacket with fluffy taupe lapels only, ivory corset decorated with small ROMANTIC BRIGHT ROSE-PINK bow long ribbon tails, bright rose-pink side lacing; thin buckle strap over neckline, black stud choker, black leather gold stud mini skirt, pale blush-pink stockings precisely the same light color as her hair with a cream thigh crisscross on one side. Beige leopard fur ankle warmers and pointed dark heels. Matte anime-style drawing of all garments, elegant and gentle even light. Eyes and cloth at high native clarity. No head decorations, bag, handheld props, red elements, cast shadows, multiple views, text or textured paper. This is a fresh fully drawn illustration, sharp elegant Korean 2D style only. Keep crown and toes within canvas with small margins; never adopt the realistic style of the body reference or the sketch textures of the outfit reference.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/22-full_body.json
+imports/frontal-illustrated37-20261202/22-rose-leopard-20261202/sources.json
