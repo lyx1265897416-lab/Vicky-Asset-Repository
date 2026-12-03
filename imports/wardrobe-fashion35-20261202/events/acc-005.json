@@ -1,0 +1,26 @@
+{
+  "process": "从本次生成的商品图独立取景并留白",
+  "component_generation": [
+    {
+      "id": "accsheet-002",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-02.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 白色飘带腰封. Upper right: 黑菱格链条手袋. Lower left: 白条纹报童帽. Lower right: 白蕾丝腰巾.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-fd9e8d8a-2808-4202-9495-99fa4ba5782f.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 1,
+      "position": "左",
+      "reference_hash": "147edad0ec71a92cd8ab398d030d44c866a5fd9dea68f411188bb38a00b63f4b"
+    },
+    {
+      "image": 4,
+      "position": "右",
+      "reference_hash": "fff374d265028d39ea0776e27852bef26d6c80475af629da53912a6426b2e466"
+    }
+  ],
+  "sha256": "53bb9aca53803163b14e5f44fd974de4907185368dc34aee5e50cb8e12431c53"
+}

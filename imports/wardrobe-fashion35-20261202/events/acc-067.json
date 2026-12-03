@@ -1,0 +1,24 @@
+{
+  "process": "从本次生成的商品图独立取景并留白",
+  "component_generation": [
+    {
+      "id": "accsheet-017",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-17.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 奶油波点头巾. Upper right: 长银耳坠. Lower left: 金色垂坠颈链. Lower right: 黑色窄领带.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-6b9d5ef3-e1c5-47af-865a-78776f86747d.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 9,
+      "position": "下中左",
+      "reference_hash": "a47172a4c33fe4324f024bf6bb126649486c52b4bfb79eadca0dee899ff63cc0",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-09.jpg"
+    }
+  ],
+  "sha256": "7c624a52fd545e824c7065f437d392eb1dfa02206c26b266ad36198a34dd0e67"
+}
