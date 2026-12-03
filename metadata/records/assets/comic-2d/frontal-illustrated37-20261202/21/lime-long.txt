@@ -1,0 +1,21 @@
+﻿冰蓝瞳·黑色短上衣 · 青柠丝巾 · 长发无眼镜
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：887 × 1774
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Full-length straight frontal fashion illustration of a blue-eyed woman with a calm face and silver flower studs, standing with arms down on pure white. An oversized sage-grey jacket with pinstriped lapels, white two-button V-neck blouse, black lanyard and ID card, a chartreuse silk scarf bow at her right neck, B-buckle belt, black reptile-textured miniskirt, ice-blue ruched socks and tall pointed black buckle boots. Long dark brown side-parted hair and bare eyes.
+
+按用户提交的原始 PNG 追加为同角色的青柠丝巾全身造型。
+
+
+来源：白底插画角色37人 · 21 · 青柠丝巾追加造型
+
+原始生成提示词：
+Create a separate alternate full-body front illustration of the exact woman in the first image, with only two changes: (1) Remove her glasses completely. Her eyes are bare, no eyeglass frames, bridge, reflection, arms or glasses perched on her head. (2) Restore precisely the ORIGINAL hairstyle from reference 2 closeup and reference 3 full-body: dark chocolate brown long hair, smooth side-part with sweeping front section flowing across her RIGHT temple (image left), opposite side tucked behind ear, long tapered softly curved lengths falling past collarbones to chest. Preserve the face of ref 2 as faithfully and sharply as possible, ice-blue irises with small catches, defined finely lined eyelids, arched brows, sculpted delicate nose, subtle peach lips, angular chin and small jeweled flower studs. Match original polished rendered manhwa face, hair and fine skin shading. Keep the approved design from reference 1 everywhere else, including the sage boxy blazer with pale pinstriped lapels, chartreuse bow scarf at her right neck and descending ends, white two-teal-button V-neck blouse, lanyard and badge, brown B-buckle belt, reptile embossed black mini skirt, light blue scrunched socks, pointed black knee boots and aqua buckles. Keep EXACT same head size, shoulder/hip ratios, leg and torso lengths, scale in frame and strict neutral front standing pose, level head, arms and hands down. Only hair length and glasses are changing. White background, single full figure completely visible from crown to toes, tall vertical canvas, finest native facial clarity and line detail.
+
+生成依据：
+imports/frontal-illustrated37-20261202/21-lime-alternates-20261202/sources.json
