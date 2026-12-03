@@ -1,0 +1,53 @@
+{
+  "process": "使用本套服装和关联配饰的商品图合成完整造型陈列",
+  "component_generation": [
+    {
+      "id": "look-016",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/16.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 米咖格纹抹胸拼深棕收腰布料，格纹斜褶层叠深棕百褶短裙，一侧格布与黑色网状蕾丝长拖片，黑色大扣高筒翻口靴 . OMIT the following detachable accessories, they are photographed separately: 棕格平顶鸭舌帽,黄铜铆钉腰带,棕色叠层项链,棕木手镯 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-170d42c4-4210-418e-8502-08c8fd773a3d.png"
+    },
+    {
+      "id": "accsheet-010",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-10.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 黑色系绳腰封. Upper right: 棕毛皮腰包. Lower left: 钥匙吊坠. Lower right: 棕格平顶鸭舌帽.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-620c5f85-a1e7-43a9-b10d-53a156ee1376.png"
+    },
+    {
+      "id": "accsheet-012",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-12.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 咖色毛绒围巾. Upper right: 古铜长吊链. Lower left: 豹纹窄腰巾. Lower right: 黄铜铆钉腰带.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-5d90c6da-95ac-4611-8a9c-d7a5cba7c6c4.png"
+    },
+    {
+      "id": "accsheet-011",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-11.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 豹纹围腰巾. Upper right: 棕色叠层项链. Lower left: 棕木手镯. Lower right: 彩石贝雷帽.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-3af55030-dffc-41b8-8a6e-7de4641ac7c8.png"
+    },
+    {
+      "id": "accsheet-011",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-11.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 豹纹围腰巾. Upper right: 棕色叠层项链. Lower left: 棕木手镯. Lower right: 彩石贝雷帽.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-3af55030-dffc-41b8-8a6e-7de4641ac7c8.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 8,
+      "position": "下左",
+      "reference_hash": "ba6080333b46d101b8d2cdec38aaa2a6ce53022e868f11c8f4322cf1d766a311"
+    }
+  ],
+  "sha256": "efd25af7a18dd66a06d920d4aa35a527632635620d485de7c198b8f51af540ed"
+}

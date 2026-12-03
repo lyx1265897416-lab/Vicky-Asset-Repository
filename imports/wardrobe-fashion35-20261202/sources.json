@@ -1,0 +1,342 @@
+{
+  "attachments": [
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-b7612ce5-5567-4ba8-9d0a-7ee0e2862799.png",
+      "sha256": "eb0afcfeed0d80950384878f516df1526c3600931e1e27f3ccc48af730188ed8"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-37d4af41-60fe-4c98-ad03-2669a19c936b.png",
+      "sha256": "635402b881fcd139a9578457ff4a60813123b5c67d2c2873ad3a1a4967037c9b"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-ee7e109d-b4e7-47a7-859c-5b948cee3fd6.png",
+      "sha256": "d47d1393f223e86703ffc4b6066f06e3089313d5200dd0ea28e7589170f6cf52"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-6cd8220c-662d-41d9-af3a-1bdf563cb3b7.png",
+      "sha256": "90dbd01ec1a3f709428f5e0766708d15cbf7969853743d5c4fa6aee22101af95"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-0fa65c98-c1ce-4d0a-93d9-f547aaa19698.png",
+      "sha256": "c37ec900d771ef2cbdd67292d394117300f96b4bfcab9d9bd653b9d505428ece"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-6cfcb0bb-a204-45ac-b555-e03d45287adb.png",
+      "sha256": "41ffdc2d3912ff6f9cdcb3aa88f770343afd805a3f59c3f065d1f681651c7f3f"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-0b5f0005-09df-4675-bfe9-ed314c6f7b7a.png",
+      "sha256": "785f75f9728f6a37c0520793fd7dc6e16580f38c37a8a871dcf685ffcb2d7812"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-ccee74aa-16aa-4fbe-b252-3a30d242dbb8.png",
+      "sha256": "b13ae9db0c101ba6b349b0decced023e742f29af1b56249174546fc82b8b2dd9"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-974e8708-09f3-445e-b3ca-96b71d0781a2.png",
+      "sha256": "046697311178520becf874491fd0a68d7ba0422d6295da54ad870851025eb7f8"
+    },
+    {
+      "path": "/var/folders/nd/prqg9fln68dchnxcnb349h5h0000gn/T/codex-clipboard-853c2069-84a7-4cee-882a-539e93a67564.png",
+      "sha256": "71a9936c2332de4f101525513890ad609f2fbb02b43c8d68e6e19d91e1ef168e"
+    }
+  ],
+  "looks": [
+    {
+      "number": 1,
+      "title": "深棕挂脖荷叶摆与黑色裙裤",
+      "image": 1,
+      "position": "左",
+      "reference_hash": "147edad0ec71a92cd8ab398d030d44c866a5fd9dea68f411188bb38a00b63f4b"
+    },
+    {
+      "number": 2,
+      "title": "白色波点挂脖短裙",
+      "image": 1,
+      "position": "右",
+      "reference_hash": "da18a05257c9bedd3d6e78937bde899780ede0ded6af3827965e17b9ff688fbb"
+    },
+    {
+      "number": 3,
+      "title": "粉扣吊带与水洗阔腿牛仔",
+      "image": 2,
+      "position": "左",
+      "reference_hash": "0ad8b3fb75aa5783eb53ab3eb032055bcf017994d6ca0dce0b22ca5602b6aeb0"
+    },
+    {
+      "number": 4,
+      "title": "粉扣吊带与白泡泡裙",
+      "image": 2,
+      "position": "右",
+      "reference_hash": "a35babda39da414b353bdeaf231e14f40bdf0aec1469f3ab81abca6917a8b09f"
+    },
+    {
+      "number": 5,
+      "title": "红点排扣吊带与灰阔腿裤",
+      "image": 3,
+      "position": "中",
+      "reference_hash": "5e283e8c6a44758760c13dff85324a49d6a74c248e6582f7900d112ade9d5685"
+    },
+    {
+      "number": 6,
+      "title": "红点吊带与深靛牛仔",
+      "image": 4,
+      "position": "左",
+      "reference_hash": "4d2725aaaf6c88cb248f58109483ff95df9525fc35da2923b450c78541bc399e"
+    },
+    {
+      "number": 7,
+      "title": "透肤薄衫与黑色迷你裙",
+      "image": 4,
+      "position": "右",
+      "reference_hash": "fff374d265028d39ea0776e27852bef26d6c80475af629da53912a6426b2e466"
+    },
+    {
+      "number": 8,
+      "title": "粉色窗格衫与白色排扣阔裤",
+      "image": 5,
+      "position": "左",
+      "reference_hash": "698d2be5d538ad8ef937d1a8d68107f4db87452df9097086e18252d4681d9605"
+    },
+    {
+      "number": 9,
+      "title": "黑粉条纹衫与橙边阔裤",
+      "image": 5,
+      "position": "右",
+      "reference_hash": "da5ce57e6f189e4b0e1efc8dbb6f86dcc1556612d4ce7992b3035f9d8e3ac5da"
+    },
+    {
+      "number": 10,
+      "title": "蓝色十字喇叭裤与波点叠裙",
+      "image": 6,
+      "position": "左",
+      "reference_hash": "aaf2e9b29d1c9ef3cc67b7b73bc09315fad01ed462c072935fdca3f19c0d6be1"
+    },
+    {
+      "number": 11,
+      "title": "黑白条纹运动裤与波点腰饰",
+      "image": 6,
+      "position": "右",
+      "reference_hash": "5d123091b0b475c489397730b2fedeace110ee7211e7e846f9dca5b57459e363"
+    },
+    {
+      "number": 12,
+      "title": "斜领束身上衣与酒红短裙",
+      "image": 7,
+      "position": "中",
+      "reference_hash": "f9d7584ef37081ce52147688d40d086c0a05d472a7654d6b2feacf22a2adfe14"
+    },
+    {
+      "number": 13,
+      "title": "垂袖雪纺与西部短裙",
+      "image": 8,
+      "position": "上左",
+      "reference_hash": "7152d102e589a13cdec84489b76d0069f616842231fbdef8706b594ce554c4fb"
+    },
+    {
+      "number": 14,
+      "title": "棕皮抹胸与流苏长裙",
+      "image": 8,
+      "position": "上中",
+      "reference_hash": "c5319e0ce5435047e9286af46ff2f2292879278b76179fb5164d1bd82724ca83"
+    },
+    {
+      "number": 15,
+      "title": "格纹斜摆上衣与沙色工装裤",
+      "image": 8,
+      "position": "上右",
+      "reference_hash": "a0ff13f6bbeb9d188834abbbb6d2522a94895e5469ab90337a39240fb69f2074"
+    },
+    {
+      "number": 16,
+      "title": "格纹抹胸与拼接短裙",
+      "image": 8,
+      "position": "下左",
+      "reference_hash": "ba6080333b46d101b8d2cdec38aaa2a6ce53022e868f11c8f4322cf1d766a311"
+    },
+    {
+      "number": 17,
+      "title": "拼布吊带与沙色手帕裙",
+      "image": 8,
+      "position": "下中",
+      "reference_hash": "be36b6d82f9e75a9aca188faf90bae99659a7e354f45b9bf625972b2376e7f2e"
+    },
+    {
+      "number": 18,
+      "title": "格纹一字肩与荷叶边牛仔长裙",
+      "image": 8,
+      "position": "下右",
+      "reference_hash": "6f0badece371c7d7079a46e8f82c468fcd4a9e17b16122941e465dc737ed900d"
+    },
+    {
+      "number": 19,
+      "title": "橄榄绿尖摆抹胸裤装",
+      "image": 9,
+      "position": "上左",
+      "reference_hash": "dd647a17bbb92595900c5db4de8eb2373cccdd3af9d912e98bd436abbfe7fbd7",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-07.jpg"
+    },
+    {
+      "number": 20,
+      "title": "黑色缎领长西装裙",
+      "image": 9,
+      "position": "上中左",
+      "reference_hash": "0de7fce3af7fd1b208e065df530a26ebd768c41bccee3899c7d99ddf396f5f1f",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-02.jpg"
+    },
+    {
+      "number": 21,
+      "title": "黑灰短裤与菱纹丝袜",
+      "image": 9,
+      "position": "上中右",
+      "reference_hash": "8e666a15c85d56395c0a75aff43fb42c6ed06eb2cdf2dade0492770b7ac85cb6",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-08.jpg"
+    },
+    {
+      "number": 22,
+      "title": "奶油波点套裙与头巾",
+      "image": 9,
+      "position": "上右",
+      "reference_hash": "b46fb189d22deb771ca0e131a857047be7c0c96c3b24af1932260d26213139ef",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-04.jpg"
+    },
+    {
+      "number": 23,
+      "title": "黑色漆皮拖尾迷你裙",
+      "image": 9,
+      "position": "下左",
+      "reference_hash": "019e3bcd042a735f669ac5fc83e8523504e10bc966df2ddd1be2a431a92a16c9",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-06.jpg"
+    },
+    {
+      "number": 24,
+      "title": "鎏金立体裙摆礼服",
+      "image": 9,
+      "position": "下中左",
+      "reference_hash": "a47172a4c33fe4324f024bf6bb126649486c52b4bfb79eadca0dee899ff63cc0",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-09.jpg"
+    },
+    {
+      "number": 25,
+      "title": "棕色宽肩领带裤装",
+      "image": 9,
+      "position": "下中右",
+      "reference_hash": "b6d2efa1e3f14bef1fdca87b0195d60da7d673e8c7992946e15e45bd4dabe58b",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-03.jpg"
+    },
+    {
+      "number": 26,
+      "title": "黑色机车夹克与厚底扣靴",
+      "image": 9,
+      "position": "下右",
+      "reference_hash": "3ac715e9421646856de96d2a8fe6631cf10ab38981799442549b74ef8a956a5f",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-05.jpg"
+    },
+    {
+      "number": 27,
+      "title": "海军蓝蕾丝长裙与披肩",
+      "image": 10,
+      "position": "上左",
+      "reference_hash": "3544c11df6affe88bf5d9848bec935052f6a44c26d597496a4bf814fb8f1c288",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-04.jpg"
+    },
+    {
+      "number": 28,
+      "title": "白缎开衩礼裙与黑流苏披肩",
+      "image": 10,
+      "position": "上中左",
+      "reference_hash": "be5a02aca53dbbc8330c2d6f8d745887b9f06df3b33a4544a9da2331305b64cb",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-07.jpg"
+    },
+    {
+      "number": 29,
+      "title": "墨绿束身礼服与金链",
+      "image": 10,
+      "position": "上中右",
+      "reference_hash": "091eec1d0b87cebfb3ec21d30816d22242331f5f897852e2e284f9aacd774438",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-06.jpg"
+    },
+    {
+      "number": 30,
+      "title": "黑红礼裙与骷髅网纱帽",
+      "image": 10,
+      "position": "上右",
+      "reference_hash": "36c46b57115740f74a6a97a9706363cb1bfcaac4b502328490496aee32f165a6",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-09.jpg"
+    },
+    {
+      "number": 31,
+      "title": "黑色泡袖礼裙与偏戴小帽",
+      "image": 10,
+      "position": "下左",
+      "reference_hash": "dc6210c93065aa30f88cba2a39fb7060ffcd70857d77cae42558c84c25cf12f6",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-08.jpg"
+    },
+    {
+      "number": 32,
+      "title": "紫晶束腰黑色高开衩长裙",
+      "image": 10,
+      "position": "下中左",
+      "reference_hash": "74f04d62e0c36fad7a8cefe38a324149ca185012c7fd6c4b3ff9b507b1982c0f",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-03.jpg"
+    },
+    {
+      "number": 33,
+      "title": "黑银不对称制服",
+      "image": 10,
+      "position": "下中右",
+      "reference_hash": "4af7747c165a8bad4d205ec064e9759ba759c772c30f73c1fe00708ac9cf3dc1",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-02.jpg"
+    },
+    {
+      "number": 34,
+      "title": "午夜蓝斜肩缎面花饰礼服",
+      "image": 10,
+      "position": "下右",
+      "reference_hash": "f012d4193963a5904f89edfcafe08b03f69d5da549ae281117e3ca644cefc8ac",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-05.jpg"
+    },
+    {
+      "number": 35,
+      "title": "蓝紫礼服与卷角宽檐帽",
+      "image": 11,
+      "position": "笔记末页",
+      "reference_hash": "ef4a2c5e106dc17b03463d96f87b8798e1558bcb3d1848ff4900dc22e6fc8aaa",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-10.jpg"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "process": "使用本套服装和关联配饰的商品图合成完整造型陈列",
+  "component_generation": [
+    {
+      "id": "look-035",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/35.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 深蓝紫露肩高开衩礼裙，肩部同色荷叶饰边，后方长裙摆，上身贴体，礼服轮廓参考原图 . OMIT the following detachable accessories, they are photographed separately: 蓝紫金角宽檐帽,黑羽边长手套 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-bcb262a6-6dcf-438c-9d54-e3d31b44a827.png"
+    },
+    {
+      "id": "accsheet-025",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-25.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 珍珠花饰叠链. Upper right: 深蓝长手套. Lower left: 蓝紫金角宽檐帽. Lower right: 黑羽边长手套.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-997e896c-0e2e-468c-9d91-284b60ef3b7c.png"
+    },
+    {
+      "id": "accsheet-025",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-25.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 珍珠花饰叠链. Upper right: 深蓝长手套. Lower left: 蓝紫金角宽檐帽. Lower right: 黑羽边长手套.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-997e896c-0e2e-468c-9d91-284b60ef3b7c.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 11,
+      "position": "笔记末页",
+      "reference_hash": "ef4a2c5e106dc17b03463d96f87b8798e1558bcb3d1848ff4900dc22e6fc8aaa",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-10.jpg"
+    }
+  ],
+  "sha256": "1cc1bc34f0d4813fdf0385191d6aae7056cffdd08be651b6d81c04fe0f51b1e1"
+}

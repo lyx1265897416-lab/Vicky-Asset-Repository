@@ -1,0 +1,48 @@
+{
+  "process": "使用本套服装和关联配饰的商品图合成完整造型陈列",
+  "component_generation": [
+    {
+      "id": "look-031",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/31.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 黑色短泡袖V领长礼服，深色刺绣尖摆腰封，垂褶长裙，同色精细刺绣 . OMIT the following detachable accessories, they are photographed separately: 黑纱椭圆小礼帽,黑色长筒手套,红石黑颈饰 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-f90f2d1c-6d05-4b7c-849f-b1057e86c18e.png"
+    },
+    {
+      "id": "accsheet-022",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-22.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 骷髅流苏胸饰. Upper right: 黑纱椭圆小礼帽. Lower left: 黑色长筒手套. Lower right: 红石黑颈饰.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-39bba5ed-256e-4e29-bae9-a63149b8ce82.png"
+    },
+    {
+      "id": "accsheet-022",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-22.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 骷髅流苏胸饰. Upper right: 黑纱椭圆小礼帽. Lower left: 黑色长筒手套. Lower right: 红石黑颈饰.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-39bba5ed-256e-4e29-bae9-a63149b8ce82.png"
+    },
+    {
+      "id": "accsheet-022",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-22.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 骷髅流苏胸饰. Upper right: 黑纱椭圆小礼帽. Lower left: 黑色长筒手套. Lower right: 红石黑颈饰.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-39bba5ed-256e-4e29-bae9-a63149b8ce82.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 10,
+      "position": "下左",
+      "reference_hash": "dc6210c93065aa30f88cba2a39fb7060ffcd70857d77cae42558c84c25cf12f6",
+      "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+      "post_author": "萤火眠",
+      "album_file": "hats-08.jpg"
+    }
+  ],
+  "sha256": "b7b17fe22a2d7bfc6c94210563659fd5c75821002c76dfbcc76a9c33356391ef"
+}

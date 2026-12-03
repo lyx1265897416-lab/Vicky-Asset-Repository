@@ -1,0 +1,24 @@
+{
+  "process": "依据指定造型独立生成服装与鞋袜白底图",
+  "component_generation": [
+    {
+      "id": "look-021",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/21.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 宽肩黑色短外套及灰色内襟，内搭黑色短上衣与高腰短裤，棕黑大菱格纹丝袜，黑色尖头高跟鞋 . OMIT the following detachable accessories, they are photographed separately: 宽黑墨镜,黑色短手套,黑色颈圈 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-006898ad-524c-4239-9d0e-30d7708bc11b.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 9,
+      "position": "上中右",
+      "reference_hash": "8e666a15c85d56395c0a75aff43fb42c6ed06eb2cdf2dade0492770b7ac85cb6",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-08.jpg"
+    }
+  ],
+  "sha256": "967c15c190d36ed1d80f02b26ed0b8230d6ab97940af46b8f9db6cc56ca066ba"
+}

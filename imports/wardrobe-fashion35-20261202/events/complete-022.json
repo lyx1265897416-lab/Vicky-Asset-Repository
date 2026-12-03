@@ -1,0 +1,32 @@
+{
+  "process": "使用本套服装和关联配饰的商品图合成完整造型陈列",
+  "component_generation": [
+    {
+      "id": "look-022",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/22.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 奶油色大灰波点尖领短夹克，内搭黑上衣，高腰同色波点伞形及膝裙，白袜与黑色厚底鞋 . OMIT the following detachable accessories, they are photographed separately: 奶油波点头巾 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-0526214a-d8f3-4d87-b522-23be457e4c50.png"
+    },
+    {
+      "id": "accsheet-017",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-17.jpg"
+      ],
+      "prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 奶油波点头巾. Upper right: 长银耳坠. Lower left: 金色垂坠颈链. Lower right: 黑色窄领带.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-6b9d5ef3-e1c5-47af-865a-78776f86747d.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 9,
+      "position": "上右",
+      "reference_hash": "b46fb189d22deb771ca0e131a857047be7c0c96c3b24af1932260d26213139ef",
+      "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+      "post_author": "Minako Brand",
+      "album_file": "marie-04.jpg"
+    }
+  ],
+  "sha256": "e7e851b79893325d33cbd9d3e3633f975e4c4d3bf9cd306b5c8bd3dda76883c6"
+}

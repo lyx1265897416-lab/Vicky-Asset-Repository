@@ -1,0 +1,21 @@
+{
+  "process": "依据指定造型独立生成服装与鞋袜白底图",
+  "component_generation": [
+    {
+      "id": "look-001",
+      "refs": [
+        "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/01.jpg"
+      ],
+      "prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 深巧克力暗花翻领系绳挂脖短上衣，荷叶下摆，黑色竖纹及膝围裙式半裙叠炭黑拖地阔腿裤，裤脚下微露棕色绒毛鞋 . OMIT the following detachable accessories, they are photographed separately: 黑条纹报童帽,窄框眼镜,珍珠耳钉,黑珠叠链,白色飘带腰封,黑菱格链条手袋 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+      "src": "/Users/vicky/.codex/generated_images/01a1f82d-2922-7ac3-b9f9-6f870b899c7f/exec-f0872dab-820c-4f8b-a963-f42cad30e4f5.png"
+    }
+  ],
+  "source_positions": [
+    {
+      "image": 1,
+      "position": "左",
+      "reference_hash": "147edad0ec71a92cd8ab398d030d44c866a5fd9dea68f411188bb38a00b63f4b"
+    }
+  ],
+  "sha256": "7699236267728577412c7c8eb56bf5b1dd3365d50a8a324be6a4f7822090d607"
+}
