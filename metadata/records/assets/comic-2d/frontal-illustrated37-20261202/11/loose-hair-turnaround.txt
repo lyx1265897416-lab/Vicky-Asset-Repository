@@ -1,0 +1,21 @@
+﻿金棕侧分·深色翻领 · 原发型无头饰大衣版 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-03
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-03
+
+文生图提示词：
+Woman with long side-parted golden brown hair worn loose, bare head, clear slim glasses, camel coat with plaid lapels, pale blue cuffs, burgundy gloves, ivory trousers and brown almond-toe pumps. White backdrop. Front, right-facing profile and back views.
+
+11 号角色追加造型，偏分棕色披发、无头饰、细框眼镜；以本版全身正面为身材与服装参考。
+
+
+来源：白底插画角色37人 · 11 · 原发型无头饰大衣版
+
+原始生成提示词：
+Draw one wide professional orthographic character turnaround on pure white. Three full-length figures in order: strict FRONT, strict 90-degree SIDE PROFILE looking right, straight BACK. Use the first reference for this exact new bare-headed loose hairstyle, face, small head-to-shoulder proportion, glasses, clothes, stance, footwear and scale. Replicate her deep swept part, lifted roots, warm chestnut and gold strands, long unbound layered hair falling over shoulders in front, ending around the waist in rear. No headwear, knots, buns, clips, ribbons or head ornaments in any view. Second reference for garment construction and heel shape only. Do not import its hat or hair. Camel fitted wide-shoulder coat, tan plaid lapels with buttons, subtle plain back and vent, pale blue shirt collar and cuffs, brown belt with trailing gold-tipped end at wearer's left front, gold necklaces, burgundy gloves, ivory trousers, chocolate almond-toe pumps with substantial forefeet. Match same warm angular cel rendering with a sharp identifiable face and brown eyes behind narrow clear glasses. Align head tops, belts, coat hems and soles; body upright arms at sides, hands empty. All silhouettes fully inside the canvas with even white separation and breathing room. Single illustration sheet no text or props.
+
+生成依据：
+imports/frontal-illustrated37-20261202/11-loose-hair-coat-20261203/sources.json
