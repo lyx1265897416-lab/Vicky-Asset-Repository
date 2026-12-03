@@ -1,21 +1,21 @@
 ﻿巧克力长卷·水滴耳坠 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-03
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1902 × 1680
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-03
 
 文生图提示词：
-soft webtoon shading. long chocolate waves, long pale drop earrings, dark blazer. matching ink-navy trousers and sleek pointed low heels. Front, strict side profile and rear aligned full-length views.
+深棕侧分长卷发、棕瞳、水滴银耳坠，黑色红里长皮风衣、灰条纹流苏围巾、橄榄色马甲、灰色阔腿裤、黑色尖头鞋。补绘向左的侧面和正背面，背面展示两只鞋跟，与确认的正面按发顶和鞋底对齐。
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，生成同组侧面与背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 13
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and soft webtoon shading, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+深棕侧分长卷发、棕瞳、水滴银耳坠，黑色红里长皮风衣、灰条纹流苏围巾、橄榄色马甲、灰色阔腿裤、黑色尖头鞋。补绘向左的侧面和正背面，背面展示两只鞋跟，与确认的正面按发顶和鞋底对齐。
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/13-body_turnaround.json
+imports/frontal-illustrated37-20261202/13-redlined-trench-20261203/sources.json
