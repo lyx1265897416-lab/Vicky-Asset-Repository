@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：793 × 1983
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-cool lavender cel shadows. cool charcoal waves with a looping central lock, pale grey irises, small hoops and black tank. charcoal straight jeans and leather sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult woman with charcoal violet waves, curled forelock, gray lavender eyes and silver hoop earrings. Ivory and gray striped turtleneck, olive crossed belt, washed blue wide-leg jeans and black shoes. Slender proportions, empty hands, crisp frontal face linework and fine shading, white studio background. Neutral full length front.
 
-以本角色正面身份母版为准。
+正面为用户确认的条纹高领衫与水洗蓝阔腿裤造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 17
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; cool lavender cel shadows. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal straight jeans and leather sneakers.
+Generate a FRESH single tall high-definition white-background front standing character illustration from a newly constructed full-body drawing. The important correction is stature/head scale: target a natural elegant 7.7-head adult female figure from top of hair to soles. In view 2 the head is too big (about 6 heads); deliberately change that silhouette and anatomy. Make the actual head around 13 percent of standing height, slightly broader balanced adult shoulders, coherent torso, sculpted waist, naturally long thighs and shins of similar length, crotch near center of figure. No extreme runway stretching. Preserve first reference exact face: cool violet-gray almond eyes with crisp iris rims and pinpoint catchlights, sculpted eyebrows and individually tapered lashes, narrow jaw, small pale pink lips, central curl, long loose wavy ash-violet black hair, parted forelock, small silver hoops. Use the high-definition close-up ref 1 as the definitive facial linework/shading/style key; draw her face with the same sharp contours, restrained blush and original identity, fully resolved at native pixel resolution. Second ref ONLY specifies the completed clothes and stance, NOT body/head scale: fitted cream and slate horizontal stripe turtleneck with slim long sleeves, crossing olive-brown belt bands and brass buckle over worn blue wide-leg long jeans, simple dark shoes. Calm symmetrical full frontal, shoulders level, arms naturally down, both hands empty, white studio background, high resolution tall vertical canvas target 1152 x 2880 or larger, minimize margins around crown and soles to maximize detail. Keep her natural bare head, no glasses, hair accessory, objects, layout, marks or text. One finished original-quality manhwa illustration.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/17-full_body.json
+imports/frontal-illustrated37-20261202/17-striped-turtleneck/sources.json
