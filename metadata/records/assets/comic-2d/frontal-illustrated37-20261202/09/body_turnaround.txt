@@ -1,21 +1,21 @@
 ﻿灰绿瞳·咖色细纹西装 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-03
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-03
 
 文生图提示词：
-deep tonal digital fashion illustration. deep brown skin, smoky olive-gray irises and sweeping dark locks, dark turtleneck and brown pinstripes. matching pinstriped suit trousers and black pumps. Front, strict side profile and rear aligned full-length views.
+Adult woman with deep brown skin, gray-green eyes, long dark waves and elongated legs. Taupe fur hat with ruby cross, black high-neck brocade top with crimson bows, gold left arm cuff, crossed ivory belts, asymmetric burgundy layered skirt and champagne train, right ivory stocking, taupe shag boot covers and pointed wine shoes. Neutral full-length standing pose on white. Front, true profile and rear turnaround.
 
-以本角色正面身份母版为准。
+正面为用户确认的酒红层叠裙长腿版造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 09
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and deep tonal digital fashion illustration, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Use reference as the single approved model. Create a polished full-body high-resolution orthographic three-view character sheet on white, three equally scaled and separated complete figures from hat to toes. Left: identical frontal model. Center: true 90 degree profile facing left, showing her anatomical LEFT side including gold upper arm cuff and BARE left thigh. Right: exact rear. Same neutral standing pose, same head size, identical long legs, knees/hips, hat height and soles horizontally aligned. Exact original fine manhwa illustration, warm deep brown skin, sharply defined brows, gray green eyes, clear face, terracotta lips, long espresso waves swept over her right shoulder, tiny gold hoop. Faithfully reproduce the actual approved wardrobe geometry: taupe shaggy hat with red jeweled cross at front only; sleeveless black high neck brocade torso, gold loop collar, five little red bows down front; ivory crossed belts with bronze front buckle, studded asymmetric wine wrap skirt longer on her anatomical RIGHT, shorter on left, short pleated champagne ruffle, long pointed ivory layered train behind, narrow pale sash draping from left hip. Semi-sheer ivory thigh-high on her anatomical RIGHT only: viewer's LEFT in front, viewer's RIGHT in rear; left leg bare. Gold armband on anatomical LEFT (viewer right front, viewer left rear). Matching dense gray-taupe and burgundy furry lower leg covers below knees, pointed wine shoes. Rear should show back of fabrics draping naturally over back of legs, no front buckle, front bows, or hat cross on back. True garments seen around the body, no mirrored front. Plain white background, no panels, text, labels or props. Highest possible detail, minimal margins, no cropping.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/09-body_turnaround.json
+imports/frontal-illustrated37-20261202/09-wine-layered-skirt/sources.json

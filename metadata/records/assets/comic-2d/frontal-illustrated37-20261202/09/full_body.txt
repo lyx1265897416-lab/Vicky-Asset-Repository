@@ -1,21 +1,21 @@
 ﻿灰绿瞳·咖色细纹西装 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-03
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：793 × 1983
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-03
 
 文生图提示词：
-deep tonal digital fashion illustration. deep brown skin, smoky olive-gray irises and sweeping dark locks, dark turtleneck and brown pinstripes. matching pinstriped suit trousers and black pumps. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult woman with deep brown skin, gray-green eyes, long dark waves and elongated legs. Taupe fur hat with ruby cross, black high-neck brocade top with crimson bows, gold left arm cuff, crossed ivory belts, asymmetric burgundy layered skirt and champagne train, right ivory stocking, taupe shag boot covers and pointed wine shoes. Neutral full-length standing pose on white. Frontal illustration.
 
-以本角色正面身份母版为准。
+正面为用户确认的酒红层叠裙长腿版造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 09
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; deep tonal digital fashion illustration. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: matching pinstriped suit trousers and black pumps.
+Draw a completely fresh single full-body front character master from these two SEPARATE references. Image 1 is the original close-up identity and style master ONLY; image 2 wardrobe design ONLY. Build the entire figure from scratch. Portrait extra tall canvas target 1024x2560 or higher. Centered head to toe with a little white margin and large clear face in a professional full-length studio character plate. Important proportion correction: elegant longer legs, long femurs AND long shins, high natural hips, a compact adult ribcage, balanced head and shoulders, around 7.7 to 8 anatomical head lengths ignoring hat. Level camera, no wide-angle, legs parallel and both knees aligned, waist near 37% and crotch around 46% of body height. Neutral front upright with both empty hands down. Main fidelity priority is her original face: follow precisely the strong arched dark brows, crisp black winged lashes, gray hazel almond eyes and iris rims with pinpoint highlights, full terracotta lips, warm deep brown skin and original dark espresso wavy hair draped over her right shoulder, fine gold hoop with tiny star. Use same polished confidently inked manhwa drawing, hair sections and subtle face shadows as portrait, keep minute facial details resolved, no blur or painterly change. Outfit: short taupe shaggy fur hat with ruby-decorated dark crimson cross appliqué, black high-neck sleeveless fitted brocade top with gold loop choker and four small crimson bows bridging slim front keyholes, muted gold wrap on left upper arm; deep wine studded asymmetric velvet mini wrap skirt, two broad crossing ivory white belts with rectangular antique-gold buckle. Short champagne pleated ruffle under wrap diagonally, long asymmetric cream layered panels and pale narrow sash flowing down behind legs, both knees and silhouette legible in front. One semi-sheer ivory thigh-high stocking on her right leg (viewer's left), opposite leg bare brown. Matching tall shaggy gray-taupe and burgundy fur boot covers below knees, ruby pointed toes. Single figure on plain white background, face sharply detailed, hair and fur separated with precise strokes. No labels, graphics, UI or scenery.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/09-full_body.json
+imports/frontal-illustrated37-20261202/09-wine-layered-skirt/sources.json
