@@ -1,0 +1,21 @@
+﻿灰绿瞳·咖色细纹西装 · 酒红层叠裙无帽版 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-03
+时区：America/Los_Angeles
+图像尺寸：793 × 1983
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-03
+
+文生图提示词：
+Bareheaded adult woman with deep brown skin, gray-green eyes, dark side-parted waves, long legs and gold hoop. Five red bows on black brocade bodice, crossed ivory belts, burgundy asymmetrical velvet skirt and cream train, right ivory stocking, left gold arm cuff and shaggy boot covers. White background. Full frontal standing view.
+
+同一角色的酒红层叠裙无帽款。长卷发和发际线参照角色正视图，三视图依据无帽全身图生成。
+
+
+来源：白底插画角色37人 · 09 · 酒红层叠裙无帽版
+
+原始生成提示词：
+Make a single full-body frontal white-background bareheaded variant of reference 1, matching that approved long-legged anatomy, waist/knee height, high detail precise manhwa linework, straight level stance and outfit. Remove ONLY the fur cap including the jeweled cross, reconstruct her natural head crown and exposed hairline exactly as in reference 2: deep espresso side part and voluminous natural waves swept across her right shoulder, dark brown skin, gray-green eyes and recognizable face in exact frontal gaze. No hair ornaments. Same black brocade sleeveless high neck with gold scalloped collar and FIVE red bows, crossed ivory belts, burgundy wrap skirt and ivory train, left upper-arm golden cuff and single ivory thigh high on her RIGHT leg (image left), same taupe and burgundy furry boot covers and pointed red shoes. Keep fur boot covers. Full length tall portrait, crown to shoe tips, clean white background, highest clarity especially face.
+
+生成依据：
+imports/frontal-illustrated37-20261202/09-wine-bareheaded/sources.json

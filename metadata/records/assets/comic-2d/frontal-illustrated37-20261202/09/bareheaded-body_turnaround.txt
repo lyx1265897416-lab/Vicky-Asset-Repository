@@ -1,0 +1,21 @@
+﻿灰绿瞳·咖色细纹西装 · 酒红层叠裙无帽版 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-03
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-03
+
+文生图提示词：
+Bareheaded adult woman with deep brown skin, gray-green eyes, dark side-parted waves, long legs and gold hoop. Five red bows on black brocade bodice, crossed ivory belts, burgundy asymmetrical velvet skirt and cream train, right ivory stocking, left gold arm cuff and shaggy boot covers. White background. Full-length frontal, profile and back views.
+
+同一角色的酒红层叠裙无帽款。长卷发和发际线参照角色正视图，三视图依据无帽全身图生成。
+
+
+来源：白底插画角色37人 · 09 · 酒红层叠裙无帽版
+
+原始生成提示词：
+Draw an accurate character turnaround sheet on a plain white landscape canvas: straight front, strict left-facing profile, straight rear, three full figures equally spaced, crowns/knees/soles aligned. Reference is the canonical BAREHEADED model; match exactly her natural side-parted espresso wavy hair swept over her right shoulder, deep brown complexion, hazel-gray eyes and clear face, tall slender long legs, same upright neutral posture, and precise manhwa rendering. No hat, hair jewelry, headband, hand props, captions. Follow reference ensemble exactly: black sleeveless brocade bodice with five red front bows, gold loops at collar, gold arm cuff on anatomical LEFT (front viewer right, rear viewer left; visible in middle profile), twin ivory belts around deep wine asymmetric wrap skirt with gold studs, ivory ruffle and long flowing cream train, single pale thigh-high stocking on anatomical RIGHT (viewer LEFT in front, RIGHT in back; near-side LEFT leg in profile is bare), matching shaggy taupe-burgundy fur boot covers, ruby pointed shoes. Show actual back of clothes: no front buckles or bows at rear, smooth back of top, back drapes naturally behind legs. Keep all three views full-length, comparable scale, highly detailed hair, vibrant dark and gold fabrics and high facial clarity.
+
+生成依据：
+imports/frontal-illustrated37-20261202/09-wine-bareheaded/sources.json
