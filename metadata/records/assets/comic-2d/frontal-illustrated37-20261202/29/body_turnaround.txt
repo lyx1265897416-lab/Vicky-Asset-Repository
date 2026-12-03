@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-dark textured manga rendering. piecey dark fringe, gold-green eyes, athletic neck, black tee. charcoal jeans and black boots. Front, strict side profile and rear aligned full-length views.
+An adult man with angular tan face, tousled short black hair and olive-gold eyes. A cropped black leather biker jacket over a light gray drawstring hoodie with hood down, black fitted mock-neck, charcoal pleated wide-leg trousers and rounded black shoes. Empty hands at sides. Refined subtly shaded manhwa illustration, full-length neutral standing pose on white. Three aligned front, side and rear views.
 
-以本角色正面身份母版为准。
+正面为用户确认的黑夹克叠穿灰连帽衫造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 29
 
 原始生成提示词：
-Match the attached male character identity, hair, eyes, skin, wardrobe and dark textured manga rendering, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Create a high resolution white background full-body character turnaround production sheet from this sole approved illustration. Landscape composition with exactly three full-length views in separate columns: front, strict 90 degree side profile facing left, and exact 180 degree back. Equal scale and same leg length for all, head crowns and shoe soles at matching baselines; all shoes fully visible. This is the very same young adult man in each view, tan angular face, tousled short black hair, gold-green eyes, neutral expression, same detailed clean linework and softly shaded manhwa style. Preserve the reference head-to-body ratio precisely. Black open cropped leather biker jacket with metallic snap lapels, one snap flap chest pocket on his anatomical right, cuff tabs and hem snaps, plain black leather back panel. Light gray drawstring pullover hoodie with hood down behind neck, hoodie hem clearly extends below the black jacket on all three views; black fitted mock-neck underlayer. Charcoal pleated wide-leg trousers falling long onto black rounded low chunky shoes. No changes in color or proportions. Hands relaxed and empty at sides, neutral upright stance from all directions. Front must be faithful to the attached image. Bare head, no hat, no props, no titles, no graphics, plain white ground. Crisp face, hair, clothing construction, subtle leather sheen, generous gutters.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/29-body_turnaround.json
+imports/frontal-illustrated37-20261202/29-black-jacket-hoodie/sources.json

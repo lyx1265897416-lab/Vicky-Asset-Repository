@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-dark textured manga rendering. piecey dark fringe, gold-green eyes, athletic neck, black tee. charcoal jeans and black boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+An adult man with angular tan face, tousled short black hair and olive-gold eyes. A cropped black leather biker jacket over a light gray drawstring hoodie with hood down, black fitted mock-neck, charcoal pleated wide-leg trousers and rounded black shoes. Empty hands at sides. Refined subtly shaded manhwa illustration, full-length neutral standing pose on white. Single front view.
 
-以本角色正面身份母版为准。
+正面为用户确认的黑夹克叠穿灰连帽衫造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 29
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; dark textured manga rendering. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal jeans and black boots.
+Create a freshly rendered full-length frontal character design on clean white, from the two references with strictly separate roles. Reference ONE supplies the young adult man's exact identity and finish: angular jaw and cheekbones, warm tan complexion, straight nose, intense golden olive-green eyes, unruly jet black short layered fringe, serious neutral expression. Keep his own hairline and spiky fringe, fine linework, tight controlled shading and finely resolved eyes and hair, as in the first master. Reference TWO supplies the precise clothes and tall slim body proportions: cropped open black understated leather biker jacket with snap lapels, flap chest pocket and cuff tabs; under the jacket a light grey pullover hoodie with the hood DOWN resting around neck, long twin drawstrings, hem extending below the jacket, and under that a fitted black mock-neck visible in the V opening. Dark charcoal VERY wide straight-leg draped trousers, long vertical folds, soft break pooling at the ankles over plain chunky rounded black low shoes. Match the smallish but natural adult head relative to shoulders, compact upper body, high hips and evenly long thighs and shins of the second figure; shoulders relaxed and comfortably broad. Garments have their real volume, the trousers are loose through the entire leg. Both empty hands rest naturally at sides, neutral symmetrical straight-on stance, head level, forward gaze, both feet same depth, crown and soles clearly within frame. One man alone, pure white untextured background, no text, no palette, no layout graphics, no props. Aim for same native sharp clarity as reference 1, full height portrait framing. Preserve the finished manhwa look of reference 1 throughout including the fabrics and folding, while the overall silhouette and head-to-body scale clearly read as reference 2.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/29-full_body.json
+imports/frontal-illustrated37-20261202/29-black-jacket-hoodie/sources.json
