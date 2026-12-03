@@ -1,21 +1,21 @@
 ﻿冰蓝瞳·黑色短上衣 · 正面全身
-生图模型：内置 ImageGen（版本未披露）
+生图模型：Nano Banana 2
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：3072 × 5504
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-sharp sculpted cel rendering. long dark brown hair and light blue eyes, black long-sleeved crewneck. charcoal tailored pants and black loafers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult woman with icy blue eyes, long dark brown side-parted hair, silver flower studs and no glasses. Oversized sage grey blazer, pinstriped lapels, white V-neck blouse, black lanyard with ID, B belt and short black reptile-textured skirt. The ice-blue silk scarf is tied on her anatomical left, matching pale blue leg warmers above black pointed tall boots. Front-facing calm identity, relaxed hands, white background. Full-length front view.
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，独立生成左侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 21
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; sharp sculpted cel rendering. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal tailored pants and black loafers.
+Create a brand-new full-length colored manhwa character illustration on solid white at native 4K, vertical 9:16. The input is her canonical facial identity and illustration style master. Faithfully render this adult woman's precise frontal portrait inside a completely NEW standing full-body drawing. Slim blue eyes, sharp upper lids, distinct irises with tiny catchlights, crisp natural dark eyebrows, delicate nose planes, closed muted rose lips, slender pointed oval jaw. Long side-parted dark chocolate hair worn loose with one section sweeping across viewer-left temple, other side tucked behind ear, silver flower studs, hair falling in front to bust. NO GLASSES. Match the finely shaded illustrated original, no photoreal style, no exaggerated doll eyes. Preserve individual hair strokes, lashes, clean edges, subtly modeled skin, no filter or blurring. Fashion illustration, slender ~7.5 heads tall woman, assertive square shoulders, high waist, long thighs and shins. Full front symmetrical standing pose, eyes directly forward, arms straight down and open hands resting naturally at sides, feet parallel and close together. Wardrobe: open sage-gray oversized boxy blazer with broad padded shoulders, solid sleeves, fine narrow ivory stripes on both contrast lapels, hem just below the mini skirt. White V-neck blouse with two teal buttons. Ice-blue silk scarf knotted into a large soft bow on HER RIGHT, at viewer left, with asymmetric long falling ice-blue tails extending over that lapel to her high hip. Pale frosty blue scarf matches the color of the leg warmers. Black lanyard with small white ID badge and lavender avatar. Brown leather belt with a distinct gold-edged turquoise B-shaped buckle, fitted black glossy reptile-textured mini skirt. Bare thighs, pale icy blue ruched sock tops visible just above sleek tall black pointed-toe boots with two aqua-silver buckles on each outer shaft. Pure white background, tiny margins top and bottom, centered. No other persons, text outside the badge or props. Keep native detail fine enough to read eyes and lips on a close crop of the final file.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/21-full_body.json
+imports/frontal-illustrated37-20261202/21-ice-scarf-hd-20261202/sources.json

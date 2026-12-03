@@ -1,21 +1,21 @@
 ﻿冰蓝瞳·黑色短上衣 · 全身三视图
-生图模型：内置 ImageGen（版本未披露）
+生图模型：Nano Banana 2
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：5283 × 5514
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-sharp sculpted cel rendering. long dark brown hair and light blue eyes, black long-sleeved crewneck. charcoal tailored pants and black loafers. Front, strict side profile and rear aligned full-length views.
+Adult woman with icy blue eyes, long dark brown side-parted hair, silver flower studs and no glasses. Oversized sage grey blazer, pinstriped lapels, white V-neck blouse, black lanyard with ID, B belt and short black reptile-textured skirt. The ice-blue silk scarf is tied on her anatomical left, matching pale blue leg warmers above black pointed tall boots. Front-facing calm identity, relaxed hands, white background. Matched front, left profile and rear view from head to soles.
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，独立生成左侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 21
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and sharp sculpted cel rendering, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Render ONE exact orthographic 180 degree straight REAR view, facing directly away. Show the long straight dark chocolate hair from behind flowing to the level corresponding to its front length, the back of the oversized sage blazer ending at skirt hem, backs of knees and heel counters. Only an edge of bow visible at the anatomical left of her neck (viewer left from rear), its tails fall forward. No chest, badge, buckle, face or toe caps visible. Two arms relaxed, matching symmetry. Approved reference is the same complete woman and definitive source for ALL anatomy, clothing and rendering. Rotate that figure at consistent scale like a couture turnaround. Strict level camera. Carefully replicate the head size, long limbs, torso length, crown through heels almost filling the frame with the same tiny margin. Deep side part and dark brown straight chest-length hair, original small silver floral ear studs and icy blue eyes, NO glasses. Identical calm mature illustrated face, precise eye lines, crisp lashes, smooth subtle coloring and tonal volumes. Boxy sage-gray blazer with front ivory-pinstriped lapels, white V blouse, ID badge, B belt, short black reptile skirt, pale icy blue silk scarf bow on HER ANATOMICAL LEFT (viewer right in reference), bare thighs, matching pale blue ruched leg warmers peeking above black pointed boots with silver-and-aqua buckles on outer side. Match reference for boot heel, boot height, jacket details, hem, hairstyle and colors. Tall 9:16, pure white background, standalone person from complete hair to soles aligned at the same height as reference. Ultra detailed native 4K illustration. No label, line grid, text or other figures.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/21-body_turnaround.json
+imports/frontal-illustrated37-20261202/21-ice-scarf-hd-20261202/sources.json
