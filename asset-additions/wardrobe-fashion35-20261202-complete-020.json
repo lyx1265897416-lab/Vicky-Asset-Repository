@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-complete-020",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-020.png",
+    "source": "时装精选35套 · 图09上中左",
+    "title": "时装精选35套 · 图09上中左 · 黑色缎领长西装裙 · 完整造型",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "outfit",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      20
+    ],
+    "source_positions": [
+      {
+        "image": 9,
+        "position": "上中左",
+        "reference_hash": "0de7fce3af7fd1b208e065df530a26ebd768c41bccee3899c7d99ddf396f5f1f",
+        "post_url": "https://www.xiaohongshu.com/explore/6767b0f8000000001402214d",
+        "post_author": "Minako Brand",
+        "album_file": "marie-02.jpg"
+      }
+    ],
+    "outfit_name": "黑色缎领长西装裙",
+    "component_ids": [
+      "wardrobe-fashion35-20261202-look-020",
+      "wardrobe-fashion35-20261202-acc-059",
+      "wardrobe-fashion35-20261202-acc-060",
+      "wardrobe-fashion35-20261202-acc-061"
+    ]
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-020.png",
+    "asset_sha256": "5f194144fbafbe0ad53b12738d43b72f9689bfdd12c9341ae9da108c0720ecdf",
+    "dimensions": {
+      "width": 1500,
+      "height": 1800
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 夸张垫肩深V黑色及踝长西装裙，炭灰色宽戗驳领，侧开衩，黑色尖头高跟鞋。配饰包括黑色一字墨镜、金色大圈耳环、炭灰皮手套",
+    "original_prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 夸张垫肩深V黑色及踝长西装裙，炭灰色宽戗驳领，侧开衩，黑色尖头高跟鞋 . OMIT the following detachable accessories, they are photographed separately: 黑色一字墨镜,金色大圈耳环,炭灰皮手套 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:03:44.562085+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/complete-020.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-01cf3c72-4c76-40a4-9fb3-7435b6ff1c2b",
+    "generation_event_ids": [
+      "exec-01cf3c72-4c76-40a4-9fb3-7435b6ff1c2b",
+      "exec-613f3302-c309-4f8b-bfc1-425a9880c2f8",
+      "exec-e497e478-4ccb-4e07-9096-58e6c5632168"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/20.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-15.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-16.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "outfit",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

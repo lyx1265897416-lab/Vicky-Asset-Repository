@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-acc-028",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-028.png",
+    "source": "时装精选35套 · 图06右",
+    "title": "时装精选35套 · 图06右 · 长银十字项链 · 独立配饰",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "accessory",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      11
+    ],
+    "source_positions": [
+      {
+        "image": 6,
+        "position": "右",
+        "reference_hash": "5d123091b0b475c489397730b2fedeace110ee7211e7e846f9dca5b57459e363"
+      }
+    ],
+    "component_name": "长银十字项链"
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-028.png",
+    "asset_sha256": "98a3cb6bdcf016d33a2ee4662f47885798831faf7fc5233c71f51f0b3dcdb66f",
+    "dimensions": {
+      "width": 627,
+      "height": 627
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 长银十字项链，完整单件商品，可成对的饰物以一对陈列。",
+    "original_prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 珍珠十字叠链. Upper right: 蓝色十字肩包. Lower left: 黑色方框眼镜. Lower right: 长银十字项链.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "从本次生成的商品图独立取景并留白。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:07:49.770107+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/acc-028.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-43785357-864c-47b2-8487-5658628b15dc",
+    "generation_event_ids": [
+      "exec-43785357-864c-47b2-8487-5658628b15dc"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-07.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "accessory",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

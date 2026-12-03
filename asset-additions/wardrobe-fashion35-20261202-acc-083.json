@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-acc-083",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-083.png",
+    "source": "时装精选35套 · 图10上右",
+    "title": "时装精选35套 · 图10上右 · 红黑网纱骷髅帽 · 独立配饰",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "accessory",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      30
+    ],
+    "source_positions": [
+      {
+        "image": 10,
+        "position": "上右",
+        "reference_hash": "36c46b57115740f74a6a97a9706363cb1bfcaac4b502328490496aee32f165a6",
+        "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+        "post_author": "萤火眠",
+        "album_file": "hats-09.jpg"
+      }
+    ],
+    "component_name": "红黑网纱骷髅帽"
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-083.png",
+    "asset_sha256": "2749bdf076bb5b7cf0274c71715020fa9ffb6f38a472b2f8129a8666cb04e499",
+    "dimensions": {
+      "width": 627,
+      "height": 627
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 红黑网纱骷髅帽，完整单件商品，可成对的饰物以一对陈列。",
+    "original_prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 绿宝石金胸链. Upper right: 黑蕾丝手套. Lower left: 红黑网纱骷髅帽. Lower right: 红珠项链.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "从本次生成的商品图独立取景并留白。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:09:54.313576+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/acc-083.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-304fdf2e-dbe5-468a-b718-1237a0bc7eb9",
+    "generation_event_ids": [
+      "exec-304fdf2e-dbe5-468a-b718-1237a0bc7eb9"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-21.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "accessory",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

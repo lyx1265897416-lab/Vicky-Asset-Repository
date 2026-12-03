@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-look-030",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/look-030.png",
+    "source": "时装精选35套 · 图10上右",
+    "title": "时装精选35套 · 图10上右 · 黑红礼裙与骷髅网纱帽 · 无人服装",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "costume",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      30
+    ],
+    "source_positions": [
+      {
+        "image": 10,
+        "position": "上右",
+        "reference_hash": "36c46b57115740f74a6a97a9706363cb1bfcaac4b502328490496aee32f165a6",
+        "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+        "post_author": "萤火眠",
+        "album_file": "hats-09.jpg"
+      }
+    ]
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/look-030.png",
+    "asset_sha256": "242761dd2aee1aab65b13f0e94f175f9b35729fc0f71e218cb2dbb55e5bc99dd",
+    "dimensions": {
+      "width": 1086,
+      "height": 1448
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 黑色拉链披肩拼红色花边，搭深红低领礼裙，大红腰结，不对称及地黑红裙摆，红色高跟鞋",
+    "original_prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 黑色拉链披肩拼红色花边，搭深红低领礼裙，大红腰结，不对称及地黑红裙摆，红色高跟鞋 . OMIT the following detachable accessories, they are photographed separately: 红黑网纱骷髅帽,红珠项链,骷髅流苏胸饰 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "依据指定造型独立生成服装与鞋袜白底图。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:05:44.918552+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/look-030.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-de64ef7e-b8ff-42f4-8122-45d65942de08",
+    "generation_event_ids": [
+      "exec-de64ef7e-b8ff-42f4-8122-45d65942de08"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/30.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "costume",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

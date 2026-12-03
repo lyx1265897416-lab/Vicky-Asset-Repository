@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-look-034",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/look-034.png",
+    "source": "时装精选35套 · 图10下右",
+    "title": "时装精选35套 · 图10下右 · 午夜蓝斜肩缎面花饰礼服 · 无人服装",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "costume",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      34
+    ],
+    "source_positions": [
+      {
+        "image": 10,
+        "position": "下右",
+        "reference_hash": "f012d4193963a5904f89edfcafe08b03f69d5da549ae281117e3ca644cefc8ac",
+        "post_url": "https://www.xiaohongshu.com/explore/6a97f1f0000000002a005659",
+        "post_author": "萤火眠",
+        "album_file": "hats-05.jpg"
+      }
+    ]
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/look-034.png",
+    "asset_sha256": "c62c2a023bbe229a214d581e2fad7136f475de3417144db69a6b848ae82948bf",
+    "dimensions": {
+      "width": 1031,
+      "height": 1525
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 午夜蓝亮缎单肩褶裥长礼裙，白花簇装饰胯部，垂坠银链和细小白花装点裙摆",
+    "original_prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 午夜蓝亮缎单肩褶裥长礼裙，白花簇装饰胯部，垂坠银链和细小白花装点裙摆 . OMIT the following detachable accessories, they are photographed separately: 深蓝花饰宽檐帽,珍珠花饰叠链,深蓝长手套 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "依据指定造型独立生成服装与鞋袜白底图。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:07:54.107071+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/look-034.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-7b9d8700-54b2-419b-bf36-1df2070102ed",
+    "generation_event_ids": [
+      "exec-7b9d8700-54b2-419b-bf36-1df2070102ed"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/34.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "costume",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

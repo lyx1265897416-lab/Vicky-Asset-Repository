@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-complete-014",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-014.png",
+    "source": "时装精选35套 · 图08上中",
+    "title": "时装精选35套 · 图08上中 · 棕皮抹胸与流苏长裙 · 完整造型",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "outfit",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      14
+    ],
+    "source_positions": [
+      {
+        "image": 8,
+        "position": "上中",
+        "reference_hash": "c5319e0ce5435047e9286af46ff2f2292879278b76179fb5164d1bd82724ca83"
+      }
+    ],
+    "outfit_name": "棕皮抹胸与流苏长裙",
+    "component_ids": [
+      "wardrobe-fashion35-20261202-look-014",
+      "wardrobe-fashion35-20261202-acc-040",
+      "wardrobe-fashion35-20261202-acc-041",
+      "wardrobe-fashion35-20261202-acc-042",
+      "wardrobe-fashion35-20261202-acc-043"
+    ]
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-014.png",
+    "asset_sha256": "e24b7758ea05d5c12a1369a98fcaa25038ec4133dfe7035268e03710a2f50f26",
+    "dimensions": {
+      "width": 1500,
+      "height": 1800
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 酒棕色皮革束身抹胸，有带扣翻边及两排系绳，泥棕色麂皮不对称荷叶长裙、流苏和深色蕾丝拼接，棕色多扣带鞋靴。配饰包括棕格平顶鸭舌帽、豹纹围腰巾、棕色叠层项链、棕木手镯",
+    "original_prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 酒棕色皮革束身抹胸，有带扣翻边及两排系绳，泥棕色麂皮不对称荷叶长裙、流苏和深色蕾丝拼接，棕色多扣带鞋靴 . OMIT the following detachable accessories, they are photographed separately: 棕格平顶鸭舌帽,豹纹围腰巾,棕色叠层项链,棕木手镯 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:02:55.462343+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/complete-014.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-ae7940b7-0d42-421d-ac51-00a577988ff3",
+    "generation_event_ids": [
+      "exec-ae7940b7-0d42-421d-ac51-00a577988ff3",
+      "exec-620c5f85-a1e7-43a9-b10d-53a156ee1376",
+      "exec-3af55030-dffc-41b8-8a6e-7de4641ac7c8"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/14.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-10.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-11.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "outfit",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

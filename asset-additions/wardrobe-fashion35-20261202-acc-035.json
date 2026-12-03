@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-acc-035",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-035.png",
+    "source": "时装精选35套 · 图07中",
+    "title": "时装精选35套 · 图07中 · 古金扣腰带 · 独立配饰",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "accessory",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      12
+    ],
+    "source_positions": [
+      {
+        "image": 7,
+        "position": "中",
+        "reference_hash": "f9d7584ef37081ce52147688d40d086c0a05d472a7654d6b2feacf22a2adfe14"
+      }
+    ],
+    "component_name": "古金扣腰带"
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/acc-035.png",
+    "asset_sha256": "00ec714163631d825bca097c8ae8f6bfb29a7608c4690bc5afd98ef39d83e4c2",
+    "dimensions": {
+      "width": 627,
+      "height": 627
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 古金扣腰带，完整单件商品，可成对的饰物以一对陈列。",
+    "original_prompt": "Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 红石珍珠链. Upper right: 黑色长肩带方包. Lower left: 古金扣腰带. Lower right: 棕色软头巾.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "从本次生成的商品图独立取景并留白。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:08:41.648921+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/acc-035.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-0a070fd2-280a-4f2c-8bf7-5c7f43946aeb",
+    "generation_event_ids": [
+      "exec-0a070fd2-280a-4f2c-8bf7-5c7f43946aeb"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-09.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "accessory",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "asset": {
+    "id": "wardrobe-fashion35-20261202-complete-005",
+    "path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-005.png",
+    "source": "时装精选35套 · 图03中",
+    "title": "时装精选35套 · 图03中 · 红点排扣吊带与灰阔腿裤 · 完整造型",
+    "asset_kind": "costume",
+    "style_family": "realistic_live_action",
+    "species": "object",
+    "category": "outfit",
+    "status": "confirmed",
+    "wardrobe_batch": "wardrobe-fashion35-20261202",
+    "outfit_refs": [
+      5
+    ],
+    "source_positions": [
+      {
+        "image": 3,
+        "position": "中",
+        "reference_hash": "5e283e8c6a44758760c13dff85324a49d6a74c248e6582f7900d112ade9d5685"
+      }
+    ],
+    "outfit_name": "红点排扣吊带与灰阔腿裤",
+    "component_ids": [
+      "wardrobe-fashion35-20261202-look-005",
+      "wardrobe-fashion35-20261202-acc-016",
+      "wardrobe-fashion35-20261202-acc-002",
+      "wardrobe-fashion35-20261202-acc-003",
+      "wardrobe-fashion35-20261202-acc-011",
+      "wardrobe-fashion35-20261202-acc-012"
+    ]
+  },
+  "generation": {
+    "schema_version": 1,
+    "asset_path": "assets/wardrobe/wardrobe-fashion35-20261202/complete-005.png",
+    "asset_sha256": "85311be2656abd17fb658faa1fa801b0ab646f2286ebbc16b504efb9dcb23fa6",
+    "dimensions": {
+      "width": 1500,
+      "height": 1800
+    },
+    "text_to_image_prompt": "Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 黑色内搭叠白底红点方领细肩带收腰背心，正中黑色纽扣，灰色宽松前褶长裤，脚尖露出黑底白点单鞋。配饰包括炭灰侧扣软帽、窄框眼镜、珍珠耳钉、白珍珠叠链、混珠手链",
+    "original_prompt": "Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 黑色内搭叠白底红点方领细肩带收腰背心，正中黑色纽扣，灰色宽松前褶长裤，脚尖露出黑底白点单鞋 . OMIT the following detachable accessories, they are photographed separately: 炭灰侧扣软帽,窄框眼镜,珍珠耳钉,白珍珠叠链,混珠手链 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.",
+    "prompt_kind": "reconstructed_text_to_image",
+    "prompt_language": "en-zh",
+    "prompt_prepared_on": "2026-12-02",
+    "reproduction_note": "使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。",
+    "model": {
+      "name": null,
+      "display_name": "内置 ImageGen（具体版本未披露）",
+      "tool": "image_gen.imagegen",
+      "status": "not_exposed"
+    },
+    "generation_date": "2026-12-02",
+    "generation_timestamp_utc": "2026-12-03T07:00:39.084357+00:00",
+    "generation_timezone": "America/Los_Angeles",
+    "generation_date_status": "verified_generation_event",
+    "generation_date_note": "按生成源文件的写入时间记录",
+    "source_type": "generated_with_reference_or_edit",
+    "evidence": [
+      "imports/wardrobe-fashion35-20261202/events/complete-005.json",
+      "imports/wardrobe-fashion35-20261202/sources.json"
+    ],
+    "generation_id": "exec-fa71fd38-2523-46ad-9a47-398c65fcee93",
+    "generation_event_ids": [
+      "exec-fa71fd38-2523-46ad-9a47-398c65fcee93",
+      "exec-eff0238d-7e26-428e-aadb-a3ed0a15a451",
+      "exec-1089fab1-9b79-4e46-b836-22788460af52",
+      "exec-fc591f5c-0396-4dbd-a3e8-eb32fee715dc"
+    ],
+    "input_assets": [
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/05.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-04.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-01.jpg",
+      "/Users/vicky/Documents/Codex/2026-11-20/new-chat/work/style10/refs/acc-03.jpg"
+    ]
+  },
+  "character_ids": [],
+  "view_type": "outfit",
+  "authorization": "这些造型按照 Vicky 服装造型库的格式补齐并加入。"
+}
