@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-precise angular manhwa ink. winged lashes and tiny under-eye beauty mark, neat dark bangs, gold ear hoop. charcoal high-waisted trousers and leather loafers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult black-haired woman with fringe, under-eye beauty mark, long gray tailored coat, crimson bralette, gray trousers, pearl waist chain, red belt, scarf with muted plaid, ID lanyard and pointed red pumps. Empty hands, white background, fine manhwa illustration. Full-length frontal view.
 
-以本角色正面身份母版为准。
+正面为用户确认的灰色长西装与格纹围巾造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 19
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; precise angular manhwa ink. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal high-waisted trousers and leather loafers.
+Generate one new high-definition white-background full-length front-facing fashion character illustration. The FIRST reference is the character identity and drawing style master: exactly her recognizable face, neutral expression, smoky dark gray almond eyes and lashes, tiny beauty mark below her left eye on viewer right, warm fair skin, long softly rippled black hair with her original curved bangs, worn loose as in ref1. Match original clean, fine dark linework and soft controlled anime/manhwa shading throughout. Second illustration defines the outfit AND tall, elegantly elongated adult fashion proportions: clearly defined broad tailored shoulder line, medium-small naturally scaled head, slim defined waist, long thighs and shins. Use balanced scale of standing figure in second illustration. Full-length strict frontal studio character stance, relaxed empty hands hanging at sides, both feet at same depth, unobstructed face, bare head. The outfit is an OPEN cool silver gray longline tailored blazer, sharp shoulders, notched lapels, hem near knees; clean grey wide leg tailored trousers with long folds breaking over shiny deep red sharply pointed heels. Under the open blazer a fitted crimson triangle bralette-style crop top with narrow straps and midriff visible. Slim red belt with oversized oval silver buckle, delicate small pearl chain draped at waist, a small rectangular ID card on a thin neck lanyard. Long charcoal/navy woven plaid scarf with muted olive-gold windowpane lines around neck and fringed long tails flowing gently off to one side, matching reference design. Keep bare head and natural black hairstyle: no glasses, hat, fascinator, pins, bows or hair accessories. No telephone, no coiled cord, no purse, bag, objects in hands or attached handbag straps. The scarf and ID are worn clothing details. Polished sharp character master with entire crown and pointed shoes in frame and a small clean white margin. No extra character, text, frame, swatches, poster elements, pencil hatching or watermarks. Portrait high resolution aim at original character plate's 2172px height or higher.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/19-full_body.json
+imports/frontal-illustrated37-20261202/19-gray-plaid-scarf/sources.json
