@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-softly modeled digital painting. long swept dark hair, hazel eyes, curated small ear piercings, white top and pendant. medium-blue straight jeans and white leather sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Slender adult woman with off-center parted long dark hair, hazel eyes, two beauty marks beneath her right eye and silver ear piercings. Ivory ruffled blouse with bishop sleeves, cognac sash tied at her left hip, ivory scalloped lace skirt over champagne fabric and brown ankle boots. Calm face, hands empty, original refined illustrated finish on a white ground. Frontal full-length view.
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，独立生成右侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 25
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; softly modeled digital painting. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: medium-blue straight jeans and white leather sneakers.
+New original full-body character portrait, freshly constructed anatomy from reference 1, then fully rendered in the exceptionally detailed semi-realistic illustrated character style of portrait reference 2. Three distinct refs: 1 is the USER APPROVED FEMALE BODY RULER, image 2 defines all identity, hairstyle and rendering, and image 3 CENTER outfit is the wardrobe. First construct the complete underlying figure from image 1 with a modestly sized head, naturally wide-enough shoulder span relative to the head, raised anatomical waist, long well balanced thighs and shins, fingertips near upper-mid thigh, shoes aligned, natural grown woman's proportions. Copy reference 1 head-to-figure ratio (~7.5 to 7.7 hair-crowns to chins), neck length, location of elbows, hips, and knees; keep the completed face moderately sized and exquisitely resolved. Do not reproduce reference 1's photography, facial traits, black clothes or hairdo. Draw image 2's exact original woman: long loose off-center parted dark glossy hair, airy lifted roots, one thin strand curving onto forehead, hair falling forward on image right, opposite ear partially exposed with silver piercings. Preserve her nuanced oval jaw, calm eyes at eye level, brown-hazel irises, delicate eyeliner, two tiny beauty marks under viewer-left eye, fine nose, natural softly pink lips. Match image 2's subtle tonal rendering, high-quality close-up facial line work, tiny catchlights, individually resolved lashes, hair strands and natural skin tone. Dress her in image 3's ivory soft ruffled square-neck blouse with a V of warm gold floral lace inset, and bishop sleeves and ruffle cuffs; wide cognac ribbon sash ties at viewer right, long ends. Asymmetric ivory floral scalloped lace overlays cascading over a champagne-colored long skirt, brown ankle boots with both toes visible. Fine gold layered necklace. No head ornaments, no bag or hand props. Neutral standing, both empty hands at sides, head level, front-facing parallel camera, pure #FFFFFF background. One crisp high-resolution character full-length vertical illustration, 2048x3072 requested if supported, full hair and both shoe soles inside frame, tiny top and bottom margins. Keep face pin-sharp in full body, 2D refined manhwa rendering matching ref 2 exclusively. No inset, no text, no other figures.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/25-full_body.json
+imports/frontal-illustrated37-20261202/25-lace-revised-20261202/sources.json
