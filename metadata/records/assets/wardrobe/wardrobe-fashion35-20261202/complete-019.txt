@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图09上左 · 橄榄绿尖摆抹胸裤装 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1500 × 1800
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 深橄榄绿无肩带尖摆束身衣，两侧腰部留空，搭配同色低腰及地直筒阔腿裤，鞋几乎被裤摆覆盖。配饰包括黑色长筒皮手套、细金项链、金色手环
+
+使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图09上左
+
+原始生成提示词：
+Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 深橄榄绿无肩带尖摆束身衣，两侧腰部留空，搭配同色低腰及地直筒阔腿裤，鞋几乎被裤摆覆盖 . OMIT the following detachable accessories, they are photographed separately: 黑色长筒皮手套,细金项链,金色手环 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/complete-019.json
+imports/wardrobe-fashion35-20261202/sources.json

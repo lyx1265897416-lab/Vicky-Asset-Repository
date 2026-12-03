@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图08上中 · 豹纹围腰巾 · 独立配饰
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：627 × 627
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 豹纹围腰巾，完整单件商品，可成对的饰物以一对陈列。
+
+从本次生成的商品图独立取景并留白。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图08上中
+
+原始生成提示词：
+Make an accurately REGISTERED square four-quadrant CONTACT SHEET of isolated photorealistic fashion accessory product photos on an uninterrupted PURE WHITE background. The reference board has one corresponding outfit per quadrant, extract ONLY the specified item from each. Each product centered exactly in its own equal quadrant at coordinates (25%,25%), (75%,25%), (25%,75%), (75%,75%) respectively. Generous pure white gutters across both centerlines. Each complete product occupies at most 78% of its tile width and height; no cropping. No text, labels, outlines, frames or visible grid lines. Earrings and gloves displayed as matching pair; necklaces fully laid out as a complete loop. Professional soft light, rendered as detailed actual physical fashion accessories with original colors and materials. No person, no cloth mannequin, no other clothing. Upper left: 豹纹围腰巾. Upper right: 棕色叠层项链. Lower left: 棕木手镯. Lower right: 彩石贝雷帽.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/acc-041.json
+imports/wardrobe-fashion35-20261202/sources.json

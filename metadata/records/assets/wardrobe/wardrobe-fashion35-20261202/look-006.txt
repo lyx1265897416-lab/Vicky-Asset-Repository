@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图04左 · 红点吊带与深靛牛仔 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：745 × 2109
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 黑色内搭，白底红点方领排扣吊带背心，低腰深靛色超宽牛仔裤，明显的浅色长裤缝线，宽裤脚覆盖鞋面
+
+依据指定造型独立生成服装与鞋袜白底图。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图04左
+
+原始生成提示词：
+Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 黑色内搭，白底红点方领排扣吊带背心，低腰深靛色超宽牛仔裤，明显的浅色长裤缝线，宽裤脚覆盖鞋面 . OMIT the following detachable accessories, they are photographed separately: 炭灰侧扣软帽,窄框眼镜,珍珠耳钉,白珍珠叠链,混珠手链,红皮银扣腰带,波点小方包 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/look-006.json
+imports/wardrobe-fashion35-20261202/sources.json

@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图05左 · 粉色窗格衫与白色排扣阔裤 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1500 × 1800
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 粉白窗格纹修身短袖开领衫，粉色翻领与细绳领结；白色超宽阔腿裤，外侧金属按扣，棕色毛绒鞋微露。配饰包括白条纹报童帽、黑底白点腰巾、深色蝴蝶结斜挎包、红心眼睛挂件
+
+使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图05左
+
+原始生成提示词：
+Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 粉白窗格纹修身短袖开领衫，粉色翻领与细绳领结；白色超宽阔腿裤，外侧金属按扣，棕色毛绒鞋微露 . OMIT the following detachable accessories, they are photographed separately: 白条纹报童帽,黑底白点腰巾,深色蝴蝶结斜挎包,红心眼睛挂件 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/complete-008.json
+imports/wardrobe-fashion35-20261202/sources.json

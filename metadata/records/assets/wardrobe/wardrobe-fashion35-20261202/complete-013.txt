@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图08上左 · 垂袖雪纺与西部短裙 · 完整造型
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1500 × 1800
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 象牙色V领长袖上衣，两袖从肘部开衩呈超长翼形垂袖，深棕褶裥短裙，咖色蕾丝及膝袜，奶油色刺绣西部牛仔靴。配饰包括棕色软头巾、黑色系绳腰封、棕毛皮腰包、钥匙吊坠
+
+使用本套服装和关联配饰的商品图合成完整造型陈列。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图08上左
+
+原始生成提示词：
+Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 象牙色V领长袖上衣，两袖从肘部开衩呈超长翼形垂袖，深棕褶裥短裙，咖色蕾丝及膝袜，奶油色刺绣西部牛仔靴 . OMIT the following detachable accessories, they are photographed separately: 棕色软头巾,黑色系绳腰封,棕毛皮腰包,钥匙吊坠 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/complete-013.json
+imports/wardrobe-fashion35-20261202/sources.json

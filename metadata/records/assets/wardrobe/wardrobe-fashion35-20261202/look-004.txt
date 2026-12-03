@@ -1,0 +1,22 @@
+﻿时装精选35套 · 图02右 · 粉扣吊带与白泡泡裙 · 无人服装
+生图模型：内置 ImageGen（具体版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：756 × 2080
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Photorealistic fashion studio catalogue on seamless pure white, soft neutral light and accurate textile construction. Full object visible, invisible display without people. 浅粉V领内搭叠炭灰细肩带收腰排粉扣背心，白色细褶泡泡短裙，白色堆堆中筒袜，黑底白波点单鞋
+
+依据指定造型独立生成服装与鞋袜白底图。未显示的结构据可见面料、轮廓补全。
+
+
+来源：时装精选35套 · 图02右
+
+原始生成提示词：
+Single catalog product photograph: invisible mannequin layered clothes ensemble and its shoes/legwear ONLY, floating in natural vertical arrangement in front elevation on solid pure white. Render actual realistic luxury fabric and convincing sewing. All garments/shoes visible headlessly from neckline to hem. Absolutely empty body cavities, no human, no hair, no skin or mannequin. No headwear, handbags, loose jewelry, belts unless structural/integral, no loose accessories displayed beside outfit. Replicate design color and silhouette from supplied fashion reference: 浅粉V领内搭叠炭灰细肩带收腰排粉扣背心，白色细褶泡泡短裙，白色堆堆中筒袜，黑底白波点单鞋 . OMIT the following detachable accessories, they are photographed separately: 白色侧扣软帽,窄框眼镜,珍珠耳钉,白珍珠叠链,混珠手链,蓝点白飘带,黑菱格链条手袋 . Keep functional garment closures, characteristic trims and attached straps. If hem/footwear completely occluded do not invent prominent shoes. Center one outfit on portrait canvas with modest white margins. No labels, no text or watermarks.
+
+生成依据：
+imports/wardrobe-fashion35-20261202/events/look-004.json
+imports/wardrobe-fashion35-20261202/sources.json
