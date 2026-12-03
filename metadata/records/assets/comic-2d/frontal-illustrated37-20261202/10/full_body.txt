@@ -18,4 +18,4 @@
 暖棕肤色、披散黑长发、银色耳圈，灰色菱格短马甲、红色内搭、金扣宽腰带和红白不对称长裙。角色右手象牙白长手套、左手深色短手套，黑色交叉带高跟鞋。按确认版的头身、肩线和纤细腿形重绘，正面平视，全身白底，双手自然下垂。
 
 生成依据：
-imports/frontal-illustrated37-20261202/10-red-skirt-20261203/sources.json
+imports/frontal-illustrated37-20261202/10-red-train-20261203/sources.json
