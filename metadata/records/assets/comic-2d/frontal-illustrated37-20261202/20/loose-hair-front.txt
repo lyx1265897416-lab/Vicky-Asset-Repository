@@ -1,0 +1,21 @@
+﻿蓝黑齐刘海·深青衬衫 · 披发无眼镜裙裤版 · 全身正视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：724 × 2172
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Woman with loose blue-black waist-length hair and bangs, no glasses, double-stripe track jacket, pearl and cross necklaces, dotted pleated skirt over wide blue jeans with asymmetric cross patches, black and white shoes. White backdrop. Front view.
+
+20 号角色追加造型，披发、无眼镜；以本版全身正面为身材与服装参考。
+
+
+来源：白底插画角色37人 · 20 · 披发无眼镜裙裤版
+
+原始生成提示词：
+Generate ONE clean white-background full-length frontal character master from scratch. First reference is authoritative for face, realism, detail and hair around face. Second is authoritative for the complete original HAIRSTYLE: loose nearly black hair with deep teal sheen, soft thick bangs above eyes, face-framing wisps, long loose masses fall naturally over both shoulders and taper in subtle waves at waist level. Absolutely bare face, no glasses, no hair accessories, no bows, no braid, no ties. Match mature angular facial geometry, gray irises, eyelid and lash contour, cool pale skin and subtle lips exactly. Preserve finely modeled semi-realistic 2D illustration of first reference; native crisp eyes, individual lash strokes, fine hair, soft natural shadow edges, quality and form comparable to original portrait shown at full-figure scale. Third reference is the approved clothing, standing proportion and composition ONLY: replicate its black high zip track jacket, white double sleeve stripes, pearl and small silver cross necklaces, layered white pleated ruffle and small asymmetric powder-blue layer, black pleated white-dotted skirt over faded-blue wide-leg jeans with the two white/black cross appliques on opposite legs, hems pooling over rounded black and white shoes. No bag or straps. Preserve the graceful tall figure and clothing volumes from this last ref. Both hands empty at sides, facing forward, neutral calm gaze, white background. Head through soles fully framed with small breathing room, vertical canvas with maximum native detail, one single person, no text.
+
+生成依据：
+imports/frontal-illustrated37-20261202/20-loose-hair-denim-20261202/sources.json

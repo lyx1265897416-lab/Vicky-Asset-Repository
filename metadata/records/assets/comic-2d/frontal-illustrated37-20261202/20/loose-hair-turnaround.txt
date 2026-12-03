@@ -1,0 +1,21 @@
+﻿蓝黑齐刘海·深青衬衫 · 披发无眼镜裙裤版 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-02
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-02
+
+文生图提示词：
+Woman with loose blue-black waist-length hair and bangs, no glasses, double-stripe track jacket, pearl and cross necklaces, dotted pleated skirt over wide blue jeans with asymmetric cross patches, black and white shoes. White backdrop. Front, right-facing profile and back views.
+
+20 号角色追加造型，披发、无眼镜；以本版全身正面为身材与服装参考。
+
+
+来源：白底插画角色37人 · 20 · 披发无眼镜裙裤版
+
+原始生成提示词：
+Draw a single production turnaround sheet for the exact woman in reference 1. Three full-length equal-height figures on pure white left to right: straight front, strict right-facing 90 degree profile, exact rear. Use her approved front as the model for proportions, face, and clothing, and reference 2 for facial likeness. Natural unbound loose blue-black hair parted slightly at the crown with fine straight bangs; waves and tapered ends reach waist and rest over shoulders in front, naturally fall over back in rear. Absolutely no glasses, braids, ribbons, bows, ties or handbag. Copy dark high-neck track jacket with twin white stripes, pearl necklaces and cross, layered white pleated ruffle, asymmetric pale blue panel, white-dot pleated black short skirt, wide faded blue jeans pooling softly over rounded black-and-white shoes. Cross appliques on left upper leg and right lower shin from wearer's point of view, back of jeans plain. Same head, shoulder widths, waist and leg proportions as approved ref, level crowns, knees and soles. All three strictly upright, arms relaxed, neutral face. Original crisp softly modeled colored illustration, finest clean detail, render all shoes fully in frame, separate silhouettes with plenty of white space. No text or graphics.
+
+生成依据：
+imports/frontal-illustrated37-20261202/20-loose-hair-denim-20261202/sources.json
