@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：724 × 2172
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-crisp athletic manga cel shading. athletic sun-browned man, short spiky hair, bright blue eyes, charcoal tank and dog tag. khaki cargo trousers, black belt and black service boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Muscular tan blue-eyed man with spiky dark hair, charcoal fitted tank top and dog-tag necklace, black belt, tan khaki cargos with large pockets and gathered ankles, black combat boots. Front view with approved slightly shorter legs.
 
-以本角色正面身份母版为准。
+正面沿用用户选定的腿长微调版全身原图；全身三视图依此全身图与角色正面头像生成。
 
 
 来源：白底插画角色37人 · 30
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; crisp athletic manga cel shading. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: khaki cargo trousers, black belt and black service boots.
+Make a very subtle proportion correction to this exact approved full-length illustration. User likes tall proportions but legs are just a little too long. Reduce the actual inseam (crotch to ankle) by approximately 4% only: raise knees by about 2% of the current leg length, and move both ankles and shoes up about 4% of original leg length. Even contribution from femurs and lower legs. Lock original crotch/waist/hips at current location, lock head, neck, face, hair, shoulder width, muscles, arm and hand positions and upper torso. Leave a little extra white below the feet from this tiny height reduction, keeping framing, original horizontal scale and head size. No new accessories, no new styling; natural proportional feet identical size, parallel toes facing forward. Keep the same artist's precise facial rendering, color palette, clothing folds and construction. Keep his dog tag, athletic muscular shoulders, cargo pocket sizes and fabric gathered at the boot tops. Return a single crisp finished white background full-length front elevation from crown to soles matching original.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/30-full_body.json
+imports/frontal-illustrated37-20261202/four-male-leg-refinement-20261202/sources.json

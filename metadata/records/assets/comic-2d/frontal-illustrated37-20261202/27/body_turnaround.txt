@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-02
 
 文生图提示词：
-painterly amber semi-realistic portrait. painterly honey blond hair and warm eyes, warm tan skin, open ivory shirt. sand pleated trousers with brown loafers. Front, strict side profile and rear aligned full-length views.
+Honey blond tousled hair, warm bronze skin, loose open ivory shirt with gathered rolled sleeves tucked in high-waist sand pleated trousers, brown loafers. Faithful warm painterly light. Aligned front, side and back views using the approved proportions.
 
-以本角色正面身份母版为准。
+正面沿用用户选定的腿长微调版全身原图；全身三视图依此全身图与角色正面头像生成。
 
 
 来源：白底插画角色37人 · 27
 
 原始生成提示词：
-Match the attached male character identity, hair, eyes, skin, wardrobe and painterly amber semi-realistic portrait, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Draw a single full body three-view model turnaround of the exact adult male in ref 1, using ref 2 for close facial identity only. Strictly match the just-approved slightly shorter leg proportions from ref 1, crotch height, knee level, head/shoulder ratio, equal head and torso dimensions, body and clothing silhouette. Exactly three full-length views on a white landscape page: square front left, strict right-facing profile middle, back right. Same orthographic scale, hair tops and shoe soles and hip/knee levels aligned; relaxed neutral arms hanging parallel, accurate anatomical left and right; no text, labels or inset. Replicate the reference's original rendering style and color. Honey blond tousled hair, warm bronze skin, loose open ivory shirt with gathered rolled sleeves tucked in high-waist sand pleated trousers, brown loafers. Faithful warm painterly light.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/27-body_turnaround.json
+imports/frontal-illustrated37-20261202/four-male-leg-refinement-20261202/sources.json
