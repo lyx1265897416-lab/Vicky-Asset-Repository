@@ -1,21 +1,21 @@
 ﻿烟褐碎发·黑色背心 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-03
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：780 × 2016
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-03
 
 文生图提示词：
-muted delicate graphite-like linework. elegant tapered eyes, fine grey-brown hair wisps, pale blush and black sleeveless crewneck. dark grey straight-leg pants and black flats. Complete tall standing frontal figure with natural long legs and matching footwear.
+Adult woman, long side parted chestnut hair draped over right shoulder. Midnight navy bomber with stand collar, exposed striped shirt cuffs, navy shorts, white socks under navy pinstripe leg warmers, chunky black platform shoes. Empty hands. Clean manhwa full-length white studio illustration. Neutral frontal view.
 
-以本角色正面身份母版为准。
+正面为用户确认的海军蓝夹克与短裤造型，三视图以该正面为唯一参考生成。
 
 
 来源：白底插画角色37人 · 12
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; muted delicate graphite-like linework. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: dark grey straight-leg pants and black flats.
+Create one new high-definition portrait-format full length white-background character front view. Image 1 supplies definitive character identity, fine crisp semi-realistic manhwa drawing style, exact face, skin tone, expression and hairstyle. Same adult woman: long dark chestnut-brown loose hair deeply parted and swept over her right shoulder (viewer's left), flyaways framing brows, brown almond eyes, warm ivory skin, neutral mouth. Render face especially clearly, individual eyelashes, iris and brows, fine linework. Image 2 is reference for CLOTHING and BODY PROPORTIONS. Translate its fashion illustration to the clean refined rendering of image 1. Reconstruct tall slender adult figure with approx 7.5 heads stature, natural compact head, long bare thighs and balanced shins, jacket has structured shoulders and extra room at sleeve. Feet parallel and close, both arms down, relaxed EMPTY hands. Precise outfit: deep midnight navy short relaxed architectural zip-front bomber jacket with tall standing snap collar open, angular curved panel stitching and silver snap hardware, elasticated cuffs and ribbed waistband at high hip. Unfastened upper front reveals dusty muted blue-gray shirt with very fine rose and slate vertical pinstripes and relaxed split neckline. Shirt cuffs extend prominently below jacket sleeves over backs of hands. Matching short tailored midnight navy shorts, bare thighs to knee; white ribbed sock cuffs visible just below knees above long dark navy vertically pinstriped leg warmers that reach from upper calf down over ankles and pool softly above substantial glossy black chunky platform round toe loafers. Keep full shoes visible. Bare head and unobstructed face, long hair loose naturally: NO cap/hat, glasses, ornaments, hairclips, tied hair, handbag, purse or any handheld item. The uploaded screenshot is reference only: omit all interface, neighboring figure, pagination, texture and graphics. One centered full-length frontal studio standing figure, crisp white background, eye-level camera, evenly lit, native detailed tall canvas, small margins above crown and below soles. New proportions as in image 2 with original distinctive face.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/12-full_body.json
+imports/frontal-illustrated37-20261202/12-navy-bomber-shorts/sources.json
