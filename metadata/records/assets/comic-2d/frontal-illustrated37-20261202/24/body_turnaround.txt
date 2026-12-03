@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-02
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1890 × 1584
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-02
 
 文生图提示词：
-soft glossy digital illustration. medium length layered wolf cut flicking out, black glasses resting on head, silver jewelry and dark zip jacket. charcoal jeans and black short boots. Front, strict side profile and rear aligned full-length views.
+Adult woman with layered black hair, sunglasses on her head and a beauty mark below her left eye. Fitted black leather jacket, ice-blue top, wide black three-stripe track trousers, an asymmetric sash with white polka-dot tails, pearls and silver chains attached to her left hip. Rounded black shoes, relaxed empty hands, slender approved proportions, refined illustrated finish on pure white. Matched front, left profile and rear views aligned at the crown and soles.
 
-以本角色正面身份母版为准。
+正面沿用已确认的头身比例修订版，独立生成左侧面和背面，按发顶和鞋底统一排版。
 
 
 来源：白底插画角色37人 · 24
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and soft glossy digital illustration, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Generate ONE true 180-degree back view showing rear of her head, back of leather jacket and back of both trousers and shoe heels. Face and chest not visible. Matched shoulder-length layered black hair as seen from behind. Back of waistband simple (ice-blue band), mostly matte black wide trouser legs with thin white strips just glimpsed at outer silhouette, no stripes across the back, white toe patch not visible. At far LEFT of this rear picture a glimpse of the pearl chain from HER LEFT hip may appear, dotted ribbon ends hang in front of that hip and are largely hidden. No duplicate ties at rear. Match image one's newly approved full-body design and its exact body proportions, heights of head, jacket hem, waist, hips, fingertips, knees, shoes. Figure nearly fills a vertical 2:3 white frame, on 1536px tall canvas crown y16, chin 225, jacket hem y585, soles y1511. Reference 2 is a close-up of same original identity/style only. Feathered layered black wolf-cut shoulder-length hair, black oval sunglasses resting on crown, delicately drawn gray-hazel eyes, mole on her left cheek. Fitted waist-length glossy black leather jacket, stand collar, plain black narrow sleeves; pale ice-blue tank underneath. Loose black wide leg track trousers with three closely spaced thin white stripes at the outer seam of each leg, wide open hems slightly pooled over black rounded shoes with a small white patch on toe. White diagonal hip sash, ice-blue band with silver ring at HER LEFT anterior hip, two white black-polka-dot tails hanging from ring in front of left thigh, looping pearl chain and two fine silver chains at left hip. Keep everything attached only there. Original subtle shaded, sharp high-quality manhwa fashion portrait rendering, closed calm mouth, relaxed natural empty hands low at sides. Strictly orthographic, standing straight, completely visible crown to soles, uniform pure white, no other panels, text, props or graphics.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/24-body_turnaround.json
+imports/frontal-illustrated37-20261202/24-track-revised-20261202/sources.json
