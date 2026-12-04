@@ -1,21 +1,21 @@
 ﻿中分长直·金环白衬衫 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：1026 × 1533
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-04
 
 文生图提示词：
-clean flat cel shading. rich brown skin, precise center part and straight long hair, gold hoops and white shirt. sand wide-leg trousers with warm brown loafers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Create a NEW full body character illustration. Three references with separate roles. Reference 1 is the exact face and art master, a warm golden tan adult woman with straight jet black center parted hair, brown almond eyes, gold hoop earrings and confident neutral expression. Match her eyes, brows, lips, fine facial linework and clean original anime cel shading especially precisely. Reference 2 is an approved anatomical proportion ruler ONLY: copy her crown-to-chin length relative to standing height, shoulders, normal arm length, hips and knee levels, straight-on stance. Draw figure about SEVEN head lengths tall: chin at 14.3% of crown-to-sole height, hip joint around halfway down, knee roughly 72%. A naturally slim mature adult, moderate leg length. Head a clear readable size relative to shoulders. Reference 3 is ONLY wardrobe colors and construction, its too-small head and exaggerated long limbs are what must change. Redraw from new anatomical layout. Outfit exactly: short rich dark chocolate jacket broad notch lapels, turned-back loose sleeves, large visible white shirt cuffs; layered underneath warm taupe tailored waistcoat with deep V and long pointed fronts below jacket, white point collar shirt and slim brown tie, matching taupe pleat front trousers with subtle flare at hem, black pointed low heels, both fitted brown leather gloves empty. Hands naturally at sides, natural width between parallel feet. One upright full figure on seamless white ground in tall portrait canvas, complete hair crown and shoe soles with minimal margins. Crisp identity matching ref 1; no purple tint to hair, no stripes, denim, hat, glasses, cigarettes, bag, graphic or labels. Prioritize reference 2's balanced seven-head proportions over fashion exaggeration.
 
-以本角色正面身份母版为准。
+以定稿七头身正面图统一全身比例、金环与棕色西装层次。
 
 
 来源：白底插画角色37人 · 07
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; clean flat cel shading. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: sand wide-leg trousers with warm brown loafers.
+Create a NEW full body character illustration. Three references with separate roles. Reference 1 is the exact face and art master, a warm golden tan adult woman with straight jet black center parted hair, brown almond eyes, gold hoop earrings and confident neutral expression. Match her eyes, brows, lips, fine facial linework and clean original anime cel shading especially precisely. Reference 2 is an approved anatomical proportion ruler ONLY: copy her crown-to-chin length relative to standing height, shoulders, normal arm length, hips and knee levels, straight-on stance. Draw figure about SEVEN head lengths tall: chin at 14.3% of crown-to-sole height, hip joint around halfway down, knee roughly 72%. A naturally slim mature adult, moderate leg length. Head a clear readable size relative to shoulders. Reference 3 is ONLY wardrobe colors and construction, its too-small head and exaggerated long limbs are what must change. Redraw from new anatomical layout. Outfit exactly: short rich dark chocolate jacket broad notch lapels, turned-back loose sleeves, large visible white shirt cuffs; layered underneath warm taupe tailored waistcoat with deep V and long pointed fronts below jacket, white point collar shirt and slim brown tie, matching taupe pleat front trousers with subtle flare at hem, black pointed low heels, both fitted brown leather gloves empty. Hands naturally at sides, natural width between parallel feet. One upright full figure on seamless white ground in tall portrait canvas, complete hair crown and shoe soles with minimal margins. Crisp identity matching ref 1; no purple tint to hair, no stripes, denim, hat, glasses, cigarettes, bag, graphic or labels. Prioritize reference 2's balanced seven-head proportions over fashion exaggeration.
 
 生成依据：
 imports/frontal-illustrated37-20261202/receipts/07-full_body.json
