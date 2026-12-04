@@ -1,21 +1,21 @@
 ﻿蜜金蓝瞳·沙色衬衫 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-04
 
 文生图提示词：
-warm softly blended manhwa. honey blond curtain hair with layered nape, blue eyes, sand-colored open-collar shirt. dark taupe straight trousers and brown suede loafers. Front, strict side profile and rear aligned full-length views.
+Draw a single landscape high-definition model turnaround sheet: three full body orthographic views of the exact adult blond man in the approved front reference. Left exact front as reference, middle strict 90 degree profile facing left (his anatomical left side visible), right strict rear. Match original mature face and rendering perfectly, blue eyes, tousled center-parted golden blond hair, identical silhouette and proportions. Slim charcoal fitted V-neck six button waistcoat with two pointed front hems, chest welt, two lower welts, back of vest charcoal with modest traditional adjuster, white point collar shirt and turned elbow sleeves with teal cuff hardware, black narrow garter on BOTH upper arms, deep teal tie, watch on HIS LEFT wrist ONLY (on viewer-right in front, viewer-left in rear), matching straight charcoal pressed trousers and black low-heeled square toe leather dress shoes. Align all three equally tall figures from hair crown to shoe soles, neutral standing arms at sides, empty hands. Preserve head size, upper and lower body lengths, facial clarity, fine dimensional 2.5D illustration, fabric texture and clean outlines. One uninterrupted white background, generous spacing between figures, no text.
 
-以本角色正面身份母版为准。
+参照定稿图保持蓝瞳、蜜金碎发、炭黑马甲、深青绿领带、双袖箍与左腕表。
 
 
 来源：白底男角18人 · 17
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. warm softly blended manhwa. honey blond curtain hair with layered nape, blue eyes, sand-colored open-collar shirt. Lower outfit: dark taupe straight trousers and brown suede loafers. Wide horizontal full-body turnaround sheet of precisely three complete equal-height figures in one row: perfectly frontal, strict side profile facing right, and exact rear. Second input is the canonical full-length figure and wardrobe. Replicate its proportions, outfit length, colors and shoes. Keep 7.6-8 head-length body proportions. Arms down, all hair and all shoes fully in frame. Matched scale and baseline. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Draw a single landscape high-definition model turnaround sheet: three full body orthographic views of the exact adult blond man in the approved front reference. Left exact front as reference, middle strict 90 degree profile facing left (his anatomical left side visible), right strict rear. Match original mature face and rendering perfectly, blue eyes, tousled center-parted golden blond hair, identical silhouette and proportions. Slim charcoal fitted V-neck six button waistcoat with two pointed front hems, chest welt, two lower welts, back of vest charcoal with modest traditional adjuster, white point collar shirt and turned elbow sleeves with teal cuff hardware, black narrow garter on BOTH upper arms, deep teal tie, watch on HIS LEFT wrist ONLY (on viewer-right in front, viewer-left in rear), matching straight charcoal pressed trousers and black low-heeled square toe leather dress shoes. Align all three equally tall figures from hair crown to shoe soles, neutral standing arms at sides, empty hands. Preserve head size, upper and lower body lengths, facial clarity, fine dimensional 2.5D illustration, fabric texture and clean outlines. One uninterrupted white background, generous spacing between figures, no text.
 
 生成依据：
 imports/white-male18-20261201/receipts/17-body_turnaround.json
