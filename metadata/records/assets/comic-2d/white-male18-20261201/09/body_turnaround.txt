@@ -1,21 +1,21 @@
 ﻿紫瞳中分·墨色开领 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-04
 
 文生图提示词：
-graphic high-contrast purple and ochre crosshatched manga. dark bronze-black parted hair with long nape, violet eyes, facial beauty marks, black open neckline. black tapered trousers and low black boots. Front, strict side profile and rear aligned full-length views.
+Make one landscape white background production model sheet of the exact man in reference one, in three full-length orthographic views arranged left to right: front, precise 90-degree profile facing left, back. Reference one is the approved proportions, pose and ensemble; reference two anchors details of his face, amber eyes and parted dark tousled hair with chestnut highlights. Match approved front stance, head width, shoulder breadth, torso and leg length exactly, no perspective. All three stand aligned at crown, shoulders, knees and soles. Fingertips naturally relaxed at sides in black leather gloves and empty. Match long black wool overcoat draped over shoulders, its empty sleeves hanging freely behind actual arms wearing the fitted black suit jacket. Coat ends at lower calf, charcoal lining; back panel with subtle tailored center vent. Fitted charcoal waistcoat with subtle attached chain, white shirt with gold collar pins, narrow black tie and gold tie clip, black pleated suit trousers and black polished Oxford shoes. Clearly differentiate black garment layers using same fine iridescent hatching from source. Crisp face, high resolution artwork, visible fabric structure, no objects, no lettering, no typography or crop. Leave small white margins around heads and shoes.
 
-以本角色正面身份母版为准。
+比例以新版正视图为准。长大衣披肩，双手戴黑手套，空手。
 
 
 来源：白底男角18人 · 09
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. graphic high-contrast purple and ochre crosshatched manga. dark bronze-black parted hair with long nape, violet eyes, facial beauty marks, black open neckline. Lower outfit: black tapered trousers and low black boots. Wide horizontal full-body turnaround sheet of precisely three complete equal-height figures in one row: perfectly frontal, strict side profile facing right, and exact rear. Second input is the canonical full-length figure and wardrobe. Replicate its proportions, outfit length, colors and shoes. Keep 7.6-8 head-length body proportions. Arms down, all hair and all shoes fully in frame. Matched scale and baseline. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Make one landscape white background production model sheet of the exact man in reference one, in three full-length orthographic views arranged left to right: front, precise 90-degree profile facing left, back. Reference one is the approved proportions, pose and ensemble; reference two anchors details of his face, amber eyes and parted dark tousled hair with chestnut highlights. Match approved front stance, head width, shoulder breadth, torso and leg length exactly, no perspective. All three stand aligned at crown, shoulders, knees and soles. Fingertips naturally relaxed at sides in black leather gloves and empty. Match long black wool overcoat draped over shoulders, its empty sleeves hanging freely behind actual arms wearing the fitted black suit jacket. Coat ends at lower calf, charcoal lining; back panel with subtle tailored center vent. Fitted charcoal waistcoat with subtle attached chain, white shirt with gold collar pins, narrow black tie and gold tie clip, black pleated suit trousers and black polished Oxford shoes. Clearly differentiate black garment layers using same fine iridescent hatching from source. Crisp face, high resolution artwork, visible fabric structure, no objects, no lettering, no typography or crop. Leave small white margins around heads and shoes.
 
 生成依据：
-imports/white-male18-20261201/receipts/09-body_turnaround.json
+imports/white-male18-20261201/09-black-overcoat-20261204/sources.json
