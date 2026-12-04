@@ -1,21 +1,21 @@
 ﻿蜜棕肤·黑蕾丝吊带 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-04
 
 文生图提示词：
-warm detailed fashion ink illustration. warm medium complexion, long side-part hair, hoop and delicate necklace with black camisole. black high-waisted straight jeans and black ankle boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Draw a completely NEW original full-body character front master from a blank canvas. Use ref 1 only as an identity/style and hair master, ref 2 only as a fashion reference. Create everything freshly at finest native resolution, in ref 1's warmly rendered polished color illustration style. One female adult standing in neutral front elevation at eye level, shoulders level, empty hands hanging relaxed. Moderately sized, recognizable head: calibrate top of hair to chin at about 1/7.4 of full standing height, human shoulder breadth and naturally sized neck, harmonious long-legged silhouette. From 1536px tall character, crown-to-chin around 208px. Keep her head a little fuller than an exaggerated runway proportion. Face: reproduce the original portrait's exact gray-brown almond eyes, winged liner and individually defined lashes, precise bold brows, warm tan skin, subtle nose modeling, full peach-rose lips, slim silver hoop. Sharp clean eye edges, irises and mouth even in full-length view. Original loose dark side-parted long hair swept over her right shoulder, opposite side tucked behind ear, no ties or bun. Tailored black high-neck leather biker jacket, snap epaulettes, silver diagonal zipper, three horizontal leather tabs with snap buttons across upper chest, fitted ivory cropped graphic tee with fine black print, layered small silver cross and red orb pendant. Studded black belt, fitted washed charcoal-grey jeans, glossy black knee-high boots with generous shaft and stacked leather folds above ankles, sharp tapered toes and fine red sole edge. Match these details precisely from the fashion figure. White background, margin around crown and shoes. Full figure fills vertical canvas, single view only. No bag, props, headgear, collage, portrait inset or interface. Balance fine face details with sculptural clothing and crisp resolved hair.
 
-以本角色正面身份母版为准。
+脸部与发型按 06 号面部正视图，全身比例和服装按皮夹克定稿。
 
 
 来源：白底插画角色37人 · 06
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; warm detailed fashion ink illustration. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: black high-waisted straight jeans and black ankle boots.
+Draw a completely NEW original full-body character front master from a blank canvas. Use ref 1 only as an identity/style and hair master, ref 2 only as a fashion reference. Create everything freshly at finest native resolution, in ref 1's warmly rendered polished color illustration style. One female adult standing in neutral front elevation at eye level, shoulders level, empty hands hanging relaxed. Moderately sized, recognizable head: calibrate top of hair to chin at about 1/7.4 of full standing height, human shoulder breadth and naturally sized neck, harmonious long-legged silhouette. From 1536px tall character, crown-to-chin around 208px. Keep her head a little fuller than an exaggerated runway proportion. Face: reproduce the original portrait's exact gray-brown almond eyes, winged liner and individually defined lashes, precise bold brows, warm tan skin, subtle nose modeling, full peach-rose lips, slim silver hoop. Sharp clean eye edges, irises and mouth even in full-length view. Original loose dark side-parted long hair swept over her right shoulder, opposite side tucked behind ear, no ties or bun. Tailored black high-neck leather biker jacket, snap epaulettes, silver diagonal zipper, three horizontal leather tabs with snap buttons across upper chest, fitted ivory cropped graphic tee with fine black print, layered small silver cross and red orb pendant. Studded black belt, fitted washed charcoal-grey jeans, glossy black knee-high boots with generous shaft and stacked leather folds above ankles, sharp tapered toes and fine red sole edge. Match these details precisely from the fashion figure. White background, margin around crown and shoes. Full figure fills vertical canvas, single view only. No bag, props, headgear, collage, portrait inset or interface. Balance fine face details with sculptural clothing and crisp resolved hair.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/06-full_body.json
+imports/frontal-illustrated37-20261202/06-moto-20261204/sources.json
