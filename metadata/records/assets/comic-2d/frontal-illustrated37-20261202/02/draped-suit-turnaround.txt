@@ -1,0 +1,21 @@
+﻿冷黑偏分·雾蓝眼 · 黑外套棕马甲 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-04
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-04
+
+文生图提示词：
+One clean landscape character library model sheet, exactly three orthographic full-body views of the same adult man in the supplied approved front master. Front / true 90-degree side profile facing screen left / straight rear. Match his original blue-gray eyes, black parted fringe, clean shaven jaw and finely drawn manhwa face and refined shading, preserve head-to-body ratio, lean adult model proportions, natural leg length, neutral upright stance. Precisely match garment layers: black suit jacket carried over his shoulders like a cape, NOT worn through the jacket sleeves; two empty black sleeves hang back at his sides, while actual arms are in white long sleeves with broad French cuffs, dark cufflinks, black fitted leather gloves and empty hands. In profile clearly distinguish the loose black coat sleeve from the white shirt sleeve in front. In back see the black jacket back panel, center vent, real empty sleeves falling off shoulders with gravity. Dark chocolate V-neck single-breasted four-button waistcoat with pointed hem, brown patterned tie, white dress shirt, matching deep brown pleated relaxed straight trousers and refined slightly pointed black dress shoes. Match the front master precisely across views including jacket length and trouser break. All three figures independently complete, same scale, heads and soles aligned, clear fine features, neutral seamless white ground, small margins, no labels, typography, props, cigarette or smoke.
+
+黑色西装外套披肩穿着，双手戴黑手套，空手。
+
+
+来源：白底插画角色37人 · 02 · 黑外套棕马甲
+
+原始生成提示词：
+One clean landscape character library model sheet, exactly three orthographic full-body views of the same adult man in the supplied approved front master. Front / true 90-degree side profile facing screen left / straight rear. Match his original blue-gray eyes, black parted fringe, clean shaven jaw and finely drawn manhwa face and refined shading, preserve head-to-body ratio, lean adult model proportions, natural leg length, neutral upright stance. Precisely match garment layers: black suit jacket carried over his shoulders like a cape, NOT worn through the jacket sleeves; two empty black sleeves hang back at his sides, while actual arms are in white long sleeves with broad French cuffs, dark cufflinks, black fitted leather gloves and empty hands. In profile clearly distinguish the loose black coat sleeve from the white shirt sleeve in front. In back see the black jacket back panel, center vent, real empty sleeves falling off shoulders with gravity. Dark chocolate V-neck single-breasted four-button waistcoat with pointed hem, brown patterned tie, white dress shirt, matching deep brown pleated relaxed straight trousers and refined slightly pointed black dress shoes. Match the front master precisely across views including jacket length and trouser break. All three figures independently complete, same scale, heads and soles aligned, clear fine features, neutral seamless white ground, small margins, no labels, typography, props, cigarette or smoke.
+
+生成依据：
+imports/frontal-illustrated37-20261202/02-draped-suit-20261204/sources.json
