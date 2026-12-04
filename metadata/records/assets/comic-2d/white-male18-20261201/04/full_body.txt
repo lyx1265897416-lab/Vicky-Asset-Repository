@@ -1,21 +1,21 @@
 ﻿黑发琥珀瞳·黑高领 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-04
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+图像尺寸：941 × 1672
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-04
 
 文生图提示词：
-expressive high-contrast black ink. jet black fringe, amber irises, pale skin, black turtleneck. black straight trousers, black ankle boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Create a fresh single full-length white-background fashion character illustration. Reference 1 supplies ONLY identity and fine rendering: match that exact adult male's narrow golden amber eyes, pale angular face, tousled short black fringe, natural black nape, cool expression and fine crisp facial drawing. Reference 2 supplies complete outfit, silhouette, stance AND figure proportions. Build anatomy from the second image first: tall roughly eight heads from crown to soles, shoulders about twice the head width, belt at 35 percent from crown to soles, crotch near halfway, long relaxed full legs, small natural head with clear face. Match the relaxed weight shift, both hands in trouser pockets, hips slightly off-axis and feet apart like reference 2. Dressed in a deep aubergine-purple fine floral damask double-breasted evening blazer worn normally with both arms in the sleeves, open front, black satin peak lapels, silver buttons in paired rows; a prominent silver compass-star brooch on his left lapel with delicate draped silver chains, smaller hanging star ornaments. Slim black turtleneck and black belt with silver buckle, black high-waisted wide tailored trousers with crease, generously draping over polished black leather shoes. Subtle fabric sheen with pattern readable. Original short black hair, preserve original eye and face identity, no ponytail. High definition whole figure, entire crown to both soles with small white margins, clean white studio ground, strong silhouette and measured likeness. No text, no other figure.
 
-以本角色正面身份母版为准。
+保持黑色碎发、金瞳和定稿全身比例，左襟佩银色星芒胸针。
 
 
 来源：白底男角18人 · 04
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. jet black fringe, amber irises, pale skin, black turtleneck; expressive high-contrast black ink. Complete outfit with black straight trousers, black ankle boots. One vertical full-length neutral straight-on standing portrait with arms at sides. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Create a fresh single full-length white-background fashion character illustration. Reference 1 supplies ONLY identity and fine rendering: match that exact adult male's narrow golden amber eyes, pale angular face, tousled short black fringe, natural black nape, cool expression and fine crisp facial drawing. Reference 2 supplies complete outfit, silhouette, stance AND figure proportions. Build anatomy from the second image first: tall roughly eight heads from crown to soles, shoulders about twice the head width, belt at 35 percent from crown to soles, crotch near halfway, long relaxed full legs, small natural head with clear face. Match the relaxed weight shift, both hands in trouser pockets, hips slightly off-axis and feet apart like reference 2. Dressed in a deep aubergine-purple fine floral damask double-breasted evening blazer worn normally with both arms in the sleeves, open front, black satin peak lapels, silver buttons in paired rows; a prominent silver compass-star brooch on his left lapel with delicate draped silver chains, smaller hanging star ornaments. Slim black turtleneck and black belt with silver buckle, black high-waisted wide tailored trousers with crease, generously draping over polished black leather shoes. Subtle fabric sheen with pattern readable. Original short black hair, preserve original eye and face identity, no ponytail. High definition whole figure, entire crown to both soles with small white margins, clean white studio ground, strong silhouette and measured likeness. No text, no other figure.
 
 生成依据：
 imports/white-male18-20261201/receipts/04-full_body.json

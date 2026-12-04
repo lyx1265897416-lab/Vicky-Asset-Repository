@@ -1,21 +1,21 @@
 ﻿黑发琥珀瞳·黑高领 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-04
 
 文生图提示词：
-expressive high-contrast black ink. jet black fringe, amber irises, pale skin, black turtleneck. black straight trousers, black ankle boots. Front, strict side profile and rear aligned full-length views.
+Create one landscape orthographic full-body character turnaround using the approved image as sole reference. Left FRONT, middle exact 90 degree PROFILE facing left, right BACK. Same adult black-haired golden-eyed man's identity, hair, head-to-height ratio, long legs and facial rendering in every view. Same very dark aubergine floral jacquard blazer with black satin peak lapels, three pairs of silver buttons, prominent silver compass star brooch and small chains on the wearer's LEFT chest only; chains attach toward inner lapel on front and do not encircle back. Blazer worn open, black turtleneck, slim silver-buckle black belt, high-waisted black wide full-length pressed trousers with soft heel break, glossy black shoes. Match the jacquard scale and color. The unseen rear is naturally tailored with back seam and vents. Keep hands casually inside trouser pockets as in approved full body. Keep crowns, shoulders, waist, hems and soles aligned across figures, neutral stance, level camera. Full crown and both shoe soles inside frame with small margin, three evenly spaced nonoverlapping figures on pure white. Retain the original fine crisp manhwa face and fabric detail at high resolution. No captions, no labels or props.
 
-以本角色正面身份母版为准。
+保持黑色碎发、金瞳和定稿全身比例，左襟佩银色星芒胸针。
 
 
 来源：白底男角18人 · 04
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. jet black fringe, amber irises, pale skin, black turtleneck; expressive high-contrast black ink. Complete outfit with black straight trousers, black ankle boots. A landscape triptych: three full-length figures, exact front view, strict right-facing profile, exact rear; copy second input full-body outfit and silhouette. All same scale, heads and feet aligned. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Create one landscape orthographic full-body character turnaround using the approved image as sole reference. Left FRONT, middle exact 90 degree PROFILE facing left, right BACK. Same adult black-haired golden-eyed man's identity, hair, head-to-height ratio, long legs and facial rendering in every view. Same very dark aubergine floral jacquard blazer with black satin peak lapels, three pairs of silver buttons, prominent silver compass star brooch and small chains on the wearer's LEFT chest only; chains attach toward inner lapel on front and do not encircle back. Blazer worn open, black turtleneck, slim silver-buckle black belt, high-waisted black wide full-length pressed trousers with soft heel break, glossy black shoes. Match the jacquard scale and color. The unseen rear is naturally tailored with back seam and vents. Keep hands casually inside trouser pockets as in approved full body. Keep crowns, shoulders, waist, hems and soles aligned across figures, neutral stance, level camera. Full crown and both shoe soles inside frame with small margin, three evenly spaced nonoverlapping figures on pure white. Retain the original fine crisp manhwa face and fabric detail at high resolution. No captions, no labels or props.
 
 生成依据：
 imports/white-male18-20261201/receipts/04-body_turnaround.json
