@@ -1,21 +1,21 @@
 ﻿冷黑偏分·雾蓝眼 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：887 × 1774
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-04
 
 文生图提示词：
-clean flat manhwa line art. layered side parted charcoal hair, blue-gray eyes, black crewneck. washed black slacks and low charcoal sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Create a freshly drawn clean white background, single full-length frontal character master illustration. Depict exactly the adult man from the FIRST attachment, in the entire tailored ensemble from the SECOND. Match first illustration's crisp refined full color manhwa art direction and facial likeness: clean shaven angular chin, straight eyebrows, blue-gray eyes clear and unobscured, parted voluminous tousled black hair and subtle warm fair skin shading. Capture reference 2's long elegant male fashion silhouette, handsome balanced relatively small head, defined horizontal shoulders, lean waist, long straight legs with a natural knee position, correctly scaled feet. Stand upright, facing viewer, both relaxed empty black leather gloved hands beside hips clearly visible. Outfit construction is important: an unbuttoned black tailored jacket laid cape-style over shoulders, arms OUTSIDE its hanging empty sleeves. Jacket reaches upper thighs. Underneath a crisp white formal long sleeve shirt with generous French cuffs and dark cufflinks, espresso brown subtly patterned necktie, deep chocolate fitted single-breasted buttoned waistcoat with pointed hem, matching full-length high-waisted pleated brown tailored trousers generously cut through thighs and draping to shoes, sleek slightly pointed black leather dress shoes. Distinguish materials using natural folds, gentle black wool highlights and fine edge details. Full hair to both soles in frame, small white margins, comfortably centered. No cigarette, smoke, lighter, other held objects, no hands raised to mouth, no typography, decoration, signature or stamps. One figure only.
 
-以本角色正面身份母版为准。
+黑色西装外套披肩穿着，双手戴黑手套，空手。
 
 
 来源：白底插画角色37人 · 02
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; clean flat manhwa line art. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: washed black slacks and low charcoal sneakers.
+Create a freshly drawn clean white background, single full-length frontal character master illustration. Depict exactly the adult man from the FIRST attachment, in the entire tailored ensemble from the SECOND. Match first illustration's crisp refined full color manhwa art direction and facial likeness: clean shaven angular chin, straight eyebrows, blue-gray eyes clear and unobscured, parted voluminous tousled black hair and subtle warm fair skin shading. Capture reference 2's long elegant male fashion silhouette, handsome balanced relatively small head, defined horizontal shoulders, lean waist, long straight legs with a natural knee position, correctly scaled feet. Stand upright, facing viewer, both relaxed empty black leather gloved hands beside hips clearly visible. Outfit construction is important: an unbuttoned black tailored jacket laid cape-style over shoulders, arms OUTSIDE its hanging empty sleeves. Jacket reaches upper thighs. Underneath a crisp white formal long sleeve shirt with generous French cuffs and dark cufflinks, espresso brown subtly patterned necktie, deep chocolate fitted single-breasted buttoned waistcoat with pointed hem, matching full-length high-waisted pleated brown tailored trousers generously cut through thighs and draping to shoes, sleek slightly pointed black leather dress shoes. Distinguish materials using natural folds, gentle black wool highlights and fine edge details. Full hair to both soles in frame, small white margins, comfortably centered. No cigarette, smoke, lighter, other held objects, no hands raised to mouth, no typography, decoration, signature or stamps. One figure only.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/02-full_body.json
+imports/frontal-illustrated37-20261202/02-draped-suit-20261204/sources.json
