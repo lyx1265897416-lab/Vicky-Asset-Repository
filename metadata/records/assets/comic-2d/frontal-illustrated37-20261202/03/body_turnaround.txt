@@ -1,21 +1,21 @@
 ﻿乌发微卷·红条纹领带 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-04
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1595 × 986
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-04
 
 文生图提示词：
-delicate soft manga rendering. soft black long waves framing the cheeks, formal jacket and red striped tie. black tailored trousers and black leather brogues. Front, strict side profile and rear aligned full-length views.
+Single wide production character turnaround, pure white, three complete non-overlapping figures from hair to shoes including flowing ribbons and trains. LEFT strict front, MIDDLE strict 90-degree profile facing RIGHT, RIGHT straight rear. Same woman, precisely match approved full-length garment, hair, proportions and pose from ref 1; face likeness from ref 2. Align heads, waist, knees and soles, scale each figure identically. Match original crisp softly shaded manhwa illustration. Fair skin gray eyes and calm mouth; deep blue-black hair in loose gathered nape sections, long loose lengths and face-framing strands. Black choker, layered pearls, wide folded ivory off-shoulder neckline, sculpted teal and black corset with silver eyelets and cream crisscross lacing at front waist, small side lacing. Black opera gloves; relaxed empty hands. Ivory floor-length asymmetric wrap skirt with diagonal satin folds, pronounced train on wearer's RIGHT; eyelets, crossed teal ribbons, trailing ribbon ends and black cat appliques on wearer's LEFT thigh slit (viewer RIGHT in front, opposite from rear); leave back appropriately closed with elegant drapery. Cyan thigh stockings and pointed black ankle boots with pale crisscross laces. Design back view by following seams of the front view. Never duplicate front decoration on rear. No objects, microphone, stand, labels, inset or scene. Give all three figures generous horizontal separation so that trains remain readable. Landscape sheet, high definition.
 
-以本角色正面身份母版为准。
+正侧背三视图以青绿束身礼服正视图为服装与比例参考。
 
 
 来源：白底插画角色37人 · 03
 
 原始生成提示词：
-Match the attached female character identity, hair, eyes, skin, wardrobe and delicate soft manga rendering, accurately including asymmetrical jewelry or tattoos. White background. No writing, labels, borders or props. One wide precisely three-view full-body orthographic sheet. First image is the definitive full-length proportions, clothing, shoes and visible hairstyle; second anchors the face. Left is straight FRONT facing camera, middle is a strict right-facing SIDE profile, right is exact REAR view with no visible face. Match all silhouette widths and garment lengths as appropriate to each angle. Full crowns and shoe soles visible on a single baseline. Neutral stance, arms relaxed, feet straight.
+Single wide production character turnaround, pure white, three complete non-overlapping figures from hair to shoes including flowing ribbons and trains. LEFT strict front, MIDDLE strict 90-degree profile facing RIGHT, RIGHT straight rear. Same woman, precisely match approved full-length garment, hair, proportions and pose from ref 1; face likeness from ref 2. Align heads, waist, knees and soles, scale each figure identically. Match original crisp softly shaded manhwa illustration. Fair skin gray eyes and calm mouth; deep blue-black hair in loose gathered nape sections, long loose lengths and face-framing strands. Black choker, layered pearls, wide folded ivory off-shoulder neckline, sculpted teal and black corset with silver eyelets and cream crisscross lacing at front waist, small side lacing. Black opera gloves; relaxed empty hands. Ivory floor-length asymmetric wrap skirt with diagonal satin folds, pronounced train on wearer's RIGHT; eyelets, crossed teal ribbons, trailing ribbon ends and black cat appliques on wearer's LEFT thigh slit (viewer RIGHT in front, opposite from rear); leave back appropriately closed with elegant drapery. Cyan thigh stockings and pointed black ankle boots with pale crisscross laces. Design back view by following seams of the front view. Never duplicate front decoration on rear. No objects, microphone, stand, labels, inset or scene. Give all three figures generous horizontal separation so that trains remain readable. Landscape sheet, high definition.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/03-body_turnaround.json
+imports/frontal-illustrated37-20261202/03-teal-gown-20261204/sources.json

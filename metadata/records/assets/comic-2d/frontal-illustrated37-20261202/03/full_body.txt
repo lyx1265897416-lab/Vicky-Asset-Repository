@@ -1,21 +1,21 @@
 ﻿乌发微卷·红条纹领带 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：887 × 1774
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-04
 
 文生图提示词：
-delicate soft manga rendering. soft black long waves framing the cheeks, formal jacket and red striped tie. black tailored trousers and black leather brogues. Complete tall standing frontal figure with natural long legs and matching footwear.
+New clean white-background character library illustration. One full-length woman, precisely front-facing, relaxed symmetrical standing with arms hanging at her sides and naturally open EMPTY black gloved hands. Reference 1 is authoritative for identity, exact facial geometry, fair skin, gray eyes, original manhwa fine lines and soft facial shading, calm expression. Reference 2 supplies the complete couture costume, hairstyle styling and elegant elongated fashion proportions, medium-small head, balanced shoulders, naturally long legs and normal adult feet. Interpret hair as near-black with cool deep teal sheen, swept off forehead with loose framing strands, low gathered sections and long lengths flowing behind shoulders as in outfit reference. Precise costume: black choker, graduated fine pearl strands with a longer strand, broad ivory off-shoulder folded band, turquoise corset with fitted black curved side panels, centered silver eyelets and ivory crisscross lacing at lower waist, small black laced openings to either side. Black glossy opera gloves. Long ivory satin asymmetrical draped wrap skirt with abundant diagonal sculptural folds and real weight, broad panel falls to floor on wearer's RIGHT and forms a little train, tall opening at wearer's LEFT thigh (viewer right) bridged by turquoise ribbons laced through big silver rings and accented by little black cat silhouettes, narrow dark turquoise ribbon tails fall almost to floor. Vivid cyan thigh-high stockings and pointed black ankle boots with contrasting light crisscross laces. Keep silhouette and layered construction of reference 2 clearly recognizable, face very crisp with full ensemble framed from crown to boots and train, pure white with small margin. No microphone, microphones stands, cords, handheld object, bag, sound system, stage, poster graphics, captions or background decoration. Only dress ribbons attached at side slit. Single polished view at high native detail.
 
-以本角色正面身份母版为准。
+正侧背三视图以青绿束身礼服正视图为服装与比例参考。
 
 
 来源：白底插画角色37人 · 03
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One female character; delicate soft manga rendering. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: black tailored trousers and black leather brogues.
+New clean white-background character library illustration. One full-length woman, precisely front-facing, relaxed symmetrical standing with arms hanging at her sides and naturally open EMPTY black gloved hands. Reference 1 is authoritative for identity, exact facial geometry, fair skin, gray eyes, original manhwa fine lines and soft facial shading, calm expression. Reference 2 supplies the complete couture costume, hairstyle styling and elegant elongated fashion proportions, medium-small head, balanced shoulders, naturally long legs and normal adult feet. Interpret hair as near-black with cool deep teal sheen, swept off forehead with loose framing strands, low gathered sections and long lengths flowing behind shoulders as in outfit reference. Precise costume: black choker, graduated fine pearl strands with a longer strand, broad ivory off-shoulder folded band, turquoise corset with fitted black curved side panels, centered silver eyelets and ivory crisscross lacing at lower waist, small black laced openings to either side. Black glossy opera gloves. Long ivory satin asymmetrical draped wrap skirt with abundant diagonal sculptural folds and real weight, broad panel falls to floor on wearer's RIGHT and forms a little train, tall opening at wearer's LEFT thigh (viewer right) bridged by turquoise ribbons laced through big silver rings and accented by little black cat silhouettes, narrow dark turquoise ribbon tails fall almost to floor. Vivid cyan thigh-high stockings and pointed black ankle boots with contrasting light crisscross laces. Keep silhouette and layered construction of reference 2 clearly recognizable, face very crisp with full ensemble framed from crown to boots and train, pure white with small margin. No microphone, microphones stands, cords, handheld object, bag, sound system, stage, poster graphics, captions or background decoration. Only dress ribbons attached at side slit. Single polished view at high native detail.
 
 生成依据：
-imports/frontal-illustrated37-20261202/receipts/03-full_body.json
+imports/frontal-illustrated37-20261202/03-teal-gown-20261204/sources.json
