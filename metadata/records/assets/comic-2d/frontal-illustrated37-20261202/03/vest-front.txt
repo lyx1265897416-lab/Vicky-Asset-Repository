@@ -1,0 +1,21 @@
+﻿乌发微卷·红条纹领带 · 无帽马甲短裤版 · 全身正视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-04
+时区：America/Los_Angeles
+图像尺寸：724 × 2172
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-04
+
+文生图提示词：
+Deliver one full-length white-background front master of the character in image 1 with ONE requested revision: remove her hat entirely. Reconstruct the uncovered top of her head directly from canonical image 2, preserving its natural modest crown height, beautiful off-center parted loose slightly wavy black hair, curved strand against her forehead, dark roots and natural highlights. No hat or other hair accessory. The bare crown sits below the height previously occupied by the hat, do not inflate her skull or hair to fill the hat space. Keep the same face, proportions, standing scale, neutral forward gaze, black sleeveless fitted double breasted vest, silver cross necklace, black shorts, small silver heart hip-chain, buckled cuff on right, bracelets on left, socks, tall black platform lace-up boots and relaxed empty hands. Retain clear native details and the exact refined illustration style, original straight-on full-body framing, white margin and whole shoes visible. One character, one view.
+
+03 号角色追加造型，以无帽黑马甲短裤正视图为准。
+
+
+来源：白底插画角色37人 · 03 · 无帽马甲短裤版
+
+原始生成提示词：
+Deliver one full-length white-background front master of the character in image 1 with ONE requested revision: remove her hat entirely. Reconstruct the uncovered top of her head directly from canonical image 2, preserving its natural modest crown height, beautiful off-center parted loose slightly wavy black hair, curved strand against her forehead, dark roots and natural highlights. No hat or other hair accessory. The bare crown sits below the height previously occupied by the hat, do not inflate her skull or hair to fill the hat space. Keep the same face, proportions, standing scale, neutral forward gaze, black sleeveless fitted double breasted vest, silver cross necklace, black shorts, small silver heart hip-chain, buckled cuff on right, bracelets on left, socks, tall black platform lace-up boots and relaxed empty hands. Retain clear native details and the exact refined illustration style, original straight-on full-body framing, white margin and whole shoes visible. One character, one view.
+
+生成依据：
+imports/frontal-illustrated37-20261202/03-bareheaded-black-vest-20261204/sources.json

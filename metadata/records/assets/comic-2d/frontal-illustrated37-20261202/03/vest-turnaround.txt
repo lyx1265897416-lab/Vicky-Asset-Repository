@@ -1,0 +1,21 @@
+﻿乌发微卷·红条纹领带 · 无帽马甲短裤版 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-04
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-04
+
+文生图提示词：
+Create one professional white-background full-body model sheet, landscape format, three aligned orthographic views left to right: straight front, exact 90-degree side profile facing left, straight back. All three are the same woman standing naturally with relaxed empty hands. Precisely reproduce image 1 in every view; image 2 anchors face and original hairstyle only. Bare head, loose black long softly wavy off-center-parted hair with curved forehead strand, no hat or hair accessory. Match face clarity, charcoal eyes, proportions and rendering of image 1. Fitted sleeveless collared black double-breasted vest, silver cross pendant, black shorts with little hanging tabs, silver heart chain on her left hip, black buckled forearm cuff on her right fingers uncovered, bracelets at her left wrist, ivory scrunched socks and chunky midcalf lace-up platform boots. Preserve front master silhouette and do not invent details. Same hem, shoulders, knees and boot soles aligned horizontally across all views. Head to toe fully visible in each view, white margins, no props, no labels or diagrams.
+
+03 号角色追加造型，以无帽黑马甲短裤正视图为准。
+
+
+来源：白底插画角色37人 · 03 · 无帽马甲短裤版
+
+原始生成提示词：
+Create one professional white-background full-body model sheet, landscape format, three aligned orthographic views left to right: straight front, exact 90-degree side profile facing left, straight back. All three are the same woman standing naturally with relaxed empty hands. Precisely reproduce image 1 in every view; image 2 anchors face and original hairstyle only. Bare head, loose black long softly wavy off-center-parted hair with curved forehead strand, no hat or hair accessory. Match face clarity, charcoal eyes, proportions and rendering of image 1. Fitted sleeveless collared black double-breasted vest, silver cross pendant, black shorts with little hanging tabs, silver heart chain on her left hip, black buckled forearm cuff on her right fingers uncovered, bracelets at her left wrist, ivory scrunched socks and chunky midcalf lace-up platform boots. Preserve front master silhouette and do not invent details. Same hem, shoulders, knees and boot soles aligned horizontally across all views. Head to toe fully visible in each view, white margins, no props, no labels or diagrams.
+
+生成依据：
+imports/frontal-illustrated37-20261202/03-bareheaded-black-vest-20261204/sources.json
