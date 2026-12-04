@@ -1,0 +1,21 @@
+﻿紫瞳中分·墨色开领 · 黑色披肩长大衣 · 全身正视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-04
+时区：America/Los_Angeles
+图像尺寸：887 × 1774
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-04
+
+文生图提示词：
+Freshly draw one high-detail full-body orthographic front character illustration. Priority: use the actual silhouette and anatomical landmarks of the standing foreground man on the RIGHT of reference 2 as the figure template (ignore the giant background portrait). Construct from those landmarks before applying face and clothing. He looks tall, athletic and lean with a compact head, a long but substantial torso and broad squared shoulders; dressed shoulder span around 3 head-widths excluding stray hair. Match ref 2 crown-to-chin about one eighth of full height, crotch around midpoint, knees about 72–73% down and full adult shoe length; do not achieve tallness by stretching the legs. Rebalance the entire figure. Natural neck length, lifted collar sits below jaw, no pinhead. Match the overcoat hem in ref 2 at mid/lower calf. Style and facial ID come from ref 1: its character's tousled dark center-parted fringe edged with warm chestnut highlights, narrow amber eyes, sculpted pale face, beauty mark, delicate lashes, sharp iris rims and individual hair strands, distinctive fine pink and brown hatched shading. Draw at highest available native detail, crisp face, no smoothing, no blur. Use tall narrow vertical composition with the full man filling the frame from crown to shoes and minimal white margins so the face gets as much image space as possible. Fit the black three-piece suit as in ref 2: crisp white shirt, black tie with a narrow gold bar, charcoal waistcoat, dark jacket, long dark wool overcoat resting on shoulders with its empty sleeves down behind the forearms, nicely tailored straight black trousers, proportional polished black lace-up dress shoes. Hands in black leather gloves relaxed and empty at sides. He faces the viewer squarely, even eye level and both feet grounded. Only this single character on plain white. Exclude firearm, pocket-watch prop, other objects, typography and background portrait.
+
+比例以新版正视图为准。长大衣披肩，双手戴黑手套，空手。
+
+
+来源：白底男角18人 · 09 · 黑色披肩长大衣
+
+原始生成提示词：
+Freshly draw one high-detail full-body orthographic front character illustration. Priority: use the actual silhouette and anatomical landmarks of the standing foreground man on the RIGHT of reference 2 as the figure template (ignore the giant background portrait). Construct from those landmarks before applying face and clothing. He looks tall, athletic and lean with a compact head, a long but substantial torso and broad squared shoulders; dressed shoulder span around 3 head-widths excluding stray hair. Match ref 2 crown-to-chin about one eighth of full height, crotch around midpoint, knees about 72–73% down and full adult shoe length; do not achieve tallness by stretching the legs. Rebalance the entire figure. Natural neck length, lifted collar sits below jaw, no pinhead. Match the overcoat hem in ref 2 at mid/lower calf. Style and facial ID come from ref 1: its character's tousled dark center-parted fringe edged with warm chestnut highlights, narrow amber eyes, sculpted pale face, beauty mark, delicate lashes, sharp iris rims and individual hair strands, distinctive fine pink and brown hatched shading. Draw at highest available native detail, crisp face, no smoothing, no blur. Use tall narrow vertical composition with the full man filling the frame from crown to shoes and minimal white margins so the face gets as much image space as possible. Fit the black three-piece suit as in ref 2: crisp white shirt, black tie with a narrow gold bar, charcoal waistcoat, dark jacket, long dark wool overcoat resting on shoulders with its empty sleeves down behind the forearms, nicely tailored straight black trousers, proportional polished black lace-up dress shoes. Hands in black leather gloves relaxed and empty at sides. He faces the viewer squarely, even eye level and both feet grounded. Only this single character on plain white. Exclude firearm, pocket-watch prop, other objects, typography and background portrait.
+
+生成依据：
+imports/white-male18-20261201/09-black-overcoat-20261204/sources.json
