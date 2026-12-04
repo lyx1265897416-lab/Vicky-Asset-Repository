@@ -1,21 +1,21 @@
 ﻿蓝瞳银框·敞领黑外套 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-04
 时区：America/Los_Angeles
 图像尺寸：887 × 1774
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-04
 
 文生图提示词：
-soft luminous digital illustration. swept black hair, blue eyes, silver rectangular glasses, white open-collar shirt and black coat. charcoal tailored trousers, black leather shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+Swept-back black hair, blue-grey eyes, fine silver rectangular glasses. Light grey glen-plaid overcoat draped over shoulders, charcoal-grey double-breasted suit, white shirt, olive check tie and black leather dress shoes. Hands empty. Full-length frontal stance, intermediate head size and long legs, sharp original facial rendering.
 
-以本角色正面身份母版为准。
+正面采用已确认的重新生成原图，侧背视图按该图生成并等比排列。
 
 
 来源：白底男角18人 · 06
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. swept black hair, blue eyes, silver rectangular glasses, white open-collar shirt and black coat; soft luminous digital illustration. Complete outfit with charcoal tailored trousers, black leather shoes. One vertical full-length neutral straight-on standing portrait with arms at sides. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Swept-back black hair, blue-grey eyes, fine silver rectangular glasses. Light grey glen-plaid overcoat draped over shoulders, charcoal-grey double-breasted suit, white shirt, olive check tie and black leather dress shoes. Hands empty. Full-length frontal stance, intermediate head size and long legs, sharp original facial rendering.
 
 生成依据：
 imports/white-male18-20261201/receipts/06-full_body.json
