@@ -1,13 +1,13 @@
-﻿蜂蜜金直发与棕色上衣 · 正面全身
+﻿蜂蜜金直发与棕色上衣 · 棕色吊带与蓝绿色喇叭裤 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：972 × 1619
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long honey blond straight hair with fine textured strands, dark hazel eyes and freckles across nose, brown ribbed top and small floral pendant, soft painterly anime detail. ecru straight-leg denim and tan leather sneakers.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with ecru straight-leg denim and tan leather sneakers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Crisp fashion illustration, honey blonde long loose hair, golden tan skin and brown eyes. Chocolate cowl camisole with tiny floral pendant, low-rise teal flared jeans, black pointed shoes. Long legs, empty hands. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Long honey blond straight hair with fine textured strands, dark hazel eyes and f
 来源：白底正视角色25人 · 18
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long honey blond straight hair with fine textured strands, dark hazel eyes and freckles across nose, brown ribbed top and small floral pendant, soft painterly anime detail. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with ecru straight-leg denim and tan leather sneakers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fresh native high-definition illustration, redraw the full character on a tall white portrait canvas. The ONE requested design revision: visibly, gracefully lengthen both legs about 8–10 percent versus image 2, distributed naturally across thighs and shins, keep current head size, natural neck, upper torso and hips, same low waistband just below navel. Give the taller figure sufficient vertical canvas. Reference 1 is identity, fine face rendering and clarity master: same delicate face shape, warm brown eyes with sharply resolved irises and fine individual upper lashes, glossy subtle lips, fine honey-blonde hair strands, warm golden-tan skin, same expression and fine illustration aesthetic. Face as crisp as original full-length master, no blur, no loss of detail. Reference 2 locks costume, match dark chocolate fine-strap cowl camisole with empire seam and loose pleated hem, tiny floral pendant, deep blue-green low-rise denim with front flap pockets, thigh fitted then strong flares below knees, black pointed shoes. Calm symmetrical front view from full crown to soles, empty hands relaxed by sides, no bag or bag straps. Minimal top and bottom margins. Single finished image, no typography, no insets. Longer legs should read anatomically natural, entirely newly drawn.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/18-full_body.json

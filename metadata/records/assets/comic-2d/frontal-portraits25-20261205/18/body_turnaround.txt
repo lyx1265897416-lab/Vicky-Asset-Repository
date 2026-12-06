@@ -1,4 +1,4 @@
-﻿蜂蜜金直发与棕色上衣 · 全身三视图
+﻿蜂蜜金直发与棕色上衣 · 棕色吊带与蓝绿色喇叭裤 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long honey blond straight hair with fine textured strands, dark hazel eyes and freckles across nose, brown ribbed top and small floral pendant, soft painterly anime detail. ecru straight-leg denim and tan leather sneakers.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Crisp fashion illustration, honey blonde long loose hair, golden tan skin and brown eyes. Chocolate cowl camisole with tiny floral pendant, low-rise teal flared jeans, black pointed shoes. Long legs, empty hands. Full-body front, left-facing profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Long honey blond straight hair with fine textured strands, dark hazel eyes and f
 来源：白底正视角色25人 · 18
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long honey blond straight hair with fine textured strands, dark hazel eyes and freckles across nose, brown ribbed top and small floral pendant, soft painterly anime detail. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create one full-body professional three-view character turnaround sheet matching the supplied approved front illustration exactly. Three evenly spaced whole figures in one horizontal pure white field, from left to right front straight ahead, strict 90-degree side profile facing left, and exact back. Match the front master, especially its approved long thigh and shin lengths, low hip line, relative head size and natural neck. Heads, hips, knees and shoe soles line up across views. Preserve honey blonde long loose hair, center part, warm golden tan skin, brown eyes and clear delicate facial detail. Match soft finely detailed fashion manga rendering, light, and materials. Chocolate draped-neck spaghetti strap camisole with empire seam and gently flared gathered hem just above low jeans waist. Tiny floral pendant. Teal-blue low-rise washed denim jeans with buttoned flap pocket details, thigh snug through knee then generous bell flares over black pointed shoes; matching rear pockets. Entire person from hair to soles, modest margins, neutral standing pose with arms down, hands empty. No bag, no bag straps, no props, no labels, no lettering. Crisp eyes, fabric stitching and individual hair strands.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/18-body_turnaround.json
