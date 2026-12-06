@@ -1,21 +1,21 @@
 ﻿褐色碎发·松领深蓝领带 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-02
+生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
+图像尺寸：941 × 1672
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-02
+提示词整理日期：2026-12-05
 
 文生图提示词：
-soft muted painterly manhwa. painterly taupe shirt, charcoal necktie, silver hoop earrings, soft tousled brown hair. charcoal dress trousers, black belt and polished derby shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+Generate one fresh, polished, full-length front-facing fashion character illustration on white. Reference 1 supplies exact identity and rendering: this adult man with tousled chocolate-brown short hair, loose strands across brow, narrow brown eyes with a steady gaze, angular jaw, warm skin, small silver hoop earrings. Maintain his face likeness, original painterly manhwa linework and original clarity and detail in eyes, features, hair. Reference 2 supplies full outfit, pose and anatomy/proportions. Match reference 2's ratio of head to full height and shoulder width, waistline, inseam and leg length, tall slim frame and natural stance with both hands in trouser pockets, weight lightly shifted. Dress him precisely in open soft taupe-grey notched lapel blazer, small silver shield crest pin and hanging fine silver chain on left chest, open ivory ribbed knit cardigan with brown buttons, relaxed white pointed collar shirt and dark charcoal tie with fine diagonal silver stripe pairs, black belt with silver rectangular buckle, softly pleated draping black wide straight trousers resting on chunky glossy black penny loafers. Restrained soft daylight to show knitted ribbing and tailored cloth. Clear single front figure from crown to entire soles, centered, tall portrait canvas, white background, small margins, highest native detail. Preserve first man's dark brown hair, do not transfer second man's blonde head. No text or panel layout.
 
-以本角色正面身份母版为准。
+正面采用已确认的重新生成原图，侧背视图按该图生成并等比排列。
 
 
 来源：白底插画角色37人 · 37
 
 原始生成提示词：
-Use attached illustrated character as exact identity and original style master. One male character; soft muted painterly manhwa. Match each line, shading, skin tone, facial shape, hair silhouette, iris color, asymmetrical details and clothing from reference, including piercings and tattoos if present. Solid pure white background, no scenery, text, captions, watermarks, frame or hands near face. Native high detail. Single full-length vertical straight FRONT view, calm neutral expression, eye-level, level shoulders, arms down and empty hands, feet parallel facing forward. Full crown through both shoe soles, a small white margin. Elegant natural adult proportions, compact head, balanced long legs, anatomically natural, crisp facial detail. Match the approved visible clothing exactly. Lower outfit: charcoal dress trousers, black belt and polished derby shoes.
+Generate one fresh, polished, full-length front-facing fashion character illustration on white. Reference 1 supplies exact identity and rendering: this adult man with tousled chocolate-brown short hair, loose strands across brow, narrow brown eyes with a steady gaze, angular jaw, warm skin, small silver hoop earrings. Maintain his face likeness, original painterly manhwa linework and original clarity and detail in eyes, features, hair. Reference 2 supplies full outfit, pose and anatomy/proportions. Match reference 2's ratio of head to full height and shoulder width, waistline, inseam and leg length, tall slim frame and natural stance with both hands in trouser pockets, weight lightly shifted. Dress him precisely in open soft taupe-grey notched lapel blazer, small silver shield crest pin and hanging fine silver chain on left chest, open ivory ribbed knit cardigan with brown buttons, relaxed white pointed collar shirt and dark charcoal tie with fine diagonal silver stripe pairs, black belt with silver rectangular buckle, softly pleated draping black wide straight trousers resting on chunky glossy black penny loafers. Restrained soft daylight to show knitted ribbing and tailored cloth. Clear single front figure from crown to entire soles, centered, tall portrait canvas, white background, small margins, highest native detail. Preserve first man's dark brown hair, do not transfer second man's blonde head. No text or panel layout.
 
 生成依据：
 imports/frontal-illustrated37-20261202/receipts/37-full_body.json
