@@ -1,21 +1,21 @@
-﻿铂金大卷与白外套 · 正面全身
+﻿铂金大卷与白外套 · 黑紫鸢尾花礼服 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Elaborate pale platinum curls, gathered waves and long spiralling ringlets, jewel blue eyes, white tailored jacket over simple black top, refined ivory contour rendering. Gently part one curl to see both eyes. black satin midi skirt continuing as a dress, black pointed pumps.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black satin midi skirt continuing as a dress, black pointed pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Full-length polished fashion illustration of an adult blue-eyed woman with platinum ringlets, black off-shoulder corset gown, asymmetrical ruffle revealing a violet flared underskirt, purple irises on her anatomical right hip and tilted black wide-brim hat, star chains, layered pearls and white fur stole around elbows. Detailed face, natural proportions. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的黑紫鸢尾花礼服造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 08
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Elaborate pale platinum curls, gathered waves and long spiralling ringlets, jewel blue eyes, white tailored jacket over simple black top, refined ivory contour rendering. Gently part one curl to see both eyes. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black satin midi skirt continuing as a dress, black pointed pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Full-length polished fashion illustration of an adult blue-eyed woman with platinum ringlets, black off-shoulder corset gown, asymmetrical ruffle revealing a violet flared underskirt, purple irises on her anatomical right hip and tilted black wide-brim hat, star chains, layered pearls and white fur stole around elbows. Detailed face, natural proportions. Use reference 1 for identity, reference 2 for outfit and elongated proportions. Stand frontally against white; show entire hat and train.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/08-full_body.json
