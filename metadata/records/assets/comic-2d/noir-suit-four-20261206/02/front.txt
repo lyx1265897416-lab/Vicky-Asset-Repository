@@ -1,0 +1,21 @@
+﻿冷灰瞳·细条纹西装 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Create ONE freshly drawn, crisp high-resolution centered ID portrait of the exact same adult female character as the supplied reference. Match the reference's refined dark fashion manhwa illustration exactly: elegantly tapered ink lines, sculpted cel-shaded facial planes, precise lashes, richly grouped dark hair with sharp graphic highlights. Likeness paramount. Strictly frontal, eye-level orthographic portrait with zero yaw pitch or roll, center of forehead, nose, lips and chin on same vertical axis, ears level, equal cheek visibility, both shoulders squared straight at the viewer and level. Relaxed brows, direct gaze, mouth gently closed and perfectly neutral, absolutely no smile or smirk. Pure flat white #FFFFFF seamless background. Vertical 3:4 identification photo composition from upper chest or slightly lower as needed; show ALL HAIR from crown to lowest tip with generous clean white space above and beside hair, no head crop. No hands. Both earlobes completely bare, no ear jewelry including hoops, dangles, studs on lobes or cuffs. No text, branding or signatures. Reference specifics: Preserve the narrow face, pale cool-gray eyes, lifted root volume and long sleek ink-black layered hair tucked behind one ear, fine charcoal pinstripe tailoring and crisp white collar with fine silver necklaces.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：黑发西装四人 · 02
+
+原始生成提示词：
+Create ONE freshly drawn, crisp high-resolution centered ID portrait of the exact same adult female character as the supplied reference. Match the reference's refined dark fashion manhwa illustration exactly: elegantly tapered ink lines, sculpted cel-shaded facial planes, precise lashes, richly grouped dark hair with sharp graphic highlights. Likeness paramount. Strictly frontal, eye-level orthographic portrait with zero yaw pitch or roll, center of forehead, nose, lips and chin on same vertical axis, ears level, equal cheek visibility, both shoulders squared straight at the viewer and level. Relaxed brows, direct gaze, mouth gently closed and perfectly neutral, absolutely no smile or smirk. Pure flat white #FFFFFF seamless background. Vertical 3:4 identification photo composition from upper chest or slightly lower as needed; show ALL HAIR from crown to lowest tip with generous clean white space above and beside hair, no head crop. No hands. Both earlobes completely bare, no ear jewelry including hoops, dangles, studs on lobes or cuffs. No text, branding or signatures. Reference specifics: Preserve the narrow face, pale cool-gray eyes, lifted root volume and long sleek ink-black layered hair tucked behind one ear, fine charcoal pinstripe tailoring and crisp white collar with fine silver necklaces.
+
+生成依据：
+imports/noir-suit-four-20261206/receipts/02-front.json

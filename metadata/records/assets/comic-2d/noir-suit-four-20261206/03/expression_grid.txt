@@ -1,0 +1,21 @@
+﻿榛棕瞳·珍珠长卷 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-06
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Warm hazel brown eyes, soft oval face, very long dark espresso waves, pearl strands with red pendant, ivory blouse, deep plum-charcoal tailored jacket.  Square expression sheet of exactly 9 equally sized FRONT-FACING bust portraits in regular 3x3 layout, consistent identity. Row one: neutral, gentle happiness, sadness; row two: surprise, restrained anger, fear; row three: disgust, amusement, determination. Distinguish brows, eyes and mouth naturally. Clean gutters, no frames. All faces complete. White #FFFFFF empty background, no captions, marks, logos or signatures.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：黑发西装四人 · 03
+
+原始生成提示词：
+Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Warm hazel brown eyes, soft oval face, very long dark espresso waves, pearl strands with red pendant, ivory blouse, deep plum-charcoal tailored jacket.  Square expression sheet of exactly 9 equally sized FRONT-FACING bust portraits in regular 3x3 layout, consistent identity. Row one: neutral, gentle happiness, sadness; row two: surprise, restrained anger, fear; row three: disgust, amusement, determination. Distinguish brows, eyes and mouth naturally. Clean gutters, no frames. All faces complete. White #FFFFFF empty background, no captions, marks, logos or signatures.
+
+生成依据：
+imports/noir-suit-four-20261206/receipts/03-expression_grid.json

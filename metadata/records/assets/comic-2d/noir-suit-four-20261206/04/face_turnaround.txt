@@ -1,0 +1,21 @@
+﻿灰褐瞳·黑发外翘 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-06
+时区：America/Los_Angeles
+图像尺寸：1914 × 822
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Smoky taupe eyes, lifted near-center part, separated cool-black layered tips around collarbone, charcoal blazer over open white shirt, mixed metal layered chains.  Exactly THREE large head portraits in a single horizontal row, neutral expression. Left strictly front; middle three-quarter view facing left; right strict left-facing 90 degree profile. Align eyes and crowns, show entire hairstyles, collar, clean margins. White #FFFFFF empty background, no captions, marks, logos or signatures.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：黑发西装四人 · 04
+
+原始生成提示词：
+Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Smoky taupe eyes, lifted near-center part, separated cool-black layered tips around collarbone, charcoal blazer over open white shirt, mixed metal layered chains.  Exactly THREE large head portraits in a single horizontal row, neutral expression. Left strictly front; middle three-quarter view facing left; right strict left-facing 90 degree profile. Align eyes and crowns, show entire hairstyles, collar, clean margins. White #FFFFFF empty background, no captions, marks, logos or signatures.
+
+生成依据：
+imports/noir-suit-four-20261206/receipts/04-face_turnaround.json

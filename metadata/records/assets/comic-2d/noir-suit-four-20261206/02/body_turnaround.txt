@@ -1,0 +1,21 @@
+﻿冷灰瞳·细条纹西装 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-06
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Use image 1 for exact adult woman's face, hair, colors and original manhwa line/shading style. Image 2 is her definitive full-body design. One clean wide landscape orthographic full-body turnaround sheet, three equally tall standing figures strictly FRONT, true LEFT PROFILE and directly BACK (face completely hidden). Exactly same appearance and clothes in each, complete head-to-toe, level eye lines and ground, neutral stance, relaxed empty hands. Match second attached full-length figure's outfit, proportions, shoes and hems precisely. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. Keep earrings absent and shoulders uncluttered; plain pure white background, no lettering. Render all faces crisply.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：黑发西装四人 · 02
+
+原始生成提示词：
+Use image 1 for exact adult woman's face, hair, colors and original manhwa line/shading style. Image 2 is her definitive full-body design. One clean wide landscape orthographic full-body turnaround sheet, three equally tall standing figures strictly FRONT, true LEFT PROFILE and directly BACK (face completely hidden). Exactly same appearance and clothes in each, complete head-to-toe, level eye lines and ground, neutral stance, relaxed empty hands. Match second attached full-length figure's outfit, proportions, shoes and hems precisely. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. Keep earrings absent and shoulders uncluttered; plain pure white background, no lettering. Render all faces crisply.
+
+生成依据：
+imports/noir-suit-four-20261206/receipts/02-body_turnaround.json
