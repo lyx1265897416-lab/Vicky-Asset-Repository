@@ -1,21 +1,21 @@
-﻿深棕低髻与西装 · 正面全身
+﻿深棕低髻与西装 · 灰蓝束腰套裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：823 × 1910
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Deep brunette low chignon visible around sides, loose delicate cheek tendrils, muted green eyes, dark brown blazer and draped satin neckline, painterly editorial rendering. chocolate satin midi skirt matching the camisole, espresso slingbacks.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with chocolate satin midi skirt matching the camisole, espresso slingbacks. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Full-length adult brunette with a low chignon, grey-blue peplum blazer, black bow with sapphire, pearls, silver hip chains, black midi slit skirt, black pointed heels, empty hands. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的灰蓝束腰套裙造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 07
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Deep brunette low chignon visible around sides, loose delicate cheek tendrils, muted green eyes, dark brown blazer and draped satin neckline, painterly editorial rendering. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with chocolate satin midi skirt matching the camisole, espresso slingbacks. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Make one full-length white-background character wardrobe portrait. Dress the adult brunette woman in image 1 in precisely the fitted ensemble shown in image 2, and follow image 2's elongated, balanced fashion proportions. Identify the sitter strictly from image 1: keep her exact warm tan skin undertone, muted hazel-green eyes, expressive dark brows, lips and face contours, glossy center-parted deep brown hair swept up in a loose low chignon with wisps, finely rendered semirealistic face. Use the polished detailed illustration technique of image 1 throughout. Single front elevation at eye level, face sharp, shoulders square, relaxed empty hands at her sides with naturally curved fingers, not held out as if holding anything. Ref 2 wardrobe: a fitted slate blue-grey tailored jacket with wide contrasting black peaked lapels, three-quarter sleeves with generous folded white cuffs, short pointed peplum hem, white sweetheart camisole visible, thin black belt with rectangular silver buckle and delicate silver hip chains, oversized black bow at throat set with a sapphire blue diamond-shaped brooch and tiny silver swags, long white pearl strand. Sleek black midi pencil skirt with an asymmetric front-side slit on HER RIGHT, small square silver hardware near slit, semi-sheer smoky charcoal hosiery and black pointed pumps with a thin pearl-accent strap across the vamp. A delicate silver drop earring and bracelets. Match the lean long-legged silhouette, compact head proportion, defined natural neck and high belted waist of the outfit reference. In particular the high waist, fitted peplum and calf-length hem should still show the length of both legs. Frame the whole woman, crown to shoe tips, with a little breathing room each end, studio white blank background. Absolutely empty hands, no bag or briefcase, cigarette or holder, smoke, or any props. No lettering, layout elements, signature, watermark, icon, or extra figures. Portrait orientation.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/07-full_body.json

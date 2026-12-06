@@ -1,21 +1,21 @@
-﻿深棕低髻与西装 · 全身三视图
+﻿深棕低髻与西装 · 灰蓝束腰套裙 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Deep brunette low chignon visible around sides, loose delicate cheek tendrils, muted green eyes, dark brown blazer and draped satin neckline, painterly editorial rendering. chocolate satin midi skirt matching the camisole, espresso slingbacks.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Full-length adult brunette with a low chignon, grey-blue peplum blazer, black bow with sapphire, pearls, silver hip chains, black midi slit skirt, black pointed heels, empty hands. Full-body front, left-facing profile, and rear on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的灰蓝束腰套裙造型和头身比例生成。
 
-
+以确认的全身正视图为参考，一次生成正面、侧面和背面的全身三视图。
 来源：白底正视角色25人 · 07
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Deep brunette low chignon visible around sides, loose delicate cheek tendrils, muted green eyes, dark brown blazer and draped satin neckline, painterly editorial rendering. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Generate a single high-resolution, horizontal three-view full-body character turnaround based precisely on the approved front image. Front, strict side profile facing left, and straight back, three equally tall complete figures, all on white. Preserve reference woman's exact face, hazel-green eyes, warm skin, dark brunette center-part low chignon, loose cheek tendrils, earrings, long legs and natural head scale. Identical slate blue-grey tailored belted peplum jacket, wide black lapels, white folded cuffs, black bow and blue jewel with delicate chains, layered pearls, white satin bodice and asymmetric black pencil skirt with two square studs just above front slit on her anatomical RIGHT. Silver chains hang from front belt buckle curving to anatomical LEFT hip; left wrist black band and pearls, right wrist thin silver bangle. Black sheer stockings and black pointed pearl-strap heels. Slit opens at right front only, clean back of skirt. Side facing left shows her anatomical left with hip chains. Carefully reproduce the reference high quality face detail and materials. Keep relaxed empty hands and neutral stance. All crowns and heels visible at same baselines, clear white gaps, no labels, props, purse, cigarette, or text.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/07-body_turnaround.json
