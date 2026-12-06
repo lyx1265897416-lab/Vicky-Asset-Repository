@@ -1,13 +1,13 @@
-﻿浅金盘发与唇边痣 · 正面全身
+﻿浅金盘发与唇边痣 · 灰紫收腰套裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：1036 × 1518
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Pale blond gathered updo and long curled face-framing pieces, pale warm eyes, beauty mark near mouth, earrings and black choker, dark lapel, preserve fine luminous manhwa rendering. long black tailored trousers and black pointed pumps.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with long black tailored trousers and black pointed pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Champagne blonde updo, lip beauty mark, lilac-grey belted skirt suit with angular wrap hem, ivory high neck, black gloves, stockings and pointed heels on white. Single full-length frontal portrait.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Pale blond gathered updo and long curled face-framing pieces, pale warm eyes, be
 来源：白底正视角色25人 · 25
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Pale blond gathered updo and long curled face-framing pieces, pale warm eyes, beauty mark near mouth, earrings and black choker, dark lapel, preserve fine luminous manhwa rendering. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with long black tailored trousers and black pointed pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Generate one freshly rendered high-definition, full-length white studio front-view manhwa character illustration. Reconstruct the full image natively from the visual references. Ref 1 is the original face and rendering quality master: faithfully draw the same woman, her finely inked eyes and individually defined lashes, precise iris edges, brow shape, nose, glossy lip edge and tiny beauty mark, refined pale champagne-blond gathered updo with side cascading curls, visible fine strands. Ref 2 and ref 3 show the same approved outfit; the head in ref 2 was slightly too large, ref 3 slightly too small. Deliberately interpolate halfway, at equal standing height: the new head including the gathered crown should be ~8–9% larger than in ref 3 and ~7–8% smaller than ref 2. For a 1500-pixel-tall standing figure this is about 202 px crown to chin, around 7.4 heads total with shoes. The hair volume and face together follow that modest change. Level chin, moderate natural neck length, eyes level and symmetrical. Do not widen the shoulders or elongate legs to compensate. Ref 4 gives suit and overall fashion silhouette. Preserve the exact gray-lilac angular wide-lapel short jacket with black waist belt and rectangular silver buckle, ivory folded high-neck, asymmetric wrap pencil skirt reaching knee, charcoal sheer tights, black gloves and pointed black pumps as in refs 2 and 3. Empty relaxed gloved hands slightly separate from body. White background, eye-level straight frontal neutral stance, centered tall portrait, crown through shoe tips occupy 97% of frame height. Prioritize original ref 1's line precision and clear small facial details in this native full-body render. No blurring, upscaling of a prior face, cut-and-paste, filters, additional portraits, captions, props or accessories in hands.
 
 生成依据：
-imports/frontal-portraits25-20261205/receipts/25-full_body.json
+imports/frontal-portraits25-20261205/25-lilac-wrap/sources.json
