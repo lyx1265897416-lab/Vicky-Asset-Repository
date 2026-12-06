@@ -1,13 +1,13 @@
-﻿奶油金卷发与深红唇 · 全身三视图
+﻿奶油金卷发与深红唇 · 午夜蓝礼服与白花宽檐帽 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1774 × 887
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep red lips; maintain bold flat cartoon rendering. Black pinstripe blazer, drop earrings, chin free of hands. matching black pinstripe trousers and oxblood pointed heels.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Precise illustration of a blue-eyed woman with voluminous cream blonde waves and deep red lips. Midnight blue halter gown, wide lily-trimmed hat, pearl chains, opera gloves, white lilies on her right hip, sheer train. Full-body front, left-facing profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep 
 来源：白底正视角色25人 · 16
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep red lips; maintain bold flat cartoon rendering. Black pinstripe blazer, drop earrings, chin free of hands. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create one full-body production turnaround sheet from the supplied finished design. Exactly three complete figures: frontal, strict left-facing side profile, straight rear, same woman rotating in place, equal standing scale and hem baseline. White background, wide landscape layout with generous width so even the trains and wide hats never overlap and every silhouette is fully visible. Match approved full-body master, line rendering and proportions. Preserve side-swept creamy blonde waves, blue almond eyes, dark red lips, pearl earrings. The tilted midnight navy hat is higher over her own right temple and dips over her own left side; white lilies, feathers and fine bead chains on her own left. Midnight blue satin high halter collar with white lily on her own right side; deep crossover bodice, fitted waist, diagonal hip gathers, extra-long satin gloves, right hand softly lifted to chest, left hand resting at side, pearl chains. Fixed asymmetric cluster of white lilies at her OWN RIGHT hip (viewer left in front, viewer right in back). Follow the physically correct visibility of each decoration from side and back; light lavender translucent side and back train panels drift just to floor. Plausible clean rear dress construction; no mirrored front bodice on back. Whole hat to complete train, crisp face and clothing, no typography, no accessories beyond the approved design.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/16-body_turnaround.json

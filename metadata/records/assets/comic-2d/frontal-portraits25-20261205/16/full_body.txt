@@ -1,4 +1,4 @@
-﻿奶油金卷发与深红唇 · 正面全身
+﻿奶油金卷发与深红唇 · 午夜蓝礼服与白花宽檐帽 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep red lips; maintain bold flat cartoon rendering. Black pinstripe blazer, drop earrings, chin free of hands. matching black pinstripe trousers and oxblood pointed heels.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching black pinstripe trousers and oxblood pointed heels. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Precise illustration of a blue-eyed woman with voluminous cream blonde waves and deep red lips. Midnight blue halter gown, wide lily-trimmed hat, pearl chains, opera gloves, white lilies on her right hip, sheer train. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep 
 来源：白底正视角色25人 · 16
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Cream blonde sculpted side waves, strong winged liner and muted blue eyes, deep red lips; maintain bold flat cartoon rendering. Black pinstripe blazer, drop earrings, chin free of hands. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching black pinstripe trousers and oxblood pointed heels. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Produce ONE full-length white-background frontal character illustration. Image 1 is the master of character identity and rendering. Preserve her distinct face with cool blue almond eyes, arched brows, sharp eyeliner, deep red lips, light warm skin, voluminous side-parted pale champagne-blonde waves and dangling earrings. Match image 1's clear precise illustrated face and clean softly shaded linework. Re-dress this adult woman in image 2's specific formal couture: broad slightly tilted midnight-navy hat with white lilies and fine draped bead chains (entire brim visible and both eyes visible), midnight blue satin halter column gown with bare shoulders, choker neckline and deep plunging draped crossover bodice, diagonal gathers at hip and waist, elegant white lilies asymmetrically clustered at her right hip (viewer left) and neckline, fine looped pearl strands over neckline and hips falling down the skirt; long dark blue satin opera gloves. Reconstruct the unseen lower skirt as a long sleek skirt flaring softly at floor into a modest train with pale sheer overskirt side panels echoing reference. Shoulders waist and hips proportioned after image 2, tall graceful long-legged adult proportions with a balanced head size. Front fashion character sheet stance, shoulders frontal, hands composed with one gloved hand gently over upper chest and the other resting at her side to showcase the dress. Vertical full-length composition, hat through complete hem, clean white background, no typography, no collage. Draw the blonde original, not the brunette reference model.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/16-full_body.json
