@@ -1,4 +1,4 @@
-﻿金发半扎与黑缎带 · 全身三视图
+﻿金发半扎与黑缎带 · 酒红色立领皮裙 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Warm golden half-up long hair with a black ribbon and two face-framing front sections, green-blue eyes with winged liner, sharp black collar, warm original painting. matching tailored black wide-leg trousers and pointed black flats.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Fine warm manhwa illustration of a woman with long half-up golden hair tied with a black ribbon, warm peach skin, a sleeveless oxblood leather mini dress with three buckled hip straps and matching pointed pumps. Empty hands at sides. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Warm golden half-up long hair with a black ribbon and two face-framing front sec
 来源：白底正视角色25人 · 14
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Warm golden half-up long hair with a black ribbon and two face-framing front sections, green-blue eyes with winged liner, sharp black collar, warm original painting. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Generate a polished, high-definition landscape full-body turnaround model sheet of precisely the adult female character in the attached approved front. Three equally scaled orthographic figures left to right: straight front, exact 90-degree profile facing right, exact rear facing away. White studio background, no labels. Same head-to-body scale, long-leg proportions, relaxed straight stance and empty hands down. All crowns, knees and soles aligned with small white margins. Recreate her face and long golden blonde half-up hair with black fabric ribbon tied at the back. Her warm peach-gold skin is exactly the same base hue and brightness on face, arms, hands, legs and feet in ALL views; soft natural kneecap shading. Match the tailored glossy deep oxblood high neck sleeveless mini dress exactly, central front zip, sculpted seam lines, layered asymmetric skirt panels, exactly three slender buckled leather straps staggered around the low hip; straps wrap logically around each view, small buckles on front only; matched burgundy pointed toe high heeled pumps. No jewelry or handheld objects. Rear garment is uninterrupted fitted leather with contoured seams. Delicate clean fashion illustration finish of master with individually resolved eyes, hair and leather seams. 3:2 landscape, large figures, entirely in frame with breathing room between hair and limbs, soft even illumination.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/14-body_turnaround.json

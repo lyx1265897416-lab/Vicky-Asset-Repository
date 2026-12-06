@@ -1,13 +1,13 @@
-﻿金发半扎与黑缎带 · 正面全身
+﻿金发半扎与黑缎带 · 酒红色立领皮裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：935 × 1683
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Warm golden half-up long hair with a black ribbon and two face-framing front sections, green-blue eyes with winged liner, sharp black collar, warm original painting. matching tailored black wide-leg trousers and pointed black flats.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching tailored black wide-leg trousers and pointed black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with long half-up golden hair tied with a black ribbon, warm peach skin, a sleeveless oxblood leather mini dress with three buckled hip straps and matching pointed pumps. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Warm golden half-up long hair with a black ribbon and two face-framing front sec
 来源：白底正视角色25人 · 14
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Warm golden half-up long hair with a black ribbon and two face-framing front sections, green-blue eyes with winged liner, sharp black collar, warm original painting. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching tailored black wide-leg trousers and pointed black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Edit first image into a single final high-definition front character sheet. Targeted color correction is essential and visibly perceptible: sample the first image's warm golden-peach facial midtone from the lower cheek away from blush and shadow. Preserve that face color. Bring the overly pale/cool areas of the body to match the face: shoulders, collarbones, upper arms, elbows, forearms, wrists, backs of hands, fingers, both thighs, knees, shins, ankles and exposed feet should all have the same base warm peach-gold complexion and similar diffuse brightness as the cheeks and jaw. In particular visibly deepen and warm both legs, do not turn the face pale to compensate. Treat exposed skin as one continuous material under soft even frontal studio illumination. Keep restrained highlights and gentle anatomical modelling around the kneecaps, ankles and collarbones. Retain first image's face, proportions, green eyes, blonde half-up hair with plain black fastening ribbon, pose, solid white background, burgundy leather sleeveless high-neck miniature dress with three buckles at hips, matching pointed pumps, empty hands and jewelry-free styling. Use second reference ONLY for quality benchmark: crystal clear original illustration linework, fine eyelashes and irises, separated golden strands, precise silhouette of limbs and crisp leather seams and buckles. Natural smooth skin with clean edges, no blur, sharpening halos or washed-out white patches. High native resolution, preserve tall full-length framing and existing subject scale, crown and shoes fully visible.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/14-full_body.json
