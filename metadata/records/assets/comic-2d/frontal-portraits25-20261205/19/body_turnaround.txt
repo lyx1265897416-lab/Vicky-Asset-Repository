@@ -1,4 +1,4 @@
-﻿米金长直发与白色上衣 · 全身三视图
+﻿米金长直发 · 砖红双排扣套裙 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. stone straight-leg trousers and simple tan slip-on shoes.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Fine warm manhwa illustration of a woman with long straight wheat-blonde hair, a six-button brick-red tailored skirt suit, bare legs and black pointed pumps. Empty hands at sides. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and
 来源：白底正视角色25人 · 19
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create a crisp production turnaround with three separate FULL LENGTH figures in one wide white sheet: exact front, true 90-degree right-facing profile, direct rear. Sole reference is FINAL approved character front; match it precisely including figure proportions, head size, facial clarity, neutral gaze, wheat-blonde straight long hair with bangs and curved ends, fine warm manhwa linework. Tailored brick-red crossover double-breasted fitted blazer with six dark buttons IN FRONT, defined waist, hip-length hem, matching fitted knee-length pencil skirt, matching black pointed stiletto pumps. Both legs are BARE with identical soft natural light skin tones in all views, subtly indicated natural knee structure identical to reference. Soft even light, no dark stockings, no strong shading on legs. Empty hands hanging naturally. Same scale across all three, crowns and soles aligned, ample spacing, include full shoes, accurate tailored back seams. Pure white, no labels or props.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/19-body_turnaround.json

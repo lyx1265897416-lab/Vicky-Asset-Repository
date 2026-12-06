@@ -1,4 +1,4 @@
-﻿米金长直发与白色上衣 · 正面全身
+﻿米金长直发 · 砖红双排扣套裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. stone straight-leg trousers and simple tan slip-on shoes.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with stone straight-leg trousers and simple tan slip-on shoes. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with long straight wheat-blonde hair, a six-button brick-red tailored skirt suit, bare legs and black pointed pumps. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and
 来源：白底正视角色25人 · 19
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with stone straight-leg trousers and simple tan slip-on shoes. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Deliver a single fresh master-quality full-length front character illustration at highest native detail. Reference A (red suit) is the approved composition, figure proportions, facial identity, hairstyle, outfit, hands, shoes and subtle bare knee anatomy; keep those features precisely. Reference B (cream top) is the ORIGINAL CHARACTER FRONT precision guide: study its sharp, fine, cleanly resolved eyelid contours, dark separate upper lashes, defined iris/pupil edges and tiny catchlights, shaped brow hairs, thin nose and soft lip line, individual fine golden strand contours and restrained clear warm cel shading. Redraw the face and hair directly with that clarity at full-body scale. Exact identity, gentle neutral frontal gaze. Native high definition fine rendering with crisp tapered lines, smooth solid colors and delineated seams/buttons on the brick-red crossover six-button blazer and pencil skirt. Bare legs evenly lit in matching natural skin tone with very subtle knee hints as in A, pointed black pumps. Plain white. Match reference A's centered, head-to-toe scale almost filling the height, same proportions, complete feet and hair, full figure only, no other detail inset. Avoid blur, smeared or hazy edges, grain, over-sharpened halos, beauty filter, conspicuous kneecap lines or extra skin shadow. Portrait aspect ratio 2:3.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/19-full_body.json
