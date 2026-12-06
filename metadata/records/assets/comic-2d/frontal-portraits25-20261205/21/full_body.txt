@@ -1,13 +1,13 @@
-﻿雾金外翘短卷发 · 正面全身
+﻿雾金外翘短卷发 · 驼色西装与浅紫飘带 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：941 × 1672
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fine face-framing waves; delicate watercolor and graphite grain, soft blouse; neutral mouth with no teeth showing. grey satin tea-length skirt and strap flats.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with grey satin tea-length skirt and strap flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Delicate watercolor portrait of an ash-blonde bobbed woman dressed in a camel tailored wide-leg suit, long lilac scarf blouse and white open-toe shoes, with hands in pockets. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fi
 来源：白底正视角色25人 · 21
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fine face-framing waves; delicate watercolor and graphite grain, soft blouse; neutral mouth with no teeth showing. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with grey satin tea-length skirt and strap flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Create a single finished vertical full-body front-view illustration. Reference 1 is the exact identity and art medium: same adult woman, her expressive warm hazel eyes, fine features, subtle cheek blush, pearl ear studs, airy ash champagne bob with pale outward-flicking tips, loose part and wispy strands. Delicate graphite and translucent watercolor, clear eyes and individual hair strokes as in the original. Reference 2 provides the clothes, pose and anatomical proportions. Carefully compare its head size to shoulders and overall standing height: about 8 heads tall, shoulder span roughly 2.3 face widths, natural torso, long legs flowing into wide trousers, balanced feet. Outfit: open warm camel tailored single-breasted jacket with broad structured notched lapels and long straight sleeves, ending at upper thigh. Soft lavender silk blouse with high wrapped scarf collar tied to one side, two long tapered lavender ends falling over the jacket and trousers. Distinct broad two-button fitted trouser waistband in matching camel, front pleats and creases, full-length wide flared trousers falling nearly to the ground. White open-toe sandals with the sculptural rolled strap detail visible at toes. Both hands casually tucked in the trousers' side pockets, upright relaxed stance with one foot slightly turned outward, shoulders and face front, calm gaze to viewer. Single uninterrupted silhouette with crown to soles fully visible on pure white, short margins. Match the garment details and the flattering head-to-torso and waist-to-foot ratios of ref 2 while retaining the delicate face of ref 1. No graphics, lettering, handheld objects or other figures.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/21-full_body.json

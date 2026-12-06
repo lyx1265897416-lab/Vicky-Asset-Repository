@@ -1,4 +1,4 @@
-﻿雾金外翘短卷发 · 全身三视图
+﻿雾金外翘短卷发 · 驼色西装与浅紫飘带 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fine face-framing waves; delicate watercolor and graphite grain, soft blouse; neutral mouth with no teeth showing. grey satin tea-length skirt and strap flats.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Delicate watercolor portrait of an ash-blonde bobbed woman dressed in a camel tailored wide-leg suit, long lilac scarf blouse and white open-toe shoes, with hands in pockets. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fi
 来源：白底正视角色25人 · 21
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Airy outward-flipped ash-blond bob with lighter tips, gentle gray-hazel eyes, fine face-framing waves; delicate watercolor and graphite grain, soft blouse; neutral mouth with no teeth showing. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+One production character turnaround, exactly three aligned head-to-toe figures on white, from left to right straight front, true right-facing profile, straight rear. The supplied approved full-body image is the sole master. Reproduce precisely the same adult woman's face, proportions, entire airy ash-blonde flipped bob, original pencil and watercolor rendering and gentle color palette. Match the open camel notched-lapel jacket length and cut, lavender scarf-neck blouse with long loose tapered scarf ends at the front, broad two-button waist, pleated camel wide-leg trousers almost covering the white open-toe sandals with sculptural rolled detail. Hands tucked into the same trouser pockets in every view. Accurate tailoring and back seams, natural posture as reference. All three equal height and scale with crowns and shoe soles aligned, clear spacing, detailed face, white background without labels. Single wide horizontal model sheet.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/21-body_turnaround.json
