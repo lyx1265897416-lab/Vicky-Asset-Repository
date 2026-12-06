@@ -1,0 +1,21 @@
+﻿黛芬·哈罗 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Delphine Harrow，24 岁。深棕及腰长发、灰瞳、小银圈耳环。白底半写实日韩漫角色视图，精细线稿与柔和渐层阴影。Create a production-ready 2D character reference for the exact individual in the reference. Delphine, 24. Small silver hoops and grey eyes; long dark waves and wispy bangs, black collar. Square 3 by 3 acting reference sheet. Exactly NINE evenly sized separate heads from crown to collarbone, all head-on front at eye level. Row one neutral, warm closed-mouth smile, quiet amusement. Row two hurt sadness, anger, disbelieving surprise. Row three growing fear, skeptical side-eye, determined resolve. Restrained but clearly readable eyebrows, eyelids and lip tension. Hands out of frame. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+以本角色的定稿胸像为身份参考，锁定年龄、五官及发型。
+
+
+来源：他本该毁了我 · He Was Written to Ruin Me · Delphine Harrow
+
+原始生成提示词：
+Create a production-ready 2D character reference for the exact individual in the reference. Delphine, 24. Small silver hoops and grey eyes; long dark waves and wispy bangs, black collar. Square 3 by 3 acting reference sheet. Exactly NINE evenly sized separate heads from crown to collarbone, all head-on front at eye level. Row one neutral, warm closed-mouth smile, quiet amusement. Row two hurt sadness, anger, disbelieving surprise. Row three growing fear, skeptical side-eye, determined resolve. Restrained but clearly readable eyebrows, eyelids and lip tension. Hands out of frame. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+生成依据：
+imports/narra-offscript-cast-1206/receipts/her-expression_grid.json

@@ -1,0 +1,21 @@
+﻿普丽娅·南达库马尔 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-06
+时区：America/Los_Angeles
+图像尺寸：1774 × 887
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Priya Nandakumar，27 岁。黑色短波波头、金丝方框眼镜。白底半写实日韩漫角色视图，精细线稿与柔和渐层阴影。Create a production-ready 2D character reference for the exact individual in the reference. Priya, 27. Warm brown complexion, dark asymmetrical bob and thin rectangular gold glasses in all shots. Wide landscape sheet, exactly THREE large individual neck-up heads in one horizontal row, spaced equally. Left front directly facing viewer, middle strict left profile facing left, right rear exactly 180 degrees showing back of head only. Entire skull and chin inside each panel. Neutral expression. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+以本角色的定稿胸像为身份参考，锁定年龄、五官及发型。
+
+
+来源：他本该毁了我 · He Was Written to Ruin Me · Priya Nandakumar
+
+原始生成提示词：
+Create a production-ready 2D character reference for the exact individual in the reference. Priya, 27. Warm brown complexion, dark asymmetrical bob and thin rectangular gold glasses in all shots. Wide landscape sheet, exactly THREE large individual neck-up heads in one horizontal row, spaced equally. Left front directly facing viewer, middle strict left profile facing left, right rear exactly 180 degrees showing back of head only. Entire skull and chin inside each panel. Neutral expression. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+生成依据：
+imports/narra-offscript-cast-1206/receipts/priya-face_turnaround.json

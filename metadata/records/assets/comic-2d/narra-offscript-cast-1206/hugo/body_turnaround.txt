@@ -1,0 +1,21 @@
+﻿雨果·德雷科特 · 全身三视图
+生图模型：Seedream 5.0 Flash Edit
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：2730 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Hugo Draycott，31 岁，约 186 厘米。乌黑侧分短发，眼睑略垂，闭嘴微笑。海军蓝双排扣西装配浅蓝领带，右手持冰块杯。绘制全身三视图，沿用选角定稿的面部比例与年龄特征。暖米灰低饱和的半写实日韩漫插画，精细线稿、柔和肤色过渡，白色简洁背景，面部和发丝清晰。
+
+沿用来源页所示的高清定稿。
+
+
+来源：他本该毁了我 · He Was Written to Ruin Me · Hugo Draycott
+
+原始生成提示词：
+未取得
+
+生成依据：
+imports/narra-offscript-cast-1206/receipts/hugo-body_turnaround.json

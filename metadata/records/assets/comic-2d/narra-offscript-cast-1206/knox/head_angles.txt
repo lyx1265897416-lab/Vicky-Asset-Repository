@@ -1,0 +1,21 @@
+﻿诺克斯·德雷科特 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-06
+
+文生图提示词：
+Knox Draycott，28 岁。浅金短发、蓝瞳。白底半写实日韩漫角色视图，精细线稿与柔和渐层阴影。Create a production-ready 2D character reference for the exact individual in the reference. Knox, 28. Blond layers, cool blue eyes, narrow angular face. Use black open-neck shirt of his formal costume at the collar. Landscape reference sheet, exactly SIX head-and-upper-neck studies in a 3-column, 2-row arrangement. Top row front, left three-quarter and left profile. Bottom row right three-quarter, right profile and direct rear view. Consistent crown to chin scale with generous whitespace, neutral expression. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+以本角色的定稿胸像为身份参考，锁定年龄、五官及发型。
+
+
+来源：他本该毁了我 · He Was Written to Ruin Me · Knox Draycott
+
+原始生成提示词：
+Create a production-ready 2D character reference for the exact individual in the reference. Knox, 28. Blond layers, cool blue eyes, narrow angular face. Use black open-neck shirt of his formal costume at the collar. Landscape reference sheet, exactly SIX head-and-upper-neck studies in a 3-column, 2-row arrangement. Top row front, left three-quarter and left profile. Bottom row right three-quarter, right profile and direct rear view. Consistent crown to chin scale with generous whitespace, neutral expression. Match original facial geometry, age, subtle fine colored linework, painterly shading and eye detail, white background, consistent lighting. No lettering, captions, panel lines, labels or added objects.
+
+生成依据：
+imports/narra-offscript-cast-1206/receipts/knox-head_angles.json
