@@ -1,21 +1,21 @@
-﻿灰金层次发与方框眼镜 · 九宫格表情
+﻿灰金层次发与白色竹纹礼服 · 九宫格表情
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1254 × 1254
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Airy ash blond layered mullet, slim rectangular black glasses with both eyes visible, silver piercings, painterly muted ink and wash, shearling-lined dark jacket.  Square 3 by 3 contact sheet, precisely NINE separate frontal head-and-shoulder portraits at eye level. Row 1: neutral closed mouth, happy genuine smile, open-mouthed surprise. Row 2: sadness, controlled anger, worry. Row 3: playful clear one-eye wink, skeptical raised eyebrow, focused determination. Keep face identity, crown and hair shape, head scale, neckline and baseline consistent. All eyes frontal except the single winking eyelid. Plain white gutters, no words, no borders.
+Ash-blond layered hair, pale grey eyes, silver ear piercings, no glasses. Ivory bamboo-embroidered formal coat, ice-blue draped panels and jeweled sash, white trousers and white dress shoes. Fine painterly character illustration on pure white. Three by three frontal neutral, smiling, surprised, sad, angry, worried, winking, skeptical and determined expressions.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+以无眼镜正面头像和白色竹纹礼服全身正视图为造型基准。
 
 
 来源：白底正视角色25人 · 02
 
-原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Airy ash blond layered mullet, slim rectangular black glasses with both eyes visible, silver piercings, painterly muted ink and wash, shearling-lined dark jacket. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Square 3 by 3 contact sheet, precisely NINE separate frontal head-and-shoulder portraits at eye level. Row 1: neutral closed mouth, happy genuine smile, open-mouthed surprise. Row 2: sadness, controlled anger, worry. Row 3: playful clear one-eye wink, skeptical raised eyebrow, focused determination. Keep face identity, crown and hair shape, head scale, neckline and baseline consistent. All eyes frontal except the single winking eyelid. Plain white gutters, no words, no borders.
+成图内容与视角说明
+Ash-blond layered hair, pale grey eyes, silver ear piercings, no glasses. Ivory bamboo-embroidered formal coat, ice-blue draped panels and jeweled sash, white trousers and white dress shoes. Fine painterly character illustration on pure white. Three by three frontal neutral, smiling, surprised, sad, angry, worried, winking, skeptical and determined expressions.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/02-expression_grid.json

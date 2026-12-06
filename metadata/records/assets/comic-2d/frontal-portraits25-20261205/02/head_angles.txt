@@ -1,21 +1,21 @@
-﻿灰金层次发与方框眼镜 · 头部六角度
+﻿灰金层次发与白色竹纹礼服 · 头部六角度
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Airy ash blond layered mullet, slim rectangular black glasses with both eyes visible, silver piercings, painterly muted ink and wash, shearling-lined dark jacket.  Horizontal 3-column 2-row model sheet of exactly SIX head-and-shoulder portraits. Top row: frontal, three-quarter nose left, strict left profile. Bottom row: three-quarter nose right, strict right profile, direct back of head. Keep equal head size, white margins, complete hair crowns, calm neutral face, anatomically consistent jewelry.
+Ash-blond layered hair, pale grey eyes, silver ear piercings, no glasses. Ivory bamboo-embroidered formal coat, ice-blue draped panels and jeweled sash, white trousers and white dress shoes. Fine painterly character illustration on pure white. Six equally sized head rotations, two rows of three, matching ear piercings.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+以无眼镜正面头像和白色竹纹礼服全身正视图为造型基准。
 
 
 来源：白底正视角色25人 · 02
 
-原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Airy ash blond layered mullet, slim rectangular black glasses with both eyes visible, silver piercings, painterly muted ink and wash, shearling-lined dark jacket. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Horizontal 3-column 2-row model sheet of exactly SIX head-and-shoulder portraits. Top row: frontal, three-quarter nose left, strict left profile. Bottom row: three-quarter nose right, strict right profile, direct back of head. Keep equal head size, white margins, complete hair crowns, calm neutral face, anatomically consistent jewelry.
+成图内容与视角说明
+Ash-blond layered hair, pale grey eyes, silver ear piercings, no glasses. Ivory bamboo-embroidered formal coat, ice-blue draped panels and jeweled sash, white trousers and white dress shoes. Fine painterly character illustration on pure white. Six equally sized head rotations, two rows of three, matching ear piercings.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/02-head_angles.json
