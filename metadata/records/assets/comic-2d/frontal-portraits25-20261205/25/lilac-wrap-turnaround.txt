@@ -1,0 +1,21 @@
+﻿浅金盘发与唇边痣 · 灰紫收腰套裙 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Champagne blonde updo, lip beauty mark, lilac-grey belted skirt suit with angular wrap hem, ivory high neck, black gloves, stockings and pointed heels on white. Front, profile and rear full-body turnaround.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 25
+
+原始生成提示词：
+New professional full body turnaround of exactly the same adult woman in the supplied FINAL approved front master. Wide white horizontal sheet, three separate full length figures from left to right exact front, strict right-facing 90 degree side profile, exact back. All identical height, baseline and scale; complete hair and heels; full crown to shoe tips with generous side margins. Render each figure sharply with the fine line and luminous shaded manhwa style of reference. Faithfully replicate head/body proportions and head size from the supplied front, shoulders, waistline, hem length, asymmetric wrap skirt pointed tip orientation, fitted gray lilac jacket, broad lapels, ivory high neck, wide black belt silver rectangular buckle in front only, sheer charcoal tights, pointed black high heel pumps, black leather empty gloves at sides. Same face, lip beauty mark, champagne blonde gathered updo with curls over her right shoulder, jewelry and neutral pose. True back view with back construction of jacket, belt and skirt. Clear visible space between each, no words, captions, measurement marks or props.
+
+生成依据：
+imports/frontal-portraits25-20261205/25-lilac-wrap/sources.json
