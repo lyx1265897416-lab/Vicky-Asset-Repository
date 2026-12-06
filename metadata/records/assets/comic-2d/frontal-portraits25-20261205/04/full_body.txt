@@ -1,21 +1,21 @@
-﻿浅金侧分与条纹领带 · 正面全身
+﻿浅金侧分与条纹领带 · 酒红内衬黑长外套 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Pale brushed-back flaxen waves, bare face without eyewear, warm light eyes, delicately diffused cream-toned illustration, dark suit with light waistcoat and striped tie. Correct extreme tilt of head. matching black suit trousers and dark brown polished Oxfords.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching black suit trousers and dark brown polished Oxfords. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Light-blond man with a black long coat with burgundy satin lining, open dark shirt, gold necklace, black high-waisted wide-leg trousers, black shoes and empty hands. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的酒红内衬黑长外套造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 04
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Pale brushed-back flaxen waves, bare face without eyewear, warm light eyes, delicately diffused cream-toned illustration, dark suit with light waistcoat and striped tie. Correct extreme tilt of head. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with matching black suit trousers and dark brown polished Oxfords. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Refine image 1, the approved full-body frontal portrait in a black overcoat. Image 2 is the original character front and is the authoritative reference for his identity and facial definition. Return ONE new full-length front portrait at highest available native portrait resolution. The visible change should be a cleaner, more resolved face at full-body display size. Match image 2's precise almond eye contours, muted hazel-grey irises with distinct pupils and small controlled highlights, fine light lashes, individual ash-blond brow hairs, clean nostril and lip outlines, defined chin, fair skin and subtle natural tonal transitions. Focus optical sharpness on the eyes and mouth without changing his calm gaze; soft even illumination, no haze or blur, no excessive dark outlining, no oversharpening halos. Preserve exactly image 1's short swept blond waves, head size relative to shoulders, natural neck and long-legged proportions, pose, front-facing camera, dark open-neck shirt, gold necklace, wide tailored trousers, black shoes, oversized open long black coat with burgundy lining, relaxed empty hands. White studio background, crown to soles fully framed and filling the canvas height, no head enlargement, no inset close-up, no writing or extra views. Keep the soft refined semi-realistic painted style of the original.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/04-full_body.json

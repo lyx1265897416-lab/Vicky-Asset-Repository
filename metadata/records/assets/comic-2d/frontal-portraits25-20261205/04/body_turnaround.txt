@@ -1,21 +1,21 @@
-﻿浅金侧分与条纹领带 · 全身三视图
+﻿浅金侧分与条纹领带 · 酒红内衬黑长外套 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Pale brushed-back flaxen waves, bare face without eyewear, warm light eyes, delicately diffused cream-toned illustration, dark suit with light waistcoat and striped tie. Correct extreme tilt of head. matching black suit trousers and dark brown polished Oxfords.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Light-blond man with a black long coat with burgundy satin lining, open dark shirt, gold necklace, black high-waisted wide-leg trousers, black shoes and empty hands. Full-body front, left-facing profile, and rear on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的酒红内衬黑长外套造型和头身比例生成。
 
-
+以确认的全身正视图为参考，一次生成正面、侧面和背面的全身三视图。
 来源：白底正视角色25人 · 04
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Pale brushed-back flaxen waves, bare face without eyewear, warm light eyes, delicately diffused cream-toned illustration, dark suit with light waistcoat and striped tie. Correct extreme tilt of head. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+One high-resolution white background full body character turnaround sheet of the EXACT approved blond man in reference. Three equally sized aligned drawings side-by-side: exact front, true side profile facing left, exact back. Keep entire crown to soles visible and same proportions, face sharp and detailed as approved, pale washed-hazel eyes, distinctive warm-light blond swept-back short textured waves, handsome original features. Same tall balanced male figure, long legs and natural neck, neutral standing posture arms down bare empty hands. Exactly replicate oversized black ankle-length overcoat with relaxed dropped shoulders and broad notched collar, worn open in front showing deep burgundy satin on inner fronts, with plain black exterior back. Espresso-black open-neck tucked shirt, gold layered short necklaces, simple slim belt rectangular silver buckle, black high-waisted pleated flowing wide-leg trousers with fabric breaking over black leather shoes. Show garment side/back construction consistent with approved front. In rear view coat hangs naturally to ankles, only show the black exterior, no rear-facing lapels or exposed red panels. Polished sharp semirealistic illustration matching approved image, studio lighting, white page, landscape space between views, no text, labels, props, duplicate faces or inset.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/04-body_turnaround.json
