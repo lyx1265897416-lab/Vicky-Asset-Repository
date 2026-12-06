@@ -1,21 +1,21 @@
-﻿浅金低马尾与蓝眼睛 · 正面全身
+﻿浅金低马尾与蓝眼睛 · 砖红斜肩卫衣 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Soft pale blond fringe, straight low ponytail resting over one shoulder so complete style is visible, muted blue eyes, fine necklace and black tee; preserve delicate cell shading. charcoal straight-leg jeans and black low-top sneakers.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with charcoal straight-leg jeans and black low-top sneakers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Refined white-background anime illustration of a woman with pale peach-blonde low ponytail, blue-grey eyes, a brick-red asymmetric sweatshirt with a white front motif over a white tank, olive-charcoal belted wide-leg trousers, and black platform shoes with tan welts. Eight-head silhouette, empty hands at sides. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的砖红卫衣造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 13
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Soft pale blond fringe, straight low ponytail resting over one shoulder so complete style is visible, muted blue eyes, fine necklace and black tee; preserve delicate cell shading. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with charcoal straight-leg jeans and black low-top sneakers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Freshly render a high-resolution full-body straight-on character illustration, one woman head-to-toe against pure white, no text apart from the abstract sweater motif. Image 1 is the definitive identity and face rendering reference. Image 2 guides the wardrobe and long-legged fashion silhouette. Image 3 shows the approved outfit details but its head is slightly too large. Re-draw the entire illustration from scratch at the largest available vertical resolution. Deliberate proportional correction: make the crown-to-chin height roughly 12 percent of standing height (about 8 to 8.25 heads total), decreasing the previous version's head by roughly 10-12% in width and height relative to the body. Subtly reduce volume at crown/temples too. Keep natural shoulders, clear visible slender neck, normal hand and foot sizes, graceful long legs, no pinhead, no tiny facial features within an oversized skull. Camera at eye level, straight-on fashion reference, both shoes and crown fully visible with narrow margins and figure filling frame. Give the face the same beautifully resolved precise linework and local contrast as the original front portrait: identical grey-blue irises, sharp lashes and iris rims, nose, blush and lips, peach-blonde wispy bangs, low ponytail draped over viewer's right, ear cuff. Match the polished softly shaded anime linework, individual hair strands and accurate face identity. Brick red asymmetric off-shoulder cropped sweatshirt, ivory curved abstract chest motif, white tank, belted high-waist olive-charcoal pleated wide-leg trousers nearly covering the thick-soled dark shoes with narrow tan welt, natural empty hands at sides. No props, no bag, no collage, no separate head detail panel. A single clean frontal standing figure.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/13-full_body.json

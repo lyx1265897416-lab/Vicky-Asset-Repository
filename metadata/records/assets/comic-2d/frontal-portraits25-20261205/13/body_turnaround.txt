@@ -1,21 +1,21 @@
-﻿浅金低马尾与蓝眼睛 · 全身三视图
+﻿浅金低马尾与蓝眼睛 · 砖红斜肩卫衣 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Soft pale blond fringe, straight low ponytail resting over one shoulder so complete style is visible, muted blue eyes, fine necklace and black tee; preserve delicate cell shading. charcoal straight-leg jeans and black low-top sneakers.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Refined white-background anime illustration of a woman with pale peach-blonde low ponytail, blue-grey eyes, a brick-red asymmetric sweatshirt with a white front motif over a white tank, olive-charcoal belted wide-leg trousers, and black platform shoes with tan welts. Eight-head silhouette, empty hands at sides. Full-body front, left-facing profile, and rear on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的砖红卫衣造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 13
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Soft pale blond fringe, straight low ponytail resting over one shoulder so complete style is visible, muted blue eyes, fine necklace and black tee; preserve delicate cell shading. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create a finished wide white character model turnaround sheet, precisely THREE full-length drawings of the single woman in attached approved front view. Left to right straight front, pure left-facing 90-degree side profile, direct back. No headings or labels. Keep exact approved face and original detailed eye and hair linework, pale peach blond bangs and low ponytail falling over her anatomical left shoulder. Preserve corrected approx eight heads tall long-legged proportion, small natural head, relaxed shoulders, all three exactly same scale with crowns, waistlines, feet aligned. Do not crowd the figures; fill height of sheet and show shoes completely. Brick-red asymmetrical off-shoulder sweatshirt slips on her left, white abstract motif on FRONT ONLY, white tank, narrow waist belt, high-waisted pleated olive-grey wide leg pants, heavy black sole with brown welt. Back is plain red; keep the dropped shoulder on the same anatomical side when rotated. Both hands relaxed AND EMPTY. Soft detailed anime rendering and crisp face, same palette, lighting, neutral standing pose, orthographic view. Clean reference sheet on pure white without lettering outside the clothing, no props or bag.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/13-body_turnaround.json
