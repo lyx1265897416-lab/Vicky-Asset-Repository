@@ -1,21 +1,21 @@
 ﻿雾粉短发·红瞳黑衫 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-05
 
 文生图提示词：
-fine mauve ink and soft flat colors. dusty pink short curtain hair, red irises, black wide crewneck. washed black straight jeans and black low sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Create ONE finished white background full-length frontal character illustration at full native detail. Reference 1 is the EXACT clothing template: match its casual cut, volume, fine matte material rendering, tonal softness, pocket construction and folds throughout. Study that specific hoodie: rounded dropped shoulder into roomy bent sleeves, low broad hood folded back around neck, dark chocolate washed heavy cotton jersey, open V exposing navy grey-trim sport shirt, zipper joins just below crossed wrists, ribbed waistband, two diagonal-entry front pockets with curved seam lines, soft asymmetric bunches on stomach and above waist. Arms crossed in its easy pose. Match the loose taupe trousers in image 1, with the same deep soft folds dropping from hips, relaxed volume, fabric collapsing diagonally over shoe uppers at ankles, understated shaded weave and realistic black shoes. Plain square-buckle belt with clean loops, no dangling ornament. Reference 2 is ONLY a body proportion guide: keep exactly its crown-to-chin relative to stature, waist height, moderate inseam and leg length; use it for skeleton only. Dress these proportions with reference 1's clothing silhouette and fabric, scaling cloth to land at these joints. Reference 3 is original face identity and quality guide: dusty pink tousled fringe, narrow red irises, pale skin, delicate sharp eyes and refined facial shading. Crisp original-quality illustration, full body including soles, centered tall portrait white field. No text or panels. Make the clothing read as softly draped, detailed and worn-in as reference 1, not flattened or stiff.
 
-以本角色正面身份母版为准。
+正面采用已确认的重新生成原图，侧背视图按该图生成并等比排列。
 
 
 来源：白底男角18人 · 07
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. dusty pink short curtain hair, red irises, black wide crewneck; fine mauve ink and soft flat colors. Complete outfit with washed black straight jeans and black low sneakers. One vertical full-length neutral straight-on standing portrait with arms at sides. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Create ONE finished white background full-length frontal character illustration at full native detail. Reference 1 is the EXACT clothing template: match its casual cut, volume, fine matte material rendering, tonal softness, pocket construction and folds throughout. Study that specific hoodie: rounded dropped shoulder into roomy bent sleeves, low broad hood folded back around neck, dark chocolate washed heavy cotton jersey, open V exposing navy grey-trim sport shirt, zipper joins just below crossed wrists, ribbed waistband, two diagonal-entry front pockets with curved seam lines, soft asymmetric bunches on stomach and above waist. Arms crossed in its easy pose. Match the loose taupe trousers in image 1, with the same deep soft folds dropping from hips, relaxed volume, fabric collapsing diagonally over shoe uppers at ankles, understated shaded weave and realistic black shoes. Plain square-buckle belt with clean loops, no dangling ornament. Reference 2 is ONLY a body proportion guide: keep exactly its crown-to-chin relative to stature, waist height, moderate inseam and leg length; use it for skeleton only. Dress these proportions with reference 1's clothing silhouette and fabric, scaling cloth to land at these joints. Reference 3 is original face identity and quality guide: dusty pink tousled fringe, narrow red irises, pale skin, delicate sharp eyes and refined facial shading. Crisp original-quality illustration, full body including soles, centered tall portrait white field. No text or panels. Make the clothing read as softly draped, detailed and worn-in as reference 1, not flattened or stiff.
 
 生成依据：
 imports/white-male18-20261201/receipts/07-full_body.json
