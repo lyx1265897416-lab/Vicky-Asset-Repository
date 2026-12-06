@@ -1,21 +1,21 @@
 ﻿灰金蓝瞳·黑色战术服 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-05
 
 文生图提示词：
-fine ink cel shading. ash blond long bangs, ice-blue eyes, fitted black high-neck technical uniform with chest harness and buckle. black utility trousers tucked into black lace-up boots. Front, strict side profile and rear aligned full-length views.
+Create a crisp landscape full-length orthographic turnaround of exactly the adult athletic ash-blond man in first reference. Left exact FRONT, middle true left-facing 90 degree PROFILE, right true BACK. First reference is the approved FINAL revised leg length: keep exactly the crown-to-chin scale, head-to-neck-to-shoulder relationship, clearly visible bare neck above low black collar, broad athletic upper body, long balanced femur and tibia, unchanged natural boot size. All three figures aligned crown, shoulders, waist, hips, knee panel, trouser cuffs and boot soles. Second reference supplies precise facial style, angular jaw, blue irises, individual ink hair lines, brow and lip details. Neutral calm upright, arms relaxed at sides, bare empty hands. Black fitted long sleeved technical top, low black collar, two padded black shoulder straps with the single horizontal front buckle above chest, rear shoulder straps lying naturally on back, black utility belt, black cargo trousers with one flap pocket per outer thigh and structured knees, cuffs at top of black calf-height lace-up boots with cleated soles. Match the exact approved ref 1 garment cut and physique. Distinguish black textile, matte straps and leather with controlled highlights like ref 1. No added gear, no lettering, no props, no extra portraits. Entire hair and soles visible with margin on pure white; three independent, nonoverlapping figures all same height and eye level.
 
-以本角色正面身份母版为准。
+以腿长修订版定稿校准头颈肩关系、裤腿与靴底位置，面部以角色正视母版为准。
 
 
 来源：白底男角18人 · 00
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. fine ink cel shading. ash blond long bangs, ice-blue eyes, fitted black high-neck technical uniform with chest harness and buckle. Lower outfit: black utility trousers tucked into black lace-up boots. Wide horizontal full-body turnaround sheet of precisely three complete equal-height figures in one row: perfectly frontal, strict side profile facing right, and exact rear. Second input is the canonical full-length figure and wardrobe. Replicate its proportions, outfit length, colors and shoes. Keep 7.6-8 head-length body proportions. Arms down, all hair and all shoes fully in frame. Matched scale and baseline. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Create a crisp landscape full-length orthographic turnaround of exactly the adult athletic ash-blond man in first reference. Left exact FRONT, middle true left-facing 90 degree PROFILE, right true BACK. First reference is the approved FINAL revised leg length: keep exactly the crown-to-chin scale, head-to-neck-to-shoulder relationship, clearly visible bare neck above low black collar, broad athletic upper body, long balanced femur and tibia, unchanged natural boot size. All three figures aligned crown, shoulders, waist, hips, knee panel, trouser cuffs and boot soles. Second reference supplies precise facial style, angular jaw, blue irises, individual ink hair lines, brow and lip details. Neutral calm upright, arms relaxed at sides, bare empty hands. Black fitted long sleeved technical top, low black collar, two padded black shoulder straps with the single horizontal front buckle above chest, rear shoulder straps lying naturally on back, black utility belt, black cargo trousers with one flap pocket per outer thigh and structured knees, cuffs at top of black calf-height lace-up boots with cleated soles. Match the exact approved ref 1 garment cut and physique. Distinguish black textile, matte straps and leather with controlled highlights like ref 1. No added gear, no lettering, no props, no extra portraits. Entire hair and soles visible with margin on pure white; three independent, nonoverlapping figures all same height and eye level.
 
 生成依据：
 imports/white-male18-20261201/receipts/00-body_turnaround.json

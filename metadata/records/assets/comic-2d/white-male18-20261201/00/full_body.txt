@@ -1,21 +1,21 @@
 ﻿灰金蓝瞳·黑色战术服 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：887 × 1774
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+图像尺寸：950 × 1655
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-05
 
 文生图提示词：
-fine ink cel shading. ash blond long bangs, ice-blue eyes, fitted black high-neck technical uniform with chest harness and buckle. black utility trousers tucked into black lace-up boots. Complete tall standing frontal figure with natural long legs and matching footwear.
+Generate a new exceptionally crisp full-length front elevation of the identical ash-blond tactical-clothed adult man. FIRST reference is the approved starting point, specifically change only leg proportion. Make the inseam from crotch to sole roughly 8 percent longer relative to the upper body than in the first image. Lengthen femur and tibia in natural balance, knees still anatomically placed, pockets just below hips, boot shafts and feet original size. Extend the portrait canvas vertically to accommodate the added leg length, preserving head scale relative to shoulders, human neck length and visible skin below jaw above the low black collar, chest width, waist, torso length, relaxed arm length and symmetrical front standing pose. Hands alongside thighs, fingers relaxed, athletic physique. Use SECOND reference as the high-definition FACIAL master: same angular jaw, center-parted sandy ash-blond fringe with fine individual ink strands and dark roots, distinct icy blue irises and pupils under crisp heavy eyelid contours, fine brow and lip lines, faithfully match its controlled angular cel shading at highest native clarity. Match the outfit exactly: fitted black long-sleeve technical shirt, black shoulder straps and horizontal buckled chest strap, rectangular belt buckle, loose black thigh-pocket cargo pants, black knee panel trousers, black lace-up boots. White background, full hair and both soles completely visible with slim margins, one full-body character only, no type or inset. Redraw the knee panel and trouser folds thoughtfully for the longer legs. Keep eyes and face in precise sharp focus.
 
-以本角色正面身份母版为准。
+以腿长修订版定稿校准头颈肩关系、裤腿与靴底位置，面部以角色正视母版为准。
 
 
 来源：白底男角18人 · 00
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. fine ink cel shading. ash blond long bangs, ice-blue eyes, fitted black high-neck technical uniform with chest harness and buckle. Lower outfit: black utility trousers tucked into black lace-up boots. One single full-length figure, straight front-facing standing full-body, neutral expression; entire crown through both shoes, both arms down and both hands visible. Tall mature fashion figure, approximately 7.6-8 anatomical head-lengths tall, natural long legs and torso. Vertical portrait. Wear the specified trousers and footwear. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Generate a new exceptionally crisp full-length front elevation of the identical ash-blond tactical-clothed adult man. FIRST reference is the approved starting point, specifically change only leg proportion. Make the inseam from crotch to sole roughly 8 percent longer relative to the upper body than in the first image. Lengthen femur and tibia in natural balance, knees still anatomically placed, pockets just below hips, boot shafts and feet original size. Extend the portrait canvas vertically to accommodate the added leg length, preserving head scale relative to shoulders, human neck length and visible skin below jaw above the low black collar, chest width, waist, torso length, relaxed arm length and symmetrical front standing pose. Hands alongside thighs, fingers relaxed, athletic physique. Use SECOND reference as the high-definition FACIAL master: same angular jaw, center-parted sandy ash-blond fringe with fine individual ink strands and dark roots, distinct icy blue irises and pupils under crisp heavy eyelid contours, fine brow and lip lines, faithfully match its controlled angular cel shading at highest native clarity. Match the outfit exactly: fitted black long-sleeve technical shirt, black shoulder straps and horizontal buckled chest strap, rectangular belt buckle, loose black thigh-pocket cargo pants, black knee panel trousers, black lace-up boots. White background, full hair and both soles completely visible with slim margins, one full-body character only, no type or inset. Redraw the knee panel and trouser folds thoughtfully for the longer legs. Keep eyes and face in precise sharp focus.
 
 生成依据：
 imports/white-male18-20261201/receipts/00-full_body.json
