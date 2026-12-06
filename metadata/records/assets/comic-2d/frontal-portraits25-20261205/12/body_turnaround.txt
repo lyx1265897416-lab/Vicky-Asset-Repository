@@ -1,4 +1,4 @@
-﻿亚麻金中长发与蓝开衫 · 全身三视图
+﻿亚麻金中长发 · 冰蓝缎面礼服 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small linked silver earrings, powder-blue cardigan and black top; clean webtoon lines. straight charcoal jeans and black loafers.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Fine warm manhwa illustration of a woman with unadorned ash-blonde wavy hair, strapless ice-blue satin gown with asymmetrical ruffles and long train, white fur stole and matching pointed pumps. Empty hands at sides. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small 
 来源：白底正视角色25人 · 12
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small linked silver earrings, powder-blue cardigan and black top; clean webtoon lines. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create one high-resolution full body turnaround model sheet of the exact approved adult woman in the attached front master. White landscape sheet with three full-length equal-scale orthographic figures, from left to right: strict frontal, true right-facing profile, and strictly from behind. Ground baseline and crowns aligned, no foreshortening, all hair, heels and full length of trains inside frame and no overlap between views. Preserve ash beige blonde shoulder-length waves with fine bangs, absolutely no head or hair accessories, grey eyes, proportions, skin and the original fine manhwa illustration style. Replicate the ice-blue luminous satin strapless gown faithfully. Shallow draped cowl front, fitted waist, asymmetrical diagonal hip gathers, higher front skirt opening with cascading wide flounce revealing shins and silver ankle chains, long softly pooling rear train. Rear view shows a full-length continuous skirt back trailing behind the heels, clean fitted back bodice. Reproduce the white soft fur stole around both elbows with one longer end on her anatomical left, ribbon wrapped around her anatomical left forearm with trailing ends, silver armlet on anatomical right upper arm and bracelet on right wrist, icy neck ribbon and a small star pendant at front, pointed icy-blue pumps. Hands empty, down at her sides. Match front master identically across all views and keep the pale satin and white fur visibly distinct in finish. Give each view its own floor space to show train shape. Clean sharp detail, no headings or labels, no props.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/12-body_turnaround.json

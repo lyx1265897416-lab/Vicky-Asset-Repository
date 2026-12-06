@@ -1,4 +1,4 @@
-﻿亚麻金中长发与蓝开衫 · 正面全身
+﻿亚麻金中长发 · 冰蓝缎面礼服 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small linked silver earrings, powder-blue cardigan and black top; clean webtoon lines. straight charcoal jeans and black loafers.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with straight charcoal jeans and black loafers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with unadorned ash-blonde wavy hair, strapless ice-blue satin gown with asymmetrical ruffles and long train, white fur stole and matching pointed pumps. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small 
 来源：白底正视角色25人 · 12
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Beige ash-blond shoulder-length layers and parted bangs, clear gray eyes, small linked silver earrings, powder-blue cardigan and black top; clean webtoon lines. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with straight charcoal jeans and black loafers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Render ONE white-background full-length, straight-on front view character-library fashion illustration. First reference is the heroine: use her distinct ash-beige blonde layered hair with wispy parted fringe and softly waved ends a little below shoulders, grey eyes, exact face, complexion, calm neutral expression and clean fine, sharply resolved manhwa shading. Leave the hair completely unadorned. The second image is reference for outfit only. Dress this same adult heroine in the ice-blue satin strapless gown with shallow draped cowl neckline, fitted waist and diagonal gathered folds across hips, distinctive asymmetric knee-height front opening edged by cascading wide flounces down to a flared floor-length sweeping train behind. A soft white fur stole draped low around both elbows with a long hanging end. A narrow icy blue neck ribbon, fine silver star pendant, delicate silver upper arm jewelry, slender blue satin ribbons winding the forearm and trailing loosely, matching powder blue pointed high-heeled pumps with delicate silver chain detail. ABSOLUTELY NO headpieces, hairbands, stars in hair, ornaments, pins, clips, bows or tiara on the head. Keep original blonde hairstyle, not the black hair from garment reference. Proportion elegantly elongated especially in leg length, balanced natural head and shoulder width and clear shape of knees, same skin tone on face arms and legs. Neutral balanced stance facing directly ahead, relaxed arms near hips supporting stole at elbows, empty hands. Draw as a clean model-sheet front view at native high definition, finely resolved face and hair, luminous satin folds clearly distinct from fluffy matte white stole. Tall portrait frame with crown, both shoes, ruffled train ends all fully visible; white background, no magazine layout, typography, borders or lettering.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/12-full_body.json
