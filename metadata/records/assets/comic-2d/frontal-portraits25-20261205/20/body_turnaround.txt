@@ -7,15 +7,15 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure. charcoal straight jeans and black and white canvas sneakers.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+以附图作为唯一人设、画风、造型与比例母版，绘制角色库用的横版高清全身正交三视图。纯白底，无标题无文字无格线。一行三人，从左到右为严格正面、朝左的严格90度侧面、严格180度背面。同一个成年女性，同一站姿，双手自然放松垂下稍离身，两脚站稳。所有人物从发顶到完整黑鞋同高对齐，留小边距，脸与眼睛、发丝细节和参考同样清晰。严格保留浅香槟金层次长发碎刘海、暖棕眼细致五官、耳饰细银项链、灰蓝细肩带修身短背心胸口浅色抽象图案、腰间一线肌肤、深靛蓝前褶超宽松阔腿长裤裤脚自然堆叠遮住黑厚底系带鞋一部分。侧背面布料一致，背心背面纯灰蓝。保持参考的肩宽腰高腿长头大小，头部清晰，脸型一致。三人充分展开不重叠，尽量占满画面高度，精致半写实漫画角色设定。
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+正面采用已确认的重新生成原图，侧背视图按该图生成并等比排列。
 
 
 来源：白底正视角色25人 · 20
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+以附图作为唯一人设、画风、造型与比例母版，绘制角色库用的横版高清全身正交三视图。纯白底，无标题无文字无格线。一行三人，从左到右为严格正面、朝左的严格90度侧面、严格180度背面。同一个成年女性，同一站姿，双手自然放松垂下稍离身，两脚站稳。所有人物从发顶到完整黑鞋同高对齐，留小边距，脸与眼睛、发丝细节和参考同样清晰。严格保留浅香槟金层次长发碎刘海、暖棕眼细致五官、耳饰细银项链、灰蓝细肩带修身短背心胸口浅色抽象图案、腰间一线肌肤、深靛蓝前褶超宽松阔腿长裤裤脚自然堆叠遮住黑厚底系带鞋一部分。侧背面布料一致，背心背面纯灰蓝。保持参考的肩宽腰高腿长头大小，头部清晰，脸型一致。三人充分展开不重叠，尽量占满画面高度，精致半写实漫画角色设定。
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/20-body_turnaround.json
