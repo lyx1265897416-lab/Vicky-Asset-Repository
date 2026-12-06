@@ -1,21 +1,21 @@
-﻿银金碎发与玫瑰颈纹 · 全身三视图
+﻿银金碎发与玫瑰颈纹 · 黑色印花背心与水洗阔腿裤 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Silvery champagne waves swept over forehead, dark brows, muted pale eyes, large fine black botanical rose tattoo on neck, realistic glossy skin and hair, black jacket and open white shirt. tailored black trousers and sleek black leather ankle boots.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Silver-blond man with rose neck tattoos, narrow dark sunglasses, layered silver chains, fitted black racerback tank with calligraphy and back filigree, stud belt, wide acid-wash grey jeans and black-white shoes. Full-body front, left-facing profile, and rear on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的黑色印花背心与水洗阔腿裤造型和头身比例生成。
 
-
+以确认的全身正视图为参考，一次生成正面、侧面和背面的全身三视图。
 来源：白底正视角色25人 · 01
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Silvery champagne waves swept over forehead, dark brows, muted pale eyes, large fine black botanical rose tattoo on neck, realistic glossy skin and hair, black jacket and open white shirt. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create ONE landscape white-background high detail three-view turnaround sheet, exactly three aligned evenly spaced figures front, strict side profile facing left, and exact back. First image is authoritative for the exact man, costume, body and head proportions. Use second fashion design reference ONLY for garment details unseen in front: the silver-white ornamental cross filigree motif centered vertically on the upper and middle back of the racerback tank, the two seat patch pockets, small dark back label at the pants waist and wash. Preserve precisely the approved front image's relative shoulder span, long legs, narrow waist, head size, natural visible neck and athletic upper chest, in all three views at the same scale. Do not compress build. Keep the man's fine sculpted original face as sharp in front and side as possible, swept-back champagne silver blond textured short hair, narrow dark wrap sunglasses, identifiable black rose-and-leaf neck tattoos, layered silver chain and ankh pendant in front, black fitted rib tank with flowing white script along his own left front, studded black belt, oversized grey acid wash denim with elastic waist and black cursive lettering across front only, black and white shoes with stacked hems, empty relaxed bare hands. Keep jewelry physically consistent from behind, rear cross is printed fabric. White margins around all three silhouettes, true orthographic level views, no dramatic pose, no inset or caption, no text outside garment graphics, no frames. Polished high definition realism matching first portrait.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/01-body_turnaround.json

@@ -1,21 +1,21 @@
-﻿银金碎发与玫瑰颈纹 · 正面全身
+﻿银金碎发与玫瑰颈纹 · 黑色印花背心与水洗阔腿裤 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Silvery champagne waves swept over forehead, dark brows, muted pale eyes, large fine black botanical rose tattoo on neck, realistic glossy skin and hair, black jacket and open white shirt. tailored black trousers and sleek black leather ankle boots.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with tailored black trousers and sleek black leather ankle boots. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Silver-blond man with rose neck tattoos, narrow dark sunglasses, layered silver chains, fitted black racerback tank with calligraphy and back filigree, stud belt, wide acid-wash grey jeans and black-white shoes. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的黑色印花背心与水洗阔腿裤造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 01
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Silvery champagne waves swept over forehead, dark brows, muted pale eyes, large fine black botanical rose tattoo on neck, realistic glossy skin and hair, black jacket and open white shirt. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with tailored black trousers and sleek black leather ankle boots. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Precision LOCAL FACE DETAIL EDIT of IMAGE 1 for a finished full-length male character-library front view. IMAGE 1 controls the entire picture, outline, proportions, canvas and framing. Image 2 is the original face identity and sharpness benchmark only. Preserve exactly image 1's long-legged wide-shouldered silhouette, lean waist, belt height, crotch, hands, head size and neck length, chest fullness, outfit, detached empty hands naturally at sides, pose and position. Work at native high detail; delicately resolve his original face INSIDE the existing head silhouette. Keep narrow dark sunglasses on, same tint and shape. Restore reference 2's sculpted nose tip, distinct nostril margins, subtle cupid's bow, separated lips, soft chin contour and fine ash-blond temple and fringe strands. Crisp brows and sharply defined sunglass rims, natural skin detail and subtle anatomical shadows; same complexion, expression, lighting, no heavy outlines, blur, smoothing or sharpening halos. Preserve original rose tattoo on neck and silver hair, necklaces, black tank, acid wash pants. Do not globally regenerate the body. Keep crown, chin, shoulder line, belt, crotch, knee, feet at image 1 positions. Full figure from hair to shoes, one front view only, pure white background, highest possible native resolution, no inset, no change of scale.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/01-full_body.json
