@@ -1,4 +1,4 @@
-﻿冷灰瞳·细条纹西装 · 全身三视图
+﻿冷灰瞳 · 黑色盘发与深蓝套裙 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-06
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-06
 
 文生图提示词：
-Use image 1 for exact adult woman's face, hair, colors and original manhwa line/shading style. Image 2 is her definitive full-body design. One clean wide landscape orthographic full-body turnaround sheet, three equally tall standing figures strictly FRONT, true LEFT PROFILE and directly BACK (face completely hidden). Exactly same appearance and clothes in each, complete head-to-toe, level eye lines and ground, neutral stance, relaxed empty hands. Match second attached full-length figure's outfit, proportions, shoes and hems precisely. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. Keep earrings absent and shoulders uncluttered; plain pure white background, no lettering. Render all faces crisply.
+Fine warm manhwa illustration of a woman with glossy black updo, thin oval glasses, dark pearl earrings, fitted navy skirt suit, white shirt, charcoal tights and black pointed pumps. Empty hands at sides. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Use image 1 for exact adult woman's face, hair, colors and original manhwa line/
 来源：黑发西装四人 · 02
 
 原始生成提示词：
-Use image 1 for exact adult woman's face, hair, colors and original manhwa line/shading style. Image 2 is her definitive full-body design. One clean wide landscape orthographic full-body turnaround sheet, three equally tall standing figures strictly FRONT, true LEFT PROFILE and directly BACK (face completely hidden). Exactly same appearance and clothes in each, complete head-to-toe, level eye lines and ground, neutral stance, relaxed empty hands. Match second attached full-length figure's outfit, proportions, shoes and hems precisely. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. Keep earrings absent and shoulders uncluttered; plain pure white background, no lettering. Render all faces crisply.
+Character library production model sheet. Use ONLY the attached exact approved adult woman's front as the master. Create one landscape 3:2 white-background three-view full-body illustration, side by side: strict front, true 90-degree profile facing right, strict rear view. Same scale and slim feminine proportions, consistent hair crown, shoulders, button, hips, above-knee skirt hem, knees, heels and ground baseline. Preserve her exact refined facial features, pale grey eyes visible behind thin oval wire glasses, swept-back glossy black high twisted bun with the asymmetric loose curling lock at the temple, dark pearl drop earrings; fair skin, composed expression. Reproduce navy single-button fitted notched-lapel blazer with two flap pockets, pale blue-white open-collar shirt and visible white cuffs, matching above-knee navy pencil skirt, sheer charcoal tights and sleek black pointed stiletto pumps. Strictly no lanyard, handbag or additional accessory. Front should look precisely like the reference. Profile and rear extrapolate natural tailored jacket seams and modest rear skirt vent, correctly turned bun, glasses temples and earrings. Arms relaxed with empty hands down. Match clean detailed softly shaded fine illustration style, sharp face and fabric edges. Full hair and shoe soles inside frame in all views, equal spacing and small white margins. No captions, lettering or title.
 
 生成依据：
 imports/noir-suit-four-20261206/receipts/02-body_turnaround.json

@@ -1,4 +1,4 @@
-﻿冷灰瞳·细条纹西装 · 正面全身
+﻿冷灰瞳 · 黑色盘发与深蓝套裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-06
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-06
 
 文生图提示词：
-Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. One SINGLE full-length upright front-facing head-to-toe portrait. Show crown and both soles with a little margin. Hands naturally down, feet planted. Tall natural adult proportions, natural head size, detailed readable face. White #FFFFFF empty background, no captions, marks, logos or signatures.
+Fine warm manhwa illustration of a woman with glossy black updo, thin oval glasses, dark pearl earrings, fitted navy skirt suit, white shirt, charcoal tights and black pointed pumps. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Create a crisp white-background character library asset from the supplied approv
 来源：黑发西装四人 · 02
 
 原始生成提示词：
-Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Cool light gray eyes, glossy ink-black asymmetric length spilling over one shoulder, silver chains, charcoal pinstriped blazer with small silver lapel pin, white shirt. Matching charcoal pinstriped straight trousers and polished black almond-toe loafers. One SINGLE full-length upright front-facing head-to-toe portrait. Show crown and both soles with a little margin. Hands naturally down, feet planted. Tall natural adult proportions, natural head size, detailed readable face. White #FFFFFF empty background, no captions, marks, logos or signatures.
+Produce a single clean white-background full-length character-library front view of the adult woman in reference 1 wearing the outfit and styling of reference 2. Draw her at camera eye level, standing vertically upright facing directly forward; ref 2 is strongly foreshortened, translate the outfit into true straight-on elevation. Preserve the identity of ref 1: fine sharply drawn grey eyes with defined lashes, narrow elegant nose, specific jaw taper, fair complexion, deep muted rose lips, calm direct gaze, refined crisp fine-line manhwa shading. Style her existing glossy black hair in reference 2's softly twisted updo with swept curled face-framing locks. Thin oval wire-rim glasses low enough to see both eyes, dark pearl drop earrings. Dress her in midnight navy neatly fitted tailored blazer with lapels, clean pale blue-white open collar shirt, matching above-knee pencil skirt, equal tone sheer charcoal hosiery and sleek black pointed-toe pumps. Match ref 2's tailored shoulder-to-waist-to-hip silhouette. For anatomy use the user's established elegant female model-sheet proportions: naturally scaled head, well-defined shoulders, anatomical waist, balanced torso, long slender legs with clear knees and proportionate feet. About 7.7 to 8 heads tall measuring anatomical skull, not bun, enough leg length without miniaturizing the face; no exaggerated overhead perspective. Arms down at sides, both hands empty. Show full hair bun and both heels with small white margins in a tall portrait composition. Precise full native resolution detailing of the same character as ref 1. No typography, no background objects or handbag.
 
 生成依据：
 imports/noir-suit-four-20261206/receipts/02-full_body.json
