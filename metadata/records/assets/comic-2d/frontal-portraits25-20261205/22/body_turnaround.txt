@@ -1,4 +1,4 @@
-﻿墨黑层次发与银色圆环 · 全身三视图
+﻿墨黑层次发与银色圆环 · 深蓝收腰上衣与低腰条纹喇叭裤 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Distinct retro graphic black ink silhouettes, very limited flat peach/gray palette, shoulder-length feathered jet-black layers with flipped ends, rounded gray eyes, simple gray top and hoop earrings. dark charcoal straight jeans and black low tops in flat ink style.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Crisp manga illustration of an adult woman with feathered black hair, grey eyes and silver hoop earrings, fitted petrol-blue jacket over burgundy lace, low-rise indigo pinstriped flare jeans and pointed black shoes. Full-body front, left-facing profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Distinct retro graphic black ink silhouettes, very limited flat peach/gray palet
 来源：白底正视角色25人 · 22
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Distinct retro graphic black ink silhouettes, very limited flat peach/gray palette, shoulder-length feathered jet-black layers with flipped ends, rounded gray eyes, simple gray top and hoop earrings. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create the high-quality full-body character turnaround sheet of the exact adult woman in the approved reference. Wide white sheet with three individual full-length figures left to right: exact front, true 90-degree side profile facing left, straight back. Keep reference's latest subtly smaller head and hair volume relative to shoulders, same approx seven-head adult feminine figure, neck, waistline, crotch, knee height, long legs and feet on common baseline. Faces sharply inked, same manga style, black layered flipped-out shag and bangs reaching chest in two front locks, cool grey eyes, slim silver hoops. Dark petrol blue stiff collar, shaped shoulders, fitted long sleeves with turned cuffs, tailored seamed fitted jacket opening to a split hem, small sliver bare midriff, burgundy lace inset and drop pendant, low-rise pinstriped indigo flare jeans, black pointed shoes. Preserve front outfit exactly; natural matching back construction with rear jeans pockets. Neutral stance with arms down, aligned standing height in all three views, face clear especially front and profile. Complete hair and shoe tips with modest margins, no perspective, no text, no extra heads or props.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/22-body_turnaround.json

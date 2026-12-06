@@ -1,13 +1,13 @@
-﻿墨黑层次发与银色圆环 · 正面全身
+﻿墨黑层次发与银色圆环 · 深蓝收腰上衣与低腰条纹喇叭裤 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：1026 × 1533
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Distinct retro graphic black ink silhouettes, very limited flat peach/gray palette, shoulder-length feathered jet-black layers with flipped ends, rounded gray eyes, simple gray top and hoop earrings. dark charcoal straight jeans and black low tops in flat ink style.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with dark charcoal straight jeans and black low tops in flat ink style. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Crisp manga illustration of an adult woman with feathered black hair, grey eyes and silver hoop earrings, fitted petrol-blue jacket over burgundy lace, low-rise indigo pinstriped flare jeans and pointed black shoes. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Distinct retro graphic black ink silhouettes, very limited flat peach/gray palet
 来源：白底正视角色25人 · 22
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Distinct retro graphic black ink silhouettes, very limited flat peach/gray palette, shoulder-length feathered jet-black layers with flipped ends, rounded gray eyes, simple gray top and hoop earrings. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with dark charcoal straight jeans and black low tops in flat ink style. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+One tiny precise proportional correction to the supplied finished front view. Reduce the size of the head (whole skull, jaw, face, and surrounding crown hair mass) uniformly by only about 3 percent relative to her existing shoulders, scaling around the junction of neck and jaw. Keep same facial features, eyes, bangs, hair shape and ends, hoops and expression, crisp fine manga linework and full face detail. The change should be barely perceptible, modestly smaller head. Preserve existing anatomy below jaw including the exact same neck length, shoulder width, hips, arm and leg lengths, both feet, outfit, color, white background, front stance. No new design, no change in framing, no zoom. Same one full-length image, both shoe tips fully visible.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/22-full_body.json
