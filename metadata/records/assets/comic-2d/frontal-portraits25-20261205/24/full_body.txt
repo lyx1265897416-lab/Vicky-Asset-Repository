@@ -2,20 +2,20 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：941 × 1672
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long ash beige layers with curtain fringe and loose forelock, warm brown eyes, fine delicate lashes, black simple neckline; defined economical linework and flat neutral shading. smoky grey straight trousers and black loafers.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with smoky grey straight trousers and black loafers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Adult woman with long loose ash-blonde hair and warm brown eyes, no headwear. Tailored ivory pinstripe blazer and matching high-waist slit skirt, black lace bustier, layered gold sunburst pendant, black leather gloves, sheer charcoal tights, pointed black patent heels. White background, fine crisp anime linework. Use the original frontal image for face, loose hairstyle and rendering, and the outfit reference for long-legged proportions and styling. One front full-length view.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+提示词按定稿画面整理。正面全身图锁定角色造型，三视图沿用同一造型。
 
 
 来源：白底正视角色25人 · 24
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long ash beige layers with curtain fringe and loose forelock, warm brown eyes, fine delicate lashes, black simple neckline; defined economical linework and flat neutral shading. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with smoky grey straight trousers and black loafers. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Adult woman with long loose ash-blonde hair and warm brown eyes, no headwear. Tailored ivory pinstripe blazer and matching high-waist slit skirt, black lace bustier, layered gold sunburst pendant, black leather gloves, sheer charcoal tights, pointed black patent heels. White background, fine crisp anime linework. Use the original frontal image for face, loose hairstyle and rendering, and the outfit reference for long-legged proportions and styling. One front full-length view.
 
 生成依据：
-imports/frontal-portraits25-20261205/receipts/24-full_body.json
+imports/frontal-portraits25-20261205/24-ivory-pinstripe/sources.json
