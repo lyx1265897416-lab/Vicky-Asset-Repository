@@ -1,4 +1,4 @@
-﻿蜜金偏分长发与黑高领 · 正面全身
+﻿蜜金长卷发 · 黑色长大衣与蕾丝短裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long voluminous honey-blonde side-part wave, clear blue eyes, black high neck, tiny gold pendant. Preserve warm painterly hair highlights and sophisticated stylized shading. black tailored straight trousers and polished ankle boots.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black tailored straight trousers and polished ankle boots. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with long honey-blonde waves, a fitted black lace mini dress, open black overcoat, sheer black tights and pointed heeled boots. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Long voluminous honey-blonde side-part wave, clear blue eyes, black high neck, t
 来源：白底正视角色25人 · 15
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long voluminous honey-blonde side-part wave, clear blue eyes, black high neck, tiny gold pendant. Preserve warm painterly hair highlights and sophisticated stylized shading. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black tailored straight trousers and polished ankle boots. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+A corrected final high resolution single full-body fashion character front elevation in tall 2:3 portrait, white background. EDIT FIRST IMAGE, image 2 is the identity and native-detail standard only. Essential specific visible edit: REDUCE the entire anatomical head, face and upper blonde hair mass by about 6% in BOTH width and height about the jaw base, relative to the existing shoulders. The result should have slightly more white clearance above the crown; do not zoom in, rescale torso or widen the shoulders to compensate. Keep a naturally proportionate neck, gradual transitions of long waves flowing onto shoulders, same person and same facial geometry within slightly smaller head. Re-render at full native detail, clean precise individual lashes, blue irises, brows, honey-blonde hair highlights and fine flyaways, intact fine drawn linework of second reference. Strong fine detail and material definition even at face scale. Retain the first image's exact body size, black open tailored long wool coat, flower-patterned lace fitted mini dress, slim black belt and rectangular buckle, matching sheer black tights, pointed black leather boots, stance and empty hands. Match original illustration quality; no blur, sharpening haloes, soft-focus filters, props, text or borders. Whole figure, both feet and crown inside the canvas.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/15-full_body.json
