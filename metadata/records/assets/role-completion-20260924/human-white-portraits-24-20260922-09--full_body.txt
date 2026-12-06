@@ -1,23 +1,21 @@
-﻿白底角色 09 · 棕发浅绿开衫 · 单人全身照
+﻿白底角色 09 · 棕发条纹针织与灯笼裙 · 全身正视图
 生图模型：内置 ImageGen（具体模型版本未披露）
-生成日期：2026-11-27
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-11-27
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Finely detailed white studio character-library image preserving the original realistic photographic or rendered character style. Identity: The exact woman in the original face and fullbody references, same facial structure, eyes, nose, mouth, complexion and makeup; Long chestnut softly wavy hair with wispy forehead strands Outfit: Fine cream and dark-brown horizontally striped high turtleneck layered with matching striped button cardigan, relaxed sleeves. Rich cocoa brown gathered balloon midi skirt, naturally voluminous rounded hem ending mid-calf, dark brown rib socks and brown hiking boots with furry ankle cuffs and chunky soles. No earmuffs or bag. One complete strictly frontal full-length portrait, level head and shoulders, gaze forward, empty hands at sides, entire hair and shoe soles visible. Tall natural proportions guided by the user-approved black halter outfit reference: higher waist and hips, compact balanced torso, visibly longer thighs and calves. Natural balanced thighs, calves, head, shoulders and feet. Bright even neutral light, crisp skin, eyes, hair, fabrics, seams, shoes; subtle floor shadow. No bags, handheld objects, UI, text, watermark, blur or anatomical distortion.
+Photorealistic chestnut-haired woman in brown and cream striped knit turtleneck cardigan, chocolate balloon midi skirt, brown socks and fur-trimmed lace-up winter boots. White background, empty hands. Straight-on full-length photograph with slightly smaller head, slightly higher waist, and subtly longer legs.
 
-Fresh generation from original character identity and supplied outfit; standalone text prompt reconstructed from output, exact face reproduction from text alone not verified.
+条纹针织与灯笼裙比例微调版，以确认的全身正视图统一三视图比例。
 
 
-来源：/Users/vicky/Documents/waku内容/vicky-character-library/imports/white-24-approved-replacement-20261109/events/human-white-portraits-24-20260922-09--full_body.json
+来源：imports/white-portraits-24-20260922/09-striped-balloon/sources.json
 
-本轮实际带参考图生成提示词
-Generate a FRESH photorealistic studio full-length character portrait, 1024x1536 portrait composition. Reference 1 is the original person, reference 3 is the exact face identity. Reference 2 ONLY supplies clothing. Reference 4 is the user's APPROVED BODY PROPORTIONS, use it actively: natural tall long-legged figure, higher hip/waist, compact balanced torso, long thighs AND calves, normal head size, around 7.5 heads, never stretched or exaggerated. Preserve the EXACT identity of reference 3, facial shape, eye/nose/lip proportions, skin tone and makeup. Preserve original hairstyle: Long chestnut softly wavy hair with wispy forehead strands. Dress her in Fine cream and dark-brown horizontally striped high turtleneck layered with matching striped button cardigan, relaxed sleeves. Rich cocoa brown gathered balloon midi skirt, naturally voluminous rounded hem ending mid-calf, dark brown rib socks and brown hiking boots with furry ankle cuffs and chunky soles. No earmuffs or bag. Reproduce clothing construction, textures, layers, colors faithfully. Entire figure strictly straight front view, head fully upright, horizontal eyes, level shoulders and pelvis, torso square to camera, weight equal on two straight legs, both feet parallel and equally forward, arms hanging naturally at sides, empty visible hands. One person centered, entire crown to soles with small white margins, clean white seamless studio, soft contact shadow, crisp clear eyes/hair/fabric/stitching/footwear, native high detail. No hats, head accessories, earmuffs, handbag, handheld objects, phone, text, watermark, collage, crooked head, body twist, crossed legs, contrapposto. Reference 4 controls body proportions, not the reference 2 model's stance. Fresh complete render, no stretching or enlargement of an old image.
+成图与视角说明
+Photorealistic chestnut-haired woman in brown and cream striped knit turtleneck cardigan, chocolate balloon midi skirt, brown socks and fur-trimmed lace-up winter boots. White background, empty hands. Straight-on full-length photograph with slightly smaller head, slightly higher waist, and subtly longer legs.
 
 生成依据：
-imports/wardrobe-twelve-20261127/receipts/balloon-full_body.json
-imports/wardrobe-twelve-20261127/authorization.json
-imports/wardrobe-twelve-20261127/visual-review.json
+imports/white-portraits-24-20260922/09-striped-balloon/sources.json
