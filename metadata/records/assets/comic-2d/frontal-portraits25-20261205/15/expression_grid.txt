@@ -1,0 +1,21 @@
+﻿蜜金偏分长发与黑高领 · 九宫格表情
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1254 × 1254
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Long voluminous honey-blonde side-part wave, clear blue eyes, black high neck, tiny gold pendant. Preserve warm painterly hair highlights and sophisticated stylized shading.  Square 3 by 3 contact sheet, precisely NINE separate frontal head-and-shoulder portraits at eye level. Row 1: neutral closed mouth, happy genuine smile, open-mouthed surprise. Row 2: sadness, controlled anger, worry. Row 3: playful clear one-eye wink, skeptical raised eyebrow, focused determination. Keep face identity, crown and hair shape, head scale, neckline and baseline consistent. All eyes frontal except the single winking eyelid. Plain white gutters, no words, no borders.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 15
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long voluminous honey-blonde side-part wave, clear blue eyes, black high neck, tiny gold pendant. Preserve warm painterly hair highlights and sophisticated stylized shading. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Square 3 by 3 contact sheet, precisely NINE separate frontal head-and-shoulder portraits at eye level. Row 1: neutral closed mouth, happy genuine smile, open-mouthed surprise. Row 2: sadness, controlled anger, worry. Row 3: playful clear one-eye wink, skeptical raised eyebrow, focused determination. Keep face identity, crown and hair shape, head scale, neckline and baseline consistent. All eyes frontal except the single winking eyelid. Plain white gutters, no words, no borders.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/15-expression_grid.json

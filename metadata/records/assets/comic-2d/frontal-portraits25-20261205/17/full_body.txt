@@ -1,0 +1,21 @@
+﻿暖金长卷与黑色细肩带 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Full softly waved vanilla blond hair, long lashes, warm muted eyes and golden skin, simple black sleeveless neckline; preserve the warm flat illustrative style under clean white backdrop. black sleeveless midi dress and black slender-heeled sandals.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black sleeveless midi dress and black slender-heeled sandals. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 17
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Full softly waved vanilla blond hair, long lashes, warm muted eyes and golden skin, simple black sleeveless neckline; preserve the warm flat illustrative style under clean white backdrop. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black sleeveless midi dress and black slender-heeled sandals. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/17-full_body.json

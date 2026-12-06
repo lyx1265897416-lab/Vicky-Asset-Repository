@@ -1,0 +1,21 @@
+﻿浅金层次发与赤褐眼睛 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure. charcoal straight jeans and black and white canvas sneakers.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 20
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/20-body_turnaround.json

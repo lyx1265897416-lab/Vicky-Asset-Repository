@@ -1,0 +1,21 @@
+﻿浅金层次发与赤褐眼睛 · 正面平视
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1086 × 1448
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure. Neutral eye-level front identification portrait, white background.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 20
+
+原始生成提示词：
+Create a NEW single official character front portrait of precisely the main person in this ONE reference. Keep the character's exact recognizable facial features, facial structure, original character-specific art style, brushwork or line quality, proportions, rendering, color handling and texture. Reconstruct the face truly straight-on from the pictured angle: camera exactly at pupil height, face and chest square to camera, balanced equal cheek widths, centered nose and chin, both eyes at the same height, gaze straight into lens, level shoulders. Calm blank expression, lips together naturally, relaxed brow and jaw, absolutely no smile or coy tilt. Clean isolated solid pure white #ffffff background extending to edges, no scenery, gradient, type, graphics, watermark, sidekick or second figure. Professional studio ID portrait framing, tall 4:5 portrait (3:4 acceptable), head and upper chest, enough room to include the ENTIRE hairstyle silhouette. Generous white clearance at top and sides, preserve crown shape, all flyaways, buns, ponytail and hair ends; for long hair bring lengths to front and widen bust crop as needed to fit hair tips while keeping face legible. Eye definition crisp. Arms and hands below frame, no props. Use clothing consistent with this person; tidy the neckline. Keep their distinctive existing hair color, iris hue, and recognizable hairstyle; only small grooming refinements as needed for both eyes to show.  Pale champagne layered hair, light side bangs, copper-red eyes, tiny silver piercings, silver chain and layered white and black top. Preserve pencil hatching and subtle paper-like texture on figure.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/20-front.json

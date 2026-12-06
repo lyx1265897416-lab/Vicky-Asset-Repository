@@ -1,0 +1,21 @@
+﻿银白长波浪与黑翻领 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Softly waved long silver-blond hair, center part, gray-green eyes, black lapel, warm restrained cel-shaded planes, preserve natural light color contrast. black wide-leg tailored trousers and black flats.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black wide-leg tailored trousers and black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 09
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Softly waved long silver-blond hair, center part, gray-green eyes, black lapel, warm restrained cel-shaded planes, preserve natural light color contrast. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black wide-leg tailored trousers and black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/09-full_body.json

@@ -1,0 +1,21 @@
+﻿米金长直发与白色上衣 · 脸部三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：2172 × 724
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors.  Horizontal strip of exactly THREE equally sized separate head and shoulder portraits in order: pure frontal looking at viewer, strict 90 degree profile nose pointing right, direct back with no face showing. Same collar and hair length, crown fully visible in every view, matching neutral expressions and scale. All hair contained in each panel.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 19
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Horizontal strip of exactly THREE equally sized separate head and shoulder portraits in order: pure frontal looking at viewer, strict 90 degree profile nose pointing right, direct back with no face showing. Same collar and hair length, crown fully visible in every view, matching neutral expressions and scale. All hair contained in each panel.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/19-face_turnaround.json

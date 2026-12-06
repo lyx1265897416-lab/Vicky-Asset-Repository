@@ -1,0 +1,21 @@
+﻿米金长直发与白色上衣 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors.  Horizontal 3-column 2-row model sheet of exactly SIX head-and-shoulder portraits. Top row: frontal, three-quarter nose left, strict left profile. Bottom row: three-quarter nose right, strict right profile, direct back of head. Keep equal head size, white margins, complete hair crowns, calm neutral face, anatomically consistent jewelry.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 19
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Light wheat-blonde straight lengths, curved straight fringe, warm hazel eyes and cream blouse with small pendant, preserve economical line and flat warm colors. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Horizontal 3-column 2-row model sheet of exactly SIX head-and-shoulder portraits. Top row: frontal, three-quarter nose left, strict left profile. Bottom row: three-quarter nose right, strict right profile, direct back of head. Keep equal head size, white margins, complete hair crowns, calm neutral face, anatomically consistent jewelry.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/19-head_angles.json

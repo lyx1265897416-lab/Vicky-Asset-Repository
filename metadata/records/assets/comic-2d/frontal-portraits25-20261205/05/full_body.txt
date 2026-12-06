@@ -1,0 +1,21 @@
+﻿银黑背头与黑色正装 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Swept-back black hair with distinct silver highlights and lone curved forelock, cool gray eyes, black sartorial layers. Preserve original crisp high-contrast monochrome manhwa rendering and sharp structure. pressed charcoal suit trousers and black plain-toe Oxfords.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with pressed charcoal suit trousers and black plain-toe Oxfords. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+正面头像锁定人物身份，全身正视图锁定全身造型。
+
+
+来源：白底正视角色25人 · 05
+
+原始生成提示词：
+Use the supplied front portrait as exact identity and illustration/photography technique master. One adult man. Swept-back black hair with distinct silver highlights and lone curved forelock, cool gray eyes, black sartorial layers. Preserve original crisp high-contrast monochrome manhwa rendering and sharp structure. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with pressed charcoal suit trousers and black plain-toe Oxfords. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+
+生成依据：
+imports/frontal-portraits25-20261205/receipts/05-full_body.json
