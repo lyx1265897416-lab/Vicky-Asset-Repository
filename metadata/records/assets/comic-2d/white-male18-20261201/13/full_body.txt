@@ -1,21 +1,21 @@
-﻿蓝瞳黑发·黑色圆领 · 正面全身
+﻿蓝瞳黑发·黑色圆领 · 炭灰运动夹克 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：946 × 1663
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词整理日期：2026-12-05
 
 文生图提示词：
-loose penciled lines and warm flat shading. messy black fringe, vivid blue eyes, warm tan complexion, black crewneck tee. charcoal jeans and black canvas shoes. Complete tall standing frontal figure with natural long legs and matching footwear.
+Localised precision edit to this particular supplied drawing, the approved eight-head body base. Treat the supplied image as the canvas itself. Match its exact original framing, pixel aspect ratio, resolution and white margins. Make ONE almost imperceptible change: uniformly scale the existing head including facial features, ears and hair to 102% of its present width and height, anchored at the middle of the chin so the neck-to-jaw junction stays in place. On a 190-pixel-wide head this is only about TWO pixels farther out on each side. Preserve the exact hairstyle, expression, original black ink edges and blue eyes. Do not reinterpret the face. Everything below the jaw and outside the tiny head region should be copied identically from the supplied image. In particular keep same body height, shoulder span, actual jacket shape and folds including shoulders taper, strap placement and angle, cuffs and hem, big shorts width and precise below-knee hem, drawstrings, legs, calves, socks, hands, boxing shoes and laces, and clear original line rendering. No global redrawing or resizing, no changes of fabric, contrast, colors, detail, margins or pose. Return the complete edited portrait, not a close-up.
 
-以本角色正面身份母版为准。
+以头肩比例微调后的正面定稿为准。
 
 
-来源：白底男角18人 · 13
+来源：白底男角18人 · 13 · 炭灰运动夹克
 
 原始生成提示词：
-Create a polished character library production reference image from the attached confirmed character portrait. Rigorously preserve the exact face, age, hairstyle, eyes, skin tone, wearable accessories, collar/clothes, palette, original medium, shading, stroke weight and style of THIS character. loose penciled lines and warm flat shading. messy black fringe, vivid blue eyes, warm tan complexion, black crewneck tee. Lower outfit: charcoal jeans and black canvas shoes. One single full-length figure, straight front-facing standing full-body, neutral expression; entire crown through both shoes, both arms down and both hands visible. Tall mature fashion figure, approximately 7.6-8 anatomical head-lengths tall, natural long legs and torso. Vertical portrait. Wear the specified trousers and footwear. Seamless solid pure white #FFFFFF background throughout (including all margins and negative space). No background shadows, props, captions, borders, lettering, watermarks or color swatches. Match the original even when it is drawn in monochrome. Single character identity in every view.
+Localised precision edit to this particular supplied drawing, the approved eight-head body base. Treat the supplied image as the canvas itself. Match its exact original framing, pixel aspect ratio, resolution and white margins. Make ONE almost imperceptible change: uniformly scale the existing head including facial features, ears and hair to 102% of its present width and height, anchored at the middle of the chin so the neck-to-jaw junction stays in place. On a 190-pixel-wide head this is only about TWO pixels farther out on each side. Preserve the exact hairstyle, expression, original black ink edges and blue eyes. Do not reinterpret the face. Everything below the jaw and outside the tiny head region should be copied identically from the supplied image. In particular keep same body height, shoulder span, actual jacket shape and folds including shoulders taper, strap placement and angle, cuffs and hem, big shorts width and precise below-knee hem, drawstrings, legs, calves, socks, hands, boxing shoes and laces, and clear original line rendering. No global redrawing or resizing, no changes of fabric, contrast, colors, detail, margins or pose. Return the complete edited portrait, not a close-up.
 
 生成依据：
-imports/white-male18-20261201/receipts/13-full_body.json
+imports/white-male18-20261201/13-track-jacket-20261205/sources.json
