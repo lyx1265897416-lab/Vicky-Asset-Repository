@@ -1,4 +1,4 @@
-﻿紫黑齐刘海长发 · 正面全身
+﻿紫黑齐刘海长发 · 拉链外套与牛仔短裤 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveless dark vest and white stand collar, original restrained cel-shaded style. tailored black A-line midi skirt and black low-heeled pumps.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with tailored black A-line midi skirt and black low-heeled pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with long dark plum hair and bangs, a fitted indigo zip jacket, frayed graphite denim shorts, silver chain details, white socks and tall black slouch buckle boots. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveles
 来源：白底正视角色25人 · 06
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveless dark vest and white stand collar, original restrained cel-shaded style. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with tailored black A-line midi skirt and black low-heeled pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Precision localized anatomy adjustment of this approved front view. Deliver at the reference image's full native 1024x1536 portrait resolution with its crisp face and drawing detail. Change only leg length a TINY amount: keep the entire image from crown through shorts fixed in position and scale, preserve the exact face, upper body, clothes, hair, hands and hips. Slightly shorten the long leg silhouette by approximately 2–3% of hip-to-sole length (around 18–22 pixels total on this 1536 high canvas). Take most of this out of exposed upper leg, a little from exposed shin, raising knees slightly and shifting both boots up together, preserving boot design, exact shaft dimensions and foot size. Result shows just a little more blank margin below the soles; no zooming back in to fill it. Both legs symmetric in length. Re-render localized anatomy naturally rather than vertically squeezing or rescaling the illustration. Maintain pixel-sharp original lash, iris, fringe, chain, fabric, zipper and buckle detail, no smoothing, no lossy artifacts, no change of complexion or shading. Same sharp full-resolution artwork, elegant standing pose, white ground, no labels.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/06-full_body.json

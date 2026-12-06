@@ -1,4 +1,4 @@
-﻿紫黑齐刘海长发 · 全身三视图
+﻿紫黑齐刘海长发 · 拉链外套与牛仔短裤 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveless dark vest and white stand collar, original restrained cel-shaded style. tailored black A-line midi skirt and black low-heeled pumps.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Fine warm manhwa illustration of a woman with long dark plum hair and bangs, a fitted indigo zip jacket, frayed graphite denim shorts, silver chain details, white socks and tall black slouch buckle boots. Empty hands at sides. Full-body front, right profile, and rear on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveles
 来源：白底正视角色25人 · 06
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Long smooth black-plum hair and thick short fringe, dusky violet eyes, sleeveless dark vest and white stand collar, original restrained cel-shaded style. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create one high definition full-body three-view orthographic character turnaround based only on this approved final front master. White landscape 3:2, three equally scaled full-length figures in order FRONT, exact 90-degree right-facing profile, and rear. Match EXACTLY the approved proportions, particularly the revised leg length; do not elongate legs. Align crown, crotch, knees, sock tops, boot cuffs and soles across all three views. Preserve her grey-violet eyes, wispy straight bangs and dark plum hair to hips, finely detailed face and clean manhwa rendering. Replicate the deep midnight indigo fitted zip front jacket, flared open collar, small visible light camisole, zipped chest pockets, chains on wearer's left chest, black choker and silver cross pendant, grey frayed denim cutoffs with chain on right hip, tied dark scarf on LEFT hip, white gathered socks and dark slouch boots with upper calf buckle and asymmetric ankle belts. Correct placement from each angle. Keep rear hair softly covering the jacket back and expose shorts hem and boot details. Front stance and face exactly like reference. Hands empty and relaxed at sides. Crisp native resolution, full hair and both shoe tips within frame, small clean margins, no text or design callouts.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/06-body_turnaround.json
