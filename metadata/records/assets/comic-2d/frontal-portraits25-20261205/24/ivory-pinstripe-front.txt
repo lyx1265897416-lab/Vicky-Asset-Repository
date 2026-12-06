@@ -1,0 +1,21 @@
+﻿灰金长发 · 白色细条纹西装与开衩长裙 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-05
+时区：America/Los_Angeles
+图像尺寸：941 × 1672
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-05
+
+文生图提示词：
+Adult woman with long loose ash-blonde hair and warm brown eyes, no headwear. Tailored ivory pinstripe blazer and matching high-waist slit skirt, black lace bustier, layered gold sunburst pendant, black leather gloves, sheer charcoal tights, pointed black patent heels. White background, fine crisp anime linework. Use the original frontal image for face, loose hairstyle and rendering, and the outfit reference for long-legged proportions and styling. One front full-length view.
+
+提示词按定稿画面整理。正面全身图锁定角色造型，三视图沿用同一造型。
+
+
+来源：白底正视角色25人 · 24
+
+原始生成提示词：
+Adult woman with long loose ash-blonde hair and warm brown eyes, no headwear. Tailored ivory pinstripe blazer and matching high-waist slit skirt, black lace bustier, layered gold sunburst pendant, black leather gloves, sheer charcoal tights, pointed black patent heels. White background, fine crisp anime linework. Use the original frontal image for face, loose hairstyle and rendering, and the outfit reference for long-legged proportions and styling. One front full-length view.
+
+生成依据：
+imports/frontal-portraits25-20261205/24-ivory-pinstripe/sources.json
