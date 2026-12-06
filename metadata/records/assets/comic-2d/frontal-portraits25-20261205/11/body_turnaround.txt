@@ -1,21 +1,23 @@
 ﻿麦金薄刘海与长耳坠 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：2250 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Honey flaxen silky long hair with delicate brow-length fringe, muted gray eyes, long delicate earrings, dark teal neckline. Fine soft webtoon lines and original muted palette. dark teal A-line midi skirt and pearl-grey flats.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Generate a pristine high-resolution character turnaround model sheet for a character library. Image 1 is the FINAL APPROVED full-length design, body template and outfit. Image 2 is the exact frontal face/quality anchor only. Wide white canvas, preferably 3072x2048 if supported. One row, three same-size fully framed head-to-sole orthographic figures, at strictly front / strict 90° left facing profile / straight 180° back with no face visible. Tight outer margins; maximize figure height and native detail of the adult woman's eyes, fine upper lashes, iris outlines with small highlights, delicate nose/lips, wheat-blond hair and thin layered bangs; preserve original soft coloring while drawing pin-sharp fine lines at full resolution, absolutely no blur. Match approved image 1 crown-to-chin ratio (~7.8 heads), neck, shoulders, waist, hips, slim legs and ankle lengths exactly. Neutral model-sheet standing arms slightly separated, feet level. Match the exact claret laced waist vest with notched lapels, angular layered basque, off-shoulder ivory blouse with big turned cuffs, below-knee burgundy satin fitted skirt with small laced right front-side slit and gold cord ends, multi-strand pearl and gold necklaces, delicate long gold earrings, knee-high smoke stockings and buckled claret ankle strap pointed heels. Lacing and layered long necklaces are on the front, show consistent construction of back. Pure white background, no captions, absolutely no text or extra inset portraits. Sharp facial and garment detail in all three coherent views.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+正面使用已确认的整身图；侧面和背面分别按正面、三视草图及面部母版生成。三幅按原生尺寸并排，只裁去左右白边。
 
 
 来源：白底正视角色25人 · 11
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Honey flaxen silky long hair with delicate brow-length fringe, muted gray eyes, long delicate earrings, dark teal neckline. Fine soft webtoon lines and original muted palette. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Draw ONLY the exact MIDDLE full body of turnaround reference 2 at high native resolution; perfectly strict 90-degree LEFT facing profile, one eye, one side of nose, both feet point left. Exact same model as ref1, with precise face quality of ref3, same rim of eyelashes, ear drops, coat folds and waist peplum as REFERENCES; match exact wine-red skirt position and hem at knees. Upright posture and foot-to-head ratio align with original full-length figure. Empty relaxed hands, please show complete hair and soles. Single full page tall vertical full-length illustration on pure white nontransparent background, plenty of horizontal margin, only a very narrow margin over crown and under shoe sole, fill the frame vertically. Preserve fine sharp native drawing details; no captions, no text, no extra panels. Ref3 is facial identity only. No change to dress.
+
+Draw ONLY the exact RIGHT full body of turnaround reference 2, at high native resolution; pure strict rear facing 180-degree view, see back of head with complete long wheat-blonde wavy hair, off-shoulder ivory sleeves, wine corset, burgundy below-knee satin pencil skirt hem, smoke knee socks, rear ankle straps, heels BOTH pointing away; not a single part of face visible. Exact body, hem, widths and proportions from ref1, match back structures of ref2. Upright balanced relaxed posture, left and right aligned. Single full page tall vertical full-length illustration on pure white nontransparent background, plenty of horizontal margin, only a very narrow margin over crown and under shoe sole, fill the frame vertically. Preserve fine sharp native drawing details; no captions, no text, no extra panels. Ref3 is facial identity only. No change to dress.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/11-body_turnaround.json
