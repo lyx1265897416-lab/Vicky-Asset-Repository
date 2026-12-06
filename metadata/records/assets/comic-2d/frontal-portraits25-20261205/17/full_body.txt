@@ -1,21 +1,21 @@
 ﻿暖金长卷与黑色细肩带 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：1726-12-05
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：1726-12-05
 
 文生图提示词：
-Full softly waved vanilla blond hair, long lashes, warm muted eyes and golden skin, simple black sleeveless neckline; preserve the warm flat illustrative style under clean white backdrop. black sleeveless midi dress and black slender-heeled sandals.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black sleeveless midi dress and black slender-heeled sandals. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Generate one new crisp white-background full-length character fashion illustration. Reference 1 is the exact identity and art direction: same adult woman, rich warm golden tan complexion (important), deep honey-brown almond eyes and defined liner, bold brows, sculpted full lips, center-parted long voluminous pale honey-blonde waves, original facial structure, clean precise polished lines and shading as sharp as her front portrait. Reference 2 supplies wardrobe, proportions and silhouette: elegantly elongated neck, gently sloped shoulders, graceful hands, balanced head size, tall slim figure, poised aristocratic posture. Dress the first character in the second image's pearl-trimmed broad black asymmetric sloping brim hat with black ribbon, silvery ivory satin spaghetti-strap sweetheart bodice and long bias-draped wrap skirt with an elegant slit, a white and black crisscross laced waist detail, black fringed wrap with occasional slim white hanging floral motifs looped around elbows, white satin gloves, broad beaded choker with a large oval jewel and layered black pearl chains. Hat angle leaves both eyes clearly visible. Arms arranged naturally at the waist and side, fingers gently relaxed and visibly EMPTY: no cane, wand, cigarette, cigarette holder, bag, or anything held or pinched. Head mostly frontal to show her recognizably original face. Both feet and entire hat visible with a little white margin, complete the unseen lower skirt and shoes with subtle formal heels. One person only, clean empty white studio background, no text or graphic overlay.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+正面采用已确认的重新生成原图，侧背视图按该图生成并等比排列。
 
 
 来源：白底正视角色25人 · 17
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Full softly waved vanilla blond hair, long lashes, warm muted eyes and golden skin, simple black sleeveless neckline; preserve the warm flat illustrative style under clean white backdrop. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black sleeveless midi dress and black slender-heeled sandals. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Generate one new crisp white-background full-length character fashion illustration. Reference 1 is the exact identity and art direction: same adult woman, rich warm golden tan complexion (important), deep honey-brown almond eyes and defined liner, bold brows, sculpted full lips, center-parted long voluminous pale honey-blonde waves, original facial structure, clean precise polished lines and shading as sharp as her front portrait. Reference 2 supplies wardrobe, proportions and silhouette: elegantly elongated neck, gently sloped shoulders, graceful hands, balanced head size, tall slim figure, poised aristocratic posture. Dress the first character in the second image's pearl-trimmed broad black asymmetric sloping brim hat with black ribbon, silvery ivory satin spaghetti-strap sweetheart bodice and long bias-draped wrap skirt with an elegant slit, a white and black crisscross laced waist detail, black fringed wrap with occasional slim white hanging floral motifs looped around elbows, white satin gloves, broad beaded choker with a large oval jewel and layered black pearl chains. Hat angle leaves both eyes clearly visible. Arms arranged naturally at the waist and side, fingers gently relaxed and visibly EMPTY: no cane, wand, cigarette, cigarette holder, bag, or anything held or pinched. Head mostly frontal to show her recognizably original face. Both feet and entire hat visible with a little white margin, complete the unseen lower skirt and shoes with subtle formal heels. One person only, clean empty white studio background, no text or graphic overlay.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/17-full_body.json
