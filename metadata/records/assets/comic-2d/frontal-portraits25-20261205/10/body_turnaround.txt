@@ -1,21 +1,21 @@
-﻿冷白长发与黑颈带 · 全身三视图
+﻿冷白长发与黑颈带 · 孔雀蓝缎面礼服 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：1774 × 887
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Fine platinum hair with long airy bangs, lavender gray eyes, dark choker and black top. Keep the polished silky cool-toned webtoon rendering, bring strands to rest. long black column skirt and understated black pumps.  The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Refined white-background anime illustration of a woman with silvery white flowing hair, grey-lilac eyes, a peacock-teal satin sweetheart mermaid gown, white satin stole behind her elbows, a celestial silver hair jewel and waist chains, a teal ribbon wrapped around her left forearm. Full-length elegant silhouette, empty hands. Full-body front, left-facing profile, and rear on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的孔雀蓝礼服造型和头身比例生成。
 
-
+正背视图采用首轮三视图，侧视图采用配饰位置校正稿，按原尺寸排版。
 来源：白底正视角色25人 · 10
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Fine platinum hair with long airy bangs, lavender gray eyes, dark choker and black top. Keep the polished silky cool-toned webtoon rendering, bring strands to rest. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. The second reference is the approved full-body design. Wide horizontal production turnaround of exactly THREE equally sized full-length figures of this same character: straight front, strict 90-degree right-facing profile, exact rear. Use approved full-body image as exact anatomical proportion and costume master, including hem lengths, fit, details, shoes, colors, hairstyle. Aligned crowns and soles on a single baseline. Neutral relaxed stance, complete silhouette and ample white gutter, no caption.
+Create a polished landscape WHITE-background full-body character turnaround sheet, exactly three evenly spaced uncropped complete figures of the SAME woman wearing exactly the provided approved gown: precise front, true 90-degree side profile facing left, and straight rear (180 degrees), matching head, hip and hem baselines. Keep reference figure's small head size, gracefully long body proportions, crisp pale lilac-grey eyes, cool skin, silver-white long gently waved hair and bangs. Copy the peacock teal satin strapless sweetheart bodice, diagonal draping across hips, long sleek skirt flaring into a floor-sweeping mermaid train; reproduce identical color and satin. At neck teal bow on her anatomical RIGHT, keep silver star and crescent hair jewel on her anatomical RIGHT, multi-layer silver celestial necklace on front. Double silver hip chains with long drop on her RIGHT HIP, white satin stole hangs loosely from both elbows and across lower back; teal ribbon wound around anatomical LEFT forearm with long teal ends, jewelled upper armlet on anatomical RIGHT. Relaxed hands empty. When viewed from rear left/right details must rotate anatomically, and back of bodice clean. Compose wide enough that all three trains are visible with clear white gaps. Delicate clean detailed illustration identical to the original, detailed facial features. Pure white backdrop, no labels, no text, no poster typography, no borders. Full head and hem in every view.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/10-body_turnaround.json

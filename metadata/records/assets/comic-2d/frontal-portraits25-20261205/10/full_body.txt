@@ -1,21 +1,21 @@
-﻿冷白长发与黑颈带 · 正面全身
+﻿冷白长发与黑颈带 · 孔雀蓝缎面礼服 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-05
+生成日期：2026-12-06
 时区：America/Los_Angeles
 图像尺寸：1024 × 1536
 提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-05
+提示词整理日期：2026-12-06
 
 文生图提示词：
-Fine platinum hair with long airy bangs, lavender gray eyes, dark choker and black top. Keep the polished silky cool-toned webtoon rendering, bring strands to rest. long black column skirt and understated black pumps.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with long black column skirt and understated black pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Refined white-background anime illustration of a woman with silvery white flowing hair, grey-lilac eyes, a peacock-teal satin sweetheart mermaid gown, white satin stole behind her elbows, a celestial silver hair jewel and waist chains, a teal ribbon wrapped around her left forearm. Full-length elegant silhouette, empty hands. Frontal full body on white.
 
-正面头像锁定人物身份，全身正视图锁定全身造型。
+按本次确认的孔雀蓝礼服造型和头身比例生成。
 
 
 来源：白底正视角色25人 · 10
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Fine platinum hair with long airy bangs, lavender gray eyes, dark choker and black top. Keep the polished silky cool-toned webtoon rendering, bring strands to rest. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with long black column skirt and understated black pumps. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Create a polished full-length frontal character costume portrait of the adult woman from reference 1, dressed in the outfit from reference 2. Preserve the FIRST woman's distinctive fine oval face, cool pale complexion, slender grey-lilac almond eyes, parted silvery platinum fringe and long flowing pearly silver-white hair, lips and serene gaze. Retain the detailed delicate shading, sharp lashes and individual strands of ref 1. Match reference 2's elongated evening-fashion figure, roughly eight heads tall, slim shoulders, naturally defined neck and long lower body. Dress exactly in the lustrous deep peacock-teal strapless evening gown with sculpted sweetheart plunge bodice, fitted long waist, draped folds diagonally across hip and a long narrow mermaid skirt opening into a gently flared floor-grazing train. White satin stole wraps loosely behind elbows with generous voluminous folds and hanging tails. Fine silver double hip chain with star ornament at one hip and a long dangling chain down the side. Layered delicate silver star/moon medallion necklaces, teal ribbon choker with side bow, slender silver armlet, teal ribbon wound around one forearm with slender loose tails, delicate silver star/crescent hair jewel in platinum hair. Front-facing eye-level standing naturally with hands empty and arms relaxed in the stole, one forearm subtly bent. Single centered complete figure, gown hem, train and crown fully in shot with breathing room, tall portrait canvas, clean white background suitable for character library. No poster typography, text, signature or frame. No collage. Keep the soft silver of the heroine's hair clearly distinct from bright white satin.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/10-full_body.json
