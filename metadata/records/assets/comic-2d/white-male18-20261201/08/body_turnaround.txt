@@ -1,21 +1,21 @@
 ﻿玫粉狼尾·银耳环 · 全身三视图
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
 图像尺寸：1536 × 1024
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-05
 
 文生图提示词：
-delicate loose pink manga linework. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt. pale grey jeans and white canvas sneakers. Front, strict side profile and rear aligned full-length views.
+Generate a crisp high-resolution horizontal character turnaround sheet on white. Three evenly spaced, full-length orthographic adult male figures of exactly the approved character in the reference, in order exact front, 90 degree left-facing profile, straight back. Copy the approved head size, shoulder width and leg length; align crowns, shoulders, belt, knees, trouser hems and shoe soles. Same delicate fine-lined face with soft pink irises, parted dusty pink feathered wolf cut with long shoulder-grazing nape, small silver ear jewelry and subtle tiny beauty mark below lip. Match the approved ivory hip-length open shirt jacket, single flap pocket on anatomical right chest, spread collar, black shirt with tiny white pin dots opened at neckline, knotted subtle light grey checked neck scarf, slim dark belt with rectangular silver buckle and long hanging tip on his LEFT hip, ivory pleated full-length wide straight trousers and black leather shoes. Keep original straight standing pose, right hand in trousers pocket left naturally down, both empty. Rear jacket clean ivory with natural tailoring, collar and hem. Preserve precise eyes, hair strands, fabrics, shading and delicate original illustrated style. Pure white studio background with three separate figures, no text, borders, accessories in hands or decoration, full soles and crowns safely within frame.
 
-以本角色正面身份母版为准。
+按定稿的比例修订版保持粉发狼尾与银耳环、象牙白外套和阔腿裤、浅格纹领巾及黑底细波点衬衫。
 
 
 来源：白底男角18人 · 08
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt; delicate loose pink manga linework. Complete outfit with pale grey jeans and white canvas sneakers. A landscape triptych: three full-length figures, exact front view, strict right-facing profile, exact rear; copy second input full-body outfit and silhouette. All same scale, heads and feet aligned. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Generate a crisp high-resolution horizontal character turnaround sheet on white. Three evenly spaced, full-length orthographic adult male figures of exactly the approved character in the reference, in order exact front, 90 degree left-facing profile, straight back. Copy the approved head size, shoulder width and leg length; align crowns, shoulders, belt, knees, trouser hems and shoe soles. Same delicate fine-lined face with soft pink irises, parted dusty pink feathered wolf cut with long shoulder-grazing nape, small silver ear jewelry and subtle tiny beauty mark below lip. Match the approved ivory hip-length open shirt jacket, single flap pocket on anatomical right chest, spread collar, black shirt with tiny white pin dots opened at neckline, knotted subtle light grey checked neck scarf, slim dark belt with rectangular silver buckle and long hanging tip on his LEFT hip, ivory pleated full-length wide straight trousers and black leather shoes. Keep original straight standing pose, right hand in trousers pocket left naturally down, both empty. Rear jacket clean ivory with natural tailoring, collar and hem. Preserve precise eyes, hair strands, fabrics, shading and delicate original illustrated style. Pure white studio background with three separate figures, no text, borders, accessories in hands or decoration, full soles and crowns safely within frame.
 
 生成依据：
 imports/white-male18-20261201/receipts/08-body_turnaround.json

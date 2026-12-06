@@ -1,21 +1,21 @@
 ﻿玫粉狼尾·银耳环 · 正面全身
 生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-01
+生成日期：2026-12-05
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
-提示词类型：按成图重建的独立文生图提示词
-提示词整理日期：2026-12-01
+图像尺寸：887 × 1774
+提示词类型：原始文生图提示词
+提示词整理日期：2026-12-05
 
 文生图提示词：
-delicate loose pink manga linework. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt. pale grey jeans and white canvas sneakers. Complete tall standing frontal figure with natural long legs and matching footwear.
+Generate a new independent polished full-body front-view character master from scratch, at highest native portrait detail. Reference 1 is the official identity and facial art master. Draw exactly that adult man with dusty pink layered wolf cut, parted falling fringe, long feathered nape ending at shoulders, pale rose irises with fine dark eyelid contours, under-eye hatching, small silver hoops and cartilage piercings, tiny beauty mark below lip on viewer's right. Reproduce the super clean dark tapered drawing lines on pink hair and eyes, controlled flat colour washes and fine facial rendering from reference 1, precise thin strands, no blur or bloom. Reference 2 is the user's approved MALE anatomical template. Directly match its head scale, jaw level, shoulder span, torso, crotch and knee positions relative to total standing height. Use approximately 7.8 heads standing height: crown-to-chin 12.8% of height, shoulder breadth around 2.15 head widths, level shoulders, naturally long arms, lean adult male. Keep the 2nd ref's proportional balance and upright front-facing camera setup, even under the loose garments. Ref 3 supplies ONLY wardrobe: ivory relaxed open collared hip-length jacket with single chest flap pocket; deep open-collared black shirt with very fine white pin dots, loosely knotted pale checked neck scarf tucked into neckline; pleated ivory high rise long wide-leg trousers, thin dark belt with silver rectangular buckle and a hanging tip at his left hip, polished black leather shoes. Hands empty, one in pocket, the other naturally down. Directional delicate fabric shadows; clean plain light ivory trousers and jacket, no diagonal black colour blocking. One vertical white-background full figure, face looking straight ahead, feet about hip width, crown and soles fully visible, minimal margins, no lettering or inset portraits. Maintain an exceptionally sharply resolved face while keeping reference 2's full figure proportions.
 
-以本角色正面身份母版为准。
+按定稿的比例修订版保持粉发狼尾与银耳环、象牙白外套和阔腿裤、浅格纹领巾及黑底细波点衬衫。
 
 
 来源：白底男角18人 · 08
 
 原始生成提示词：
-Character design studio reference. Preserve this illustrated character's identity, expression, latest portrait styling, facial features, exact hair silhouette, coloring and clothing. pink shoulder-length wolf cut, pink irises, silver ear piercings, white T-shirt; delicate loose pink manga linework. Complete outfit with pale grey jeans and white canvas sneakers. One vertical full-length neutral straight-on standing portrait with arms at sides. Entire crown and feet inside frame. Well proportioned tall fashion figure with long legs, about 7.7 head lengths. Solid pure white #ffffff background. No lettering, props or decorative marks.
+Generate a new independent polished full-body front-view character master from scratch, at highest native portrait detail. Reference 1 is the official identity and facial art master. Draw exactly that adult man with dusty pink layered wolf cut, parted falling fringe, long feathered nape ending at shoulders, pale rose irises with fine dark eyelid contours, under-eye hatching, small silver hoops and cartilage piercings, tiny beauty mark below lip on viewer's right. Reproduce the super clean dark tapered drawing lines on pink hair and eyes, controlled flat colour washes and fine facial rendering from reference 1, precise thin strands, no blur or bloom. Reference 2 is the user's approved MALE anatomical template. Directly match its head scale, jaw level, shoulder span, torso, crotch and knee positions relative to total standing height. Use approximately 7.8 heads standing height: crown-to-chin 12.8% of height, shoulder breadth around 2.15 head widths, level shoulders, naturally long arms, lean adult male. Keep the 2nd ref's proportional balance and upright front-facing camera setup, even under the loose garments. Ref 3 supplies ONLY wardrobe: ivory relaxed open collared hip-length jacket with single chest flap pocket; deep open-collared black shirt with very fine white pin dots, loosely knotted pale checked neck scarf tucked into neckline; pleated ivory high rise long wide-leg trousers, thin dark belt with silver rectangular buckle and a hanging tip at his left hip, polished black leather shoes. Hands empty, one in pocket, the other naturally down. Directional delicate fabric shadows; clean plain light ivory trousers and jacket, no diagonal black colour blocking. One vertical white-background full figure, face looking straight ahead, feet about hip width, crown and soles fully visible, minimal margins, no lettering or inset portraits. Maintain an exceptionally sharply resolved face while keeping reference 2's full figure proportions.
 
 生成依据：
 imports/white-male18-20261201/receipts/08-full_body.json
