@@ -1,4 +1,4 @@
-﻿银白长波浪与黑翻领 · 正面全身
+﻿银白长波浪 · 浅灰西装与铅笔裙 · 全身正视图
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-05
 时区：America/Los_Angeles
@@ -7,7 +7,7 @@
 提示词整理日期：2026-12-05
 
 文生图提示词：
-Softly waved long silver-blond hair, center part, gray-green eyes, black lapel, warm restrained cel-shaded planes, preserve natural light color contrast. black wide-leg tailored trousers and black flats.  Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black wide-leg tailored trousers and black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Fine warm manhwa illustration of a woman with long champagne-blonde waves, a draped gray blazer, white blouse, striped neck scarf, ID lanyard, dark pencil skirt, smoky tights and black pointed heels. Empty hands at sides. Frontal full body on white.
 
 正面头像锁定人物身份，全身正视图锁定全身造型。
 
@@ -15,7 +15,7 @@ Softly waved long silver-blond hair, center part, gray-green eyes, black lapel, 
 来源：白底正视角色25人 · 09
 
 原始生成提示词：
-Use the supplied front portrait as exact identity and illustration/photography technique master. One adult woman. Softly waved long silver-blond hair, center part, gray-green eyes, black lapel, warm restrained cel-shaded planes, preserve natural light color contrast. Reproduce the particular face and original wardrobe, every distinguishing accessory, facial proportions, hair and coloring. Match reference level of fidelity. Plain pure white #ffffff background. No text, numbers, frames, props or lettering. Single vertical full-body frontal character master. Looking straight ahead, camera level, upright neutral stance facing squarely forward, feet spaced naturally, hands relaxed visible. Keep exact upper garments from reference then complete outfit with black wide-leg tailored trousers and black flats. Balanced natural adult proportions, plausible foot length. Crown and both shoe soles fully in frame with a little white margin. Detailed readable face and full hair contour.
+Generate one polished full-length straight-on character library portrait on pure white. Use image 1 for the adult woman's identity: retain her exact calm angular oval face, soft grey-hazel eyes, middle parted long champagne/ash-blonde hair in loose waves, same refined clean linework and subtle softly rendered color. Use image 2 for dress and relative shoulder, waist, hip and leg proportions: tall elegant slim figure, proportionate head, high natural waist, trim straight knee-length pencil skirt, long legs with natural knee outlines. Outfit faithful to ref 2: cool light grey tailored blazer draped cape-style over both shoulders with EMPTY sleeves falling back at the sides, so both long white cuffed shirt sleeves are visible at the front; slightly open white collared blouse over a black lace-trim camisole, blouse tucked into high-waisted deep charcoal pencil skirt, black leather belt with slim rectangular silver buckle; narrow black-and-white striped scarf tied at neck, subtle silver necklace, office ID on thin dark neck lanyard; sheer smoky charcoal tights of equal tone on both legs; black pointed-toe stiletto pumps with thin diagonal instep straps. Show the difference between empty blazer sleeves and the actual two arms wearing white shirt sleeves, avoid extra limbs. Neutral upright pose, shoulders level, feet comfortably spaced, hands naturally relaxed down at sides entirely EMPTY. Absolutely no handbag, bag, purse strap, shoulder bag or handheld object. Keep the lanyard card discreet, graphic marks only; no readable text. Front orthographic feel, medium to high detail of facial features and hair, entire crown, both shoes fully inside tall frame, original manhwa illustration clarity, no layout, no captions, no surrounding decor.
 
 生成依据：
 imports/frontal-portraits25-20261205/receipts/09-full_body.json
