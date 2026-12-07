@@ -1,8 +1,8 @@
 ﻿榛棕瞳·珍珠长卷 · 全身三视图
-生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-06
+生图模型：Nano Banana 2.1 (edit)
+生成日期：2026-12-07
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：2528 × 1696
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-06
 
@@ -14,8 +14,17 @@ Use image 1 for exact adult woman's face, hair, colors and original manhwa line/
 
 来源：黑发西装四人 · 03
 
-原始生成提示词：
-Use image 1 for exact adult woman's face, hair, colors and original manhwa line/shading style. Image 2 is her definitive full-body design. One clean wide landscape orthographic full-body turnaround sheet, three equally tall standing figures strictly FRONT, true LEFT PROFILE and directly BACK (face completely hidden). Exactly same appearance and clothes in each, complete head-to-toe, level eye lines and ground, neutral stance, relaxed empty hands. Match second attached full-length figure's outfit, proportions, shoes and hems precisely. Warm hazel brown eyes, soft oval face, very long dark espresso waves, pearl strands with red pendant, ivory blouse, deep plum-charcoal tailored jacket. High waist dark fitted midi pencil skirt with small rear walking vent, black closed-toe low pumps. Keep earrings absent and shoulders uncluttered; plain pure white background, no lettering. Render all faces crisply.
+本轮实际带参考图生成提示词
+Create a NEW full-body character turnaround sheet of the woman in image 1, in exactly the same clean high-contrast fashion manhwa ink-and-color style as image 1, on a pure white #FFFFFF background, landscape 3:2. Exactly THREE equally tall standing figures side by side: left = strict FRONT view (a copy of image 1's figure), middle = true side PROFILE facing left, right = strict BACK view with the face completely hidden by hair.
+
+All three figures must be the SAME body from image 1, with every landmark at the SAME height across the three views (draw them as if on shared horizontal guide lines): crown, chin, shoulders, waist, blazer hem at the high hip, skirt hem, ankles and soles.
+- Skirt: dark fitted pencil skirt whose hem sits JUST BELOW THE KNEES in all three views (exactly as image 1); the side and back views must NOT be longer; small walking vent at the center back.
+- Long slim legs with the lower legs clearly visible below the hem in all views.
+- Narrow natural feminine shoulders and a nipped-in waist as in image 1, about 7.5 heads tall.
+- Black closed-toe low pumps with slim low heels.
+
+Face from image 2, crisp and clear in the front and profile: soft oval face, warm hazel-brown eyes, muted rose-brown lips, long dark espresso-brown loose waves falling past the waist (covering the upper back in the back view), bare earlobes. Outfit identical in all views: deep plum-charcoal single-button blazer, ivory satin blouse, layered pearl strands with small red pendant. Arms relaxed at sides with empty hands, neutral stance. No text, labels, guide lines, logos or watermark.
 
 生成依据：
 imports/noir-suit-four-20261206/receipts/03-body_turnaround.json
+imports/noir03-proportion-20261207/receipts/03-body_turnaround-proportion.json

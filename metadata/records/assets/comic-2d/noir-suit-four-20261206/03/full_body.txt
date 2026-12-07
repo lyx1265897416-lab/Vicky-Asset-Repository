@@ -1,8 +1,8 @@
 ﻿榛棕瞳·珍珠长卷 · 正面全身
-生图模型：内置 ImageGen（版本未披露）
-生成日期：2026-12-06
+生图模型：Nano Banana 2.1 (edit)；比例底图 GPT Image 2.6
+生成日期：2026-12-07
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：1696 × 2528
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-06
 
@@ -14,8 +14,13 @@ Create a crisp white-background character library asset from the supplied approv
 
 来源：黑发西装四人 · 03
 
-原始生成提示词：
-Create a crisp white-background character library asset from the supplied approved portrait of ONE adult woman. Reproduce precisely her identity, hair cut, skin, face proportions, wardrobe and jewelry and the exact clean high contrast fashion manhwa ink rendering and colors. Bare earlobes, no earrings or ear jewelry. Warm hazel brown eyes, soft oval face, very long dark espresso waves, pearl strands with red pendant, ivory blouse, deep plum-charcoal tailored jacket. High waist dark fitted midi pencil skirt with small rear walking vent, black closed-toe low pumps. One SINGLE full-length upright front-facing head-to-toe portrait. Show crown and both soles with a little margin. Hands naturally down, feet planted. Tall natural adult proportions, natural head size, detailed readable face. White #FFFFFF empty background, no captions, marks, logos or signatures.
+本轮实际带参考图生成提示词（面部重绘步骤）
+Keep image 1 exactly as it is in body, proportions, outfit, pose and framing, and redraw ONLY the head (face and hair) so it matches image 2 precisely and is just as sharp. Image 1's head size and position stay identical.
+
+Face from image 2: soft oval face, warm hazel-brown eyes with the same eyelid shape, lashes and soft under-eye shading, same brows and small nose, muted rose-brown lips (not dark), calm gaze straight at the viewer, long dark espresso-brown loose waves with the same side strands across the forehead, bare earlobes. Crisp, clean manhwa ink line art and color identical in rendering quality to image 2: sharp eye outlines, defined irises with highlights, clean lip edges, fine individual hair strands. High resolution, no blur or softness anywhere on the face.
+
+Everything else unchanged: deep plum-charcoal tailored blazer, ivory satin blouse, layered pearl strands with small red pendant, dark fitted pencil skirt, black low pumps, pure white background. Portrait 2:3, no text or watermark.
 
 生成依据：
 imports/noir-suit-four-20261206/receipts/03-full_body.json
+imports/noir03-proportion-20261207/receipts/03-full_body-proportion.json
