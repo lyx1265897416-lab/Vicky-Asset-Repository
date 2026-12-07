@@ -1,8 +1,8 @@
 ﻿白底角色 02 · 长棕发灰褐针织 · 全身三视图 · 本轮补充
-生图模型：内置 ImageGen（具体模型版本未披露）
-生成日期：2026-11-27
+生图模型：Nano Banana 2.1 (edit)
+生成日期：2026-12-06
 时区：America/Los_Angeles
-图像尺寸：1536 × 1024
+图像尺寸：2528 × 1696
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-11-27
 
@@ -14,10 +14,15 @@ Fresh generation from original character identity and supplied outfit; standalon
 
 来源：/Users/vicky/Documents/waku内容/vicky-character-library/imports/role-completion-20260924/events/human-white-portraits-24-20260922-02--body_turnaround.json
 
-实际带参考图生成提示词
-Create a NEW photorealistic character wardrobe turnaround, exactly THREE equally tall full-length figures side by side: strict frontal view, exact 90-degree right-facing profile, strict back view. White seamless studio, level ground/crown alignment, full head and shoe soles visible, 1536x1024 native landscape. Reference1 is the corrected new fullbody: MATCH ITS TALL LONG-LEG PROPORTIONS, same waist/hip, long thighs and calves, balanced torso, skirt length, visible calves and socks. Reference2 is exact identity close-up: preserve precisely the same face, eye color/features/skin and long loose chestnut wavy hair, no face transfer from other models. Reference3 clothing original only. All three views wear identical dark espresso sleeveless V-neck ruched wrap top, thin matching neck scarf with one long thin tail, cream-white tiny dark polka-dot chiffon midi skirt with asymmetric diagonal cascading flounces, opaque lining, white ribbed scrunched frill socks, dark chocolate round-toe lace-up shoes with chunky black soles. Match reference1 actual garment colors/cuts/lengths and proportions exactly. Slim natural adult anatomy, no exaggerated height, no low hip or compressed legs. Front figure directly faces lens, head perfectly upright and eyes level, shoulders/pelvis square; arms at sides with correct empty hands, feet at equal depth. Profile anatomically correct, hair down same length in every view. Both real legs present under skirt. No bags/glasses/hair ornaments/handhelds. Clean crisp native photo detail, hair strands, fabric folds/polka dots, accurate shoes, soft neutral studio lighting, faint floor shadow. No text, labels, arrows, logos, grid or watermark. Do not create by stretching or compositing old pixels.
+本轮实际带参考图生成提示词
+Photorealistic three-view character turnaround of the woman in image 1, on pure white seamless studio background, landscape 3:2: left strict front view, middle exact right-facing 90-degree side profile, right strict back view. All three figures equally tall with crowns and soles aligned, full hair and shoe soles visible.
+
+Proportions: exactly those of image 1 — about 7.4 heads tall, the same moderate head size, slim long legs, same skirt length. Do NOT make the head larger than image 1. Face identity and crisp detail from image 2 (same eyes, winged liner, brows, nose with tiny mole, lips, chestnut center-parted long waves). Image 3 shows the old turnaround's layout and outfit back/side details only; its head is too big, ignore its proportions.
+
+Outfit in every view: espresso brown sleeveless V-neck ruched wrap top, thin matching scarf choker with a long tail down the front, cream polka-dot chiffon midi skirt with asymmetric cascading ruffles, white scrunched frilled socks, dark chocolate lace-up shoes with thick black soles. Arms relaxed at sides, empty hands, head level. Even studio light, faint floor shadow, sharp hair strands and fabric. No text, labels, watermark or props.
 
 生成依据：
 imports/brown-polka-20261127/receipts/brownpolka-body_turnaround.json
 imports/brown-polka-20261127/authorization.json
 imports/brown-polka-20261127/visual-review.json
+imports/head-regen-20261207/receipts/body_turnaround-head-regen.json
