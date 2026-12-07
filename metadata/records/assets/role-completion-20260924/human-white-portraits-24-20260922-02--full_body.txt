@@ -24,3 +24,4 @@ POSE: STRICT frontal standing fullbody, head completely upright zero lateral til
 imports/brown-polka-20261127/receipts/brownpolka-full_body.json
 imports/brown-polka-20261127/authorization.json
 imports/brown-polka-20261127/visual-review.json
+imports/head-shrink-20261206/receipts/full_body-head-shrink.json
