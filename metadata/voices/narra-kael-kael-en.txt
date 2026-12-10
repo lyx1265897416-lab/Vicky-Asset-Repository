@@ -1,0 +1,49 @@
+﻿凯尔 · Roger
+项目：Narra · 订婚夜，他闻到了我
+角色：凯尔 / Kael
+年龄设计：35岁（外表看起来不到30）
+身份用途：男主角
+音色标签：低沉、克制、很慢的男中音，带一点沙哑，从不提高音量，General American
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（订婚夜，他闻到了我 · 凯尔）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/kael.Kael.en.mp3
+试听/下载文件SHA256：92ddf38a45f7d2f8ba3d165ec1cbad534b4ab293a4e4ebc59cab92a96c1f0e2a
+原始音频（保留）：assets/voices/narra-live-20261209/narra-kael-kael-en.mp3
+原始SHA256：8f3e40067181194c09325a721e9e6feebb83111552e997a2f7f7a3c3aae037da
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.46 LUFS；真实峰值：-2.54 dBTP
+响度处理记录：metadata/voice-loudness/narra-kael-kael-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.04秒
+
+试听台词：
+You're shaking. Come here, out of the wind.
+
+声音描述：
+Low, slow, close-mic baritone with slight rasp. Short flat sentences, final word clipped and final. Emotion leaks as pauses and breath, never volume. Rarely laughs—just a breath through the nose.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "voice_name": "Roger",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "cool_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/kael.en.json

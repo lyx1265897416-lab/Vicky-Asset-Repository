@@ -1,0 +1,48 @@
+﻿日菜子 · Coco Li
+项目：Narra · 觉醒者：等级与宿敌
+角色：日菜子 / Hinako
+年龄设计：角色22岁
+身份用途：剧集角色
+音色标签：清亮甜脆的年轻女声，语调上扬
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（觉醒者：等级与宿敌 · 日菜子）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/academia.Hinako.zh.mp3
+试听/下载文件SHA256：d4c2a850b16805943505e9931e707818fe55eac42ae71b73b8a4166a7e630826
+原始音频（保留）：assets/voices/narra-live-20261209/narra-academia-hinako-zh.mp3
+原始SHA256：f90baf8a41d1f22cb61a2aa13d5978f43c0646a849bb5778114ff7cfc1ab0457
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.03 LUFS；真实峰值：-2.42 dBTP
+响度处理记录：metadata/voice-loudness/narra-academia-hinako-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.56秒
+
+试听台词：
+你的名字真好听！比等级有意思多啦，对吧对吧！
+
+声音描述：
+清亮上扬，节奏跳跃，句尾爱带“嗯！”“对吧对吧”；笑得多，比喻古怪；一紧张就不换气连说一长串，从不带刺。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "Ca5bKgudqKJzq8YRFoAz",
+  "voice_name": "Coco Li",
+  "model": "eleven-v4",
+  "acting_type": "bright_friend"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "Ca5bKgudqKJzq8YRFoAz",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/academia.zh.json

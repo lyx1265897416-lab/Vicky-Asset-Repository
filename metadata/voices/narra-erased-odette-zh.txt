@@ -1,0 +1,48 @@
+﻿Odette · Zi Yue
+项目：Narra · 被抹掉的继承人
+角色：Odette / Odette
+年龄设计：角色29岁
+身份用途：剧集角色
+音色标签：详见声音描述
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（被抹掉的继承人 · Odette）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/erased.Odette.zh.mp3
+试听/下载文件SHA256：07d703c5f652bd0f3559a42003f9c44258b92ccd2d5f9c560b6c6f99c284fc14
+原始音频（保留）：assets/voices/narra-live-20261209/narra-erased-odette-zh.mp3
+原始SHA256：e7ac848a491b688f7111bcbe330b4d9a4a46ed4aafb4ceea2fa3ad9548f370ef
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-19.28 LUFS；真实峰值：-2.35 dBTP
+响度处理记录：metadata/voice-loudness/narra-erased-odette-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.813秒
+
+试听台词：
+没人会信，一个助理能设计出整个系列。
+
+声音描述：
+快、利、带笑，句子一口气甩出来；对外甜，对你冷；被顶回去就抢话、换说法、拔高半度，越慌越快，笑声越短越尖。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "5qr5FEpvZGzmVOPBS55W",
+  "voice_name": "Zi Yue",
+  "model": "eleven-v4",
+  "acting_type": "hot_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "5qr5FEpvZGzmVOPBS55W",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/erased.zh.json

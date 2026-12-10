@@ -1,0 +1,48 @@
+﻿Pike · Martin Li
+项目：Narra · 替嫁
+角色：Pike / Pike
+年龄设计：角色63岁
+身份用途：剧集角色
+音色标签：干涩、轻柔、老派的年长男声，中景距离，礼貌得发冷
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（替嫁 · Pike）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/bride.Pike.zh.mp3
+试听/下载文件SHA256：e667700ed49b53eb5eb6b07cd55a7c78024a7cab4da3d9d144fe3f7b82f3d125
+原始音频（保留）：assets/voices/narra-live-20261209/narra-bride-pike-zh.mp3
+原始SHA256：5a2614f3fdaad5079755f04d7d7fe20c2ab67838eb5a74d1d61375f577397aa1
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-19.58 LUFS；真实峰值：-2.42 dBTP
+响度处理记录：metadata/voice-loudness/narra-bride-pike-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.493秒
+
+试听台词：
+洋甘菊，夫人。前面两位都喝。
+
+声音描述：
+干、轻、老派讲究，句子完整而短；永远不急，礼貌得发冷；不笑，最狠的话说得最柔；从不提高音量，用一声「记下了」代替发火。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "WuLq5z7nEcrhppO0ZQJw",
+  "voice_name": "Martin Li",
+  "model": "eleven-v4",
+  "acting_type": "silk_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "WuLq5z7nEcrhppO0ZQJw",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/bride.zh.json

@@ -1,0 +1,48 @@
+﻿手下 · Wilson
+项目：Narra · 午夜家规
+角色：手下 / Guard
+年龄设计：角色35岁
+身份用途：剧集角色
+音色标签：压低、紧绷的成年男声，General American
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（午夜家规 · 手下）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/dorian.Guard.zh.mp3
+试听/下载文件SHA256：bb368023093b7a80dae7c832e87eacae843ce1ca8e76c76890d50a0a1d1ef960
+原始音频（保留）：assets/voices/narra-live-20261209/narra-dorian-guard-zh.mp3
+原始SHA256：b5992e22a6db678b35202fc4d547ccbfd8de02ec0461ff2f9360211abd3a674d
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.51 LUFS；真实峰值：-2.49 dBTP
+响度处理记录：metadata/voice-loudness/narra-dorian-guard-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.36秒
+
+试听台词：
+先生，门外有人闹事，怎么处理？
+
+声音描述：
+压低、紧绷，极短，开口带敬畏的迟疑；常一个称呼就停住等示意；被打断立刻收声，没有情绪起伏。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "z1etx2H6NQWq1LH6oqJA",
+  "voice_name": "Wilson",
+  "model": "eleven-v4",
+  "acting_type": "cool_pro"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "z1etx2H6NQWq1LH6oqJA",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/dorian.zh.json

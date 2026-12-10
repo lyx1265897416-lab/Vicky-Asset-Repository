@@ -1,0 +1,49 @@
+﻿多利安 · Xin
+项目：Narra · 午夜家规
+角色：多利安 / Dorian
+年龄设计：角色28岁
+身份用途：男主角
+音色标签：低、顺、冷、慢的年轻男中音，克制，不粗不哑也不俏皮，从不提高音量，General American 口音
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（午夜家规 · 多利安）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/dorian.Dorian.zh.mp3
+试听/下载文件SHA256：c153513f0ffa4fef7bc8837dd65ed7645ad46d51494083a51b82ce3eeb1763ba
+原始音频（保留）：assets/voices/narra-live-20261209/narra-dorian-dorian-zh.mp3
+原始SHA256：8032a83d98178cdd30f6b397af32b72a2d654f2e8e06b56b5f638069285c8aed
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.61 LUFS；真实峰值：-2.34 dBTP
+响度处理记录：metadata/voice-loudness/narra-dorian-dorian-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.12秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.88秒
+
+试听台词：
+在这个家，先学会叫我的名字。
+
+声音描述：
+低、顺、慢，近讲像贴着耳朵；短句收尾干脆不容拒绝；先停顿再开口，让沉默替他施压；几乎不笑，玩味只在鼻息里一声；不悦时更轻更慢，从不提高音量。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "D9bZgM9Er0PhIxuW9Jqa",
+  "voice_name": "Xin",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "cool_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "D9bZgM9Er0PhIxuW9Jqa",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/dorian.zh.json

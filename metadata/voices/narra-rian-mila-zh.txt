@@ -1,0 +1,48 @@
+﻿米拉 · Xiaoxi
+项目：Narra · 人鱼王子的假新娘
+角色：米拉 / Mila
+年龄设计：角色24岁
+身份用途：剧集角色
+音色标签：明亮轻快、带笑意的年轻女声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（人鱼王子的假新娘 · 米拉）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/rian.Mila.zh.mp3
+试听/下载文件SHA256：e1abe218c291f521c6c2766fbe713281db59ec597b005fa225484526b895ab86
+原始音频（保留）：assets/voices/narra-live-20261209/narra-rian-mila-zh.mp3
+原始SHA256：607814ae294baa5d58c65a66ac8cc259bff1f369c94c38e95bcab6b61911cc71
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.52 LUFS；真实峰值：-2.63 dBTP
+响度处理记录：metadata/voice-loudness/narra-rian-mila-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.92秒
+
+试听台词：
+你这个笨蛋！跳下来之前能不能先想想我？
+
+声音描述：
+明亮轻快，语速偏快，边笑边说不吞字；吐槽一口气说完，句尾上扬；心疼你时突然放慢放软，话变得很直接。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "9DMBSOAnMDPiFAsz1ZGK",
+  "voice_name": "Xiaoxi",
+  "model": "eleven-v4",
+  "acting_type": "bright_friend"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "9DMBSOAnMDPiFAsz1ZGK",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/rian.zh.json

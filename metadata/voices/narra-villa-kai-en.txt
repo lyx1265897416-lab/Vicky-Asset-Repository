@@ -1,0 +1,49 @@
+﻿凯 · Charlie
+项目：Narra · 今晚十点，谁选你
+角色：凯 / Kai
+年龄设计：角色26岁
+身份用途：男主角
+音色标签：轻快、温暖、带笑的年轻男声，美式西岸腔，认真时突然放慢变低
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（今晚十点，谁选你 · 凯）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/villa.Kai.en.mp3
+试听/下载文件SHA256：b7f430ee4ef852c9c2cbd358ed891f8dc9e2e9f092e4e110caf442bc19469c21
+原始音频（保留）：assets/voices/narra-live-20261209/narra-villa-kai-en.mp3
+原始SHA256：3cb68f7d09e8629906c1ec5cefdba316de86657ddf6ed07ed889bc7cf9fcc4dd
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.87 LUFS；真实峰值：-2.47 dBTP
+响度处理记录：metadata/voice-loudness/narra-villa-kai-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.08秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.44秒
+
+试听台词：
+I'm not competing. I'm just here. With snacks.
+
+声音描述：
+Fast, warm, West Coast lilt; jokes as punctuation, laughing before the punchline. Sincerity slips out slow and low, a beat of silence, then he laughs it off.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "IKne3meq5aSn9XLyUdCD",
+  "voice_name": "Charlie",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "rogue_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "IKne3meq5aSn9XLyUdCD",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/villa.en.json

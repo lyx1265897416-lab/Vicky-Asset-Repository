@@ -1,0 +1,49 @@
+﻿阿德里安 · Will
+项目：Narra · 午夜前别摘面具
+角色：阿德里安 / Adrian
+年龄设计：角色27岁
+身份用途：男主角
+音色标签：年轻清亮、带一点懒散笑意的男中音，压低时很温柔
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（午夜前别摘面具 · 阿德里安）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/mask.Adrian.en.mp3
+试听/下载文件SHA256：7a3fbf7684782fd39153295b76dee87e25771224ea4597f01affc9fdf6046de9
+原始音频（保留）：assets/voices/narra-live-20261209/narra-mask-adrian-en.mp3
+原始SHA256：ea7eaaa9d7fe2be22a2f6799c21da156322fcefcd3a813d8a490993d10bdd956
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.3 LUFS；真实峰值：-2.35 dBTP
+响度处理记录：metadata/voice-loudness/narra-mask-adrian-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.08秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.84秒
+
+试听台词：
+I swapped your drink. The engagement's fake, but I'm not.
+
+声音描述：
+Light, lazy smile in the voice, short lines, trailing ends; teasing is quick and lilting. When serious, the grin drops—slower, lower. Threats stay flat and calm; softens instantly toward you.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "bIHbv24MWmeRgasZH58o",
+  "voice_name": "Will",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "rogue_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "bIHbv24MWmeRgasZH58o",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/mask.en.json

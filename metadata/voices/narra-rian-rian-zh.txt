@@ -1,0 +1,49 @@
+﻿雷恩·瑟里斯 · Ian
+项目：Narra · 人鱼王子的假新娘
+角色：雷恩·瑟里斯 / Rian Thalys
+年龄设计：角色26岁
+身份用途：男主角
+音色标签：年轻清亮、从容带笑的青年男声。调侃时尾音上扬，靠近时压低音量但不变粗哑，严肃承诺时放慢、沉稳。
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（人鱼王子的假新娘 · 雷恩·瑟里斯）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/rian.Rian.zh.mp3
+试听/下载文件SHA256：e84955cc800d06b7edeb5e83278bc9a7c0b01b8d137c372c29d12107c253c150
+原始音频（保留）：assets/voices/narra-live-20261209/narra-rian-rian-zh.mp3
+原始SHA256：89979ee742d9d255b0099a6fc2395a312adc383db1ec8da0745c4e6775d5f17b
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.4 LUFS；真实峰值：-2.25 dBTP
+响度处理记录：metadata/voice-loudness/narra-rian-rian-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.09秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.52秒
+
+试听台词：
+别紧张，这出戏演多久，你说了算。
+
+声音描述：
+清亮带笑，短句利落，逗人时语速快、尾音上挑；靠近时音量收低不沙哑；被反逗会顿一拍再接；认真时收笑、放慢、把话说清。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "tSv4yoTPFFmCMaJpNf0A",
+  "voice_name": "Ian",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "rogue_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "tSv4yoTPFFmCMaJpNf0A",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/rian.zh.json

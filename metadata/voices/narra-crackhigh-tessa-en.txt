@@ -1,0 +1,48 @@
+﻿泰莎 · Aria
+项目：Narra · 擂台之下
+角色：泰莎 / Tessa
+年龄设计：角色24岁
+身份用途：剧集角色
+音色标签：低沉慵懒的御姐音，带一丝气声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（擂台之下 · 泰莎）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/crackhigh.Tessa.en.mp3
+试听/下载文件SHA256：69db567246d3630451e060cbfe03d7b34819f267afc0c70e4e4e4b2fae0f175b
+原始音频（保留）：assets/voices/narra-live-20261209/narra-crackhigh-tessa-en.mp3
+原始SHA256：1c82302f05260124146f255b151d274ea3298d9a49f4dc981a946385c6604386
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.31 LUFS；真实峰值：-2.23 dBTP
+响度处理记录：metadata/voice-loudness/narra-crackhigh-tessa-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.02秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.28秒
+
+试听台词：
+New meat. You look like you can take a beating.
+
+声音描述：
+Low, slow, languid and breathy, a smile at line ends. Pressures with questions, then lets the silence sit. Never raises her voice; angrier means gentler, almost cooing.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "9BWtsMINqrJLrRacOk9x",
+  "voice_name": "Aria",
+  "model": "eleven-v4",
+  "acting_type": "silk_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "9BWtsMINqrJLrRacOk9x",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/crackhigh.en.json

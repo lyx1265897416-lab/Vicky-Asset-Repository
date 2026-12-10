@@ -1,0 +1,48 @@
+﻿社区超市店员 · Matilda
+项目：Narra · 今天不要上班，咪养你
+角色：社区超市店员 / Store Clerk
+年龄设计：角色35岁
+身份用途：剧集角色
+音色标签：成年女性，干净利落、温和自然的声音
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（今天不要上班，咪养你 · 社区超市店员）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/mii.StoreClerk.en.mp3
+试听/下载文件SHA256：baf686ac1e60766881358c7b79363d860492c733f22ffa652eba64dd7df01fc5
+原始音频（保留）：assets/voices/narra-live-20261209/narra-mii-store-clerk-en.mp3
+原始SHA256：f6ec62b8d20ba93dc923ddb3c646eb9680cb4e0ba1ec01a5ee85c9a93156df61
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.44 LUFS；真实峰值：-3.07 dBTP
+响度处理记录：metadata/voice-loudness/narra-mii-store-clerk-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.2秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.206秒
+
+试听台词：
+Well, look who came shopping all on its own again.
+
+声音描述：
+Clean, brisk, gently warm, like greeting a regular. Short words, no drawn-out endings, no fuss or baby talk. A faint smile in the voice; helping sounds routine.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "XrExE9yKIg1WjnnlVkGX",
+  "voice_name": "Matilda",
+  "model": "eleven-v4",
+  "acting_type": "cool_pro"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "XrExE9yKIg1WjnnlVkGX",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/mii.en.json

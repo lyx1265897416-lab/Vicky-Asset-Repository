@@ -1,0 +1,48 @@
+﻿Rex Calloway · Martin Li
+项目：Narra · 大明星应征了我的室友招募
+角色：Rex Calloway / Rex Calloway
+年龄设计：角色44岁
+身份用途：剧集角色
+音色标签：低沉沙哑的中年男声，带烟嗓，偶尔有快门声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（大明星应征了我的室友招募 · Rex Calloway）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/starmate.Rex.zh.mp3
+试听/下载文件SHA256：0198ad34d21d4bc92b36ee50fcfa55b3426246e9e19a98548bf9cae572fe96ca
+原始音频（保留）：assets/voices/narra-live-20261209/narra-starmate-rex-zh.mp3
+原始SHA256：976284d40f557ebed3484aa6028782d59f0009f817d7c6c00ff36a3c1902e372
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.32 LUFS；真实峰值：-2.32 dBTP
+响度处理记录：metadata/voice-loudness/narra-starmate-rex-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.02秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.28秒
+
+试听台词：
+我只是好奇，大家早晚都会知道的。
+
+声音描述：
+慢条斯理，烟嗓，像随口闲聊，真问题藏在后头轻轻带出；常笑一声缓和；被拒也不恼，只是更慢更黏，留下话头。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "WuLq5z7nEcrhppO0ZQJw",
+  "voice_name": "Martin Li",
+  "model": "eleven-v4",
+  "acting_type": "smooth_talker"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "WuLq5z7nEcrhppO0ZQJw",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/starmate.zh.json

@@ -1,0 +1,48 @@
+﻿塞巴斯蒂安 · Kevin Tu
+项目：Narra · 午夜家规
+角色：塞巴斯蒂安 / Sebastian
+年龄设计：角色27岁
+身份用途：剧集角色
+音色标签：醉醺醺、拖着嗓子的年轻美国男声，从远处传来，隔着铁门显得模糊
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（午夜家规 · 塞巴斯蒂安）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/dorian.Sebastian.zh.mp3
+试听/下载文件SHA256：187930dbff3ac7b6f4eef233d6f2548786bd1a63d65df06f8da97c8882c4dc4b
+原始音频（保留）：assets/voices/narra-live-20261209/narra-dorian-sebastian-zh.mp3
+原始SHA256：ea94114359834f377e1b560661a8951c57d2a71b4eb3956f84d5c4459cf4776f
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.09 LUFS；真实峰值：-2.65 dBTP
+响度处理记录：metadata/voice-loudness/narra-dorian-sebastian-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.01秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.96秒
+
+试听台词：
+我知道你在里面！出来见我一面！
+
+声音描述：
+醉醺醺、拖长尾音，声音隔着铁门从远处传来，忽高忽低；喊着喊着会笑一下，又突然发急拔高，句子含混断续。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "BrbEfHMQu0fyclQR7lfh",
+  "voice_name": "Kevin Tu",
+  "model": "eleven-v4",
+  "acting_type": "smooth_talker"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "BrbEfHMQu0fyclQR7lfh",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/dorian.zh.json

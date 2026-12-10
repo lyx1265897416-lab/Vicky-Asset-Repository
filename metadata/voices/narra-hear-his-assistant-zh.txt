@@ -1,0 +1,48 @@
+﻿助理 · Daniel
+项目：Narra · 离婚前，他听见我心声
+角色：助理 / His Assistant
+年龄设计：角色32岁
+身份用途：剧集角色
+音色标签：干练平稳的男声，略带电话听筒的质感
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（离婚前，他听见我心声 · 助理）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/hear.HisAssistant.zh.mp3
+试听/下载文件SHA256：67200fa1171b56cc1bb0a026edffa16be5ad7f1e0cd63f8b90bca0f235d681c2
+原始音频（保留）：assets/voices/narra-live-20261209/narra-hear-his-assistant-zh.mp3
+原始SHA256：7a8ea7f707b3a185dafd3630aeb110cd2bc14c210d18783221f1b448a79bb508
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.43 LUFS；真实峰值：-4.51 dBTP
+响度处理记录：metadata/voice-loudness/narra-hear-his-assistant-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.21秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.873秒
+
+试听台词：
+他清空了周一，没说原因。
+
+声音描述：
+干练平稳，职业口吻，一句到位。报日程利落，点破老板时只停一拍、语气不变，不追问，不带八卦，对女主礼貌有分寸。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "onwK4e9ZLuTAKqWW03F9",
+  "voice_name": "Daniel",
+  "model": "eleven-v4",
+  "acting_type": "cool_pro"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "onwK4e9ZLuTAKqWW03F9",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/hear.zh.json

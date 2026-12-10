@@ -1,0 +1,48 @@
+﻿Graham · Jin
+项目：Narra · 谁请她来的
+角色：Graham / Graham
+年龄设计：角色31岁
+身份用途：剧集角色
+音色标签：详见声音描述
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（谁请她来的 · Graham）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/invited.Graham.zh.mp3
+试听/下载文件SHA256：8a99b6f19c109179c3623567a6c8c07054e6da9f1b87a753389aae0633ec5f72
+原始音频（保留）：assets/voices/narra-live-20261209/narra-invited-graham-zh.mp3
+原始SHA256：68e98ecd48661e54be6cca620eb2e756eab902cb6ff3aa4cb6cd8dd1a0fd63e8
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.29 LUFS；真实峰值：-2.43 dBTP
+响度处理记录：metadata/voice-loudness/narra-invited-graham-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.373秒
+
+试听台词：
+五年了，你还是看不懂场合。
+
+声音描述：
+轻快、圆滑，带英式上流腔，刻薄话笑着说，句尾总挂一声轻笑。被戳中要害先干笑，再语速变快、声音发紧，道歉也像谈条件。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "vZZLclMx4wouUtKBRfZn",
+  "voice_name": "Jin",
+  "model": "eleven-v4",
+  "acting_type": "smooth_talker"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "vZZLclMx4wouUtKBRfZn",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/invited.zh.json

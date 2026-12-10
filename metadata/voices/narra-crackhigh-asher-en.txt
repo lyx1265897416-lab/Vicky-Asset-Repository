@@ -1,0 +1,48 @@
+﻿亚瑟 · Callum
+项目：Narra · 擂台之下
+角色：亚瑟 / Asher
+年龄设计：角色25岁
+身份用途：剧集角色
+音色标签：冷硬低沉的青年男声，压迫感强
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（擂台之下 · 亚瑟）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/crackhigh.Asher.en.mp3
+试听/下载文件SHA256：7498ecd5a5c5be8d66d2614c204f4b32890f0e854eee9430731679e2d6171057
+原始音频（保留）：assets/voices/narra-live-20261209/narra-crackhigh-asher-en.mp3
+原始SHA256：88ab0c07a7e04bc199b48f8f930447f5bce955f7777fb3749dca4e070cc2a424
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.66 LUFS；真实峰值：-2.24 dBTP
+响度处理记录：metadata/voice-loudness/narra-crackhigh-asher-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.48秒
+
+试听台词：
+You're not on the list. Get lost.
+
+声音描述：
+Cold, hard, low. Clipped commands, each line lands and stops. No smile, no explanation, never repeats. Silence is pressure. Contempt shown by giving no emotion at all.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+  "voice_name": "Callum",
+  "model": "eleven-v4",
+  "acting_type": "cool_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "N2lVS1w4EtoT3dr4eOWO",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/crackhigh.en.json

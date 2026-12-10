@@ -1,0 +1,49 @@
+﻿咪 · Lily
+项目：Narra · 今天不要上班，咪养你
+角色：咪 / Mii
+年龄设计：三个月大
+身份用途：女主角
+音色标签：幼猫感的奶软、认真的高音美式英文声线（动物角色），略带试探又骄傲；锁定 A 声线（seed-speech-tts-2.0 · mindy · pitch 4 · speed 0.92）。不要成年胸腔共鸣、尖叫、卡通假声，不唱歌
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（今天不要上班，咪养你 · 咪）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/mii.Mii.en.mp3
+试听/下载文件SHA256：5782f1a5ab27e800e65c391ac67231b580b5cf5aece5ea2b64349800ec0c418a
+原始音频（保留）：assets/voices/narra-live-20261209/narra-mii-mii-en.mp3
+原始SHA256：8c782b98a303e5ac78a222031043418cd16c9638b362b800f4d25c7e27d14cb2
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.4 LUFS；真实峰值：-4.0 dBTP
+响度处理记录：metadata/voice-loudness/narra-mii-mii-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.32秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.368秒
+
+试听台词：
+No work today. Mii will take care of you.
+
+声音描述：
+Soft, earnest little voice with tiny pride; short beat-by-beat lines. Slow and solemn when announcing, a pause before stubborn excuses after failing. Never shrill; shy means quieter. Yawns, purrs.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "voice_name": "Lily",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "child"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "pFZP5JQG7iQjIQuC4Bku",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/mii.en.json

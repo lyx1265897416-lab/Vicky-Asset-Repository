@@ -1,0 +1,48 @@
+﻿迈尔斯 · Will
+项目：Narra · 继承一切的猫
+角色：迈尔斯 / Miles
+年龄设计：角色28岁
+身份用途：剧集角色
+音色标签：年轻、阳光、爱笑的男声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（继承一切的猫 · 迈尔斯）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/earlgrey.Miles.zh.mp3
+试听/下载文件SHA256：e53a62c5459f0f37850e8c24328beaef49fe6d669e6bf0f302739536891113d5
+原始音频（保留）：assets/voices/narra-live-20261209/narra-earlgrey-miles-zh.mp3
+原始SHA256：c51086fb27d361d7da0b7da7272dbcb5bb414c7627edf2d52117655635a0a54e
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.43 LUFS；真实峰值：-3.83 dBTP
+响度处理记录：metadata/voice-loudness/narra-earlgrey-miles-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.64秒
+
+试听台词：
+行了，别这样。人家只是在做她的工作。
+
+声音描述：
+松弛、口语、语速偏快，常带着笑说话；打圆场时语气放软、拖长一点安抚两边；从不真生气，紧张时用一声干笑把气氛带过去。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "bIHbv24MWmeRgasZH58o",
+  "voice_name": "Will",
+  "model": "eleven-v4",
+  "acting_type": "bright_friend"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "bIHbv24MWmeRgasZH58o",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/earlgrey.zh.json

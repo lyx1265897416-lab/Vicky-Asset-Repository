@@ -1,0 +1,48 @@
+﻿埃文·米勒 · Vincent
+项目：Narra · 这次，不是演的
+角色：埃文·米勒 / Evan Miller
+年龄设计：角色28岁
+身份用途：剧集角色
+音色标签：成年男声，表面温和熟稔，遭拒后带不悦（Eleven v4 · Liam）
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（这次，不是演的 · 埃文·米勒）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/rafael.Evan.zh.mp3
+试听/下载文件SHA256：142059fc818c3233c9adb16f56e2fb503c4647285b5fb4ef78aec61494c1980c
+原始音频（保留）：assets/voices/narra-live-20261209/narra-rafael-evan-zh.mp3
+原始SHA256：d18e5f646ac18c6dd988dc2cf46f9ad5ad53e7fadc1a6a21d2461a39b52c5312
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.45 LUFS；真实峰值：-3.21 dBTP
+响度处理记录：metadata/voice-loudness/narra-rafael-evan-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.96秒
+
+试听台词：
+别这样，我们聊聊，就五分钟。
+
+声音描述：
+表面温和熟稔，热络随意像老朋友；被明确拒绝后语速变快、声音发紧，带不悦，但不威胁、不失控。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "WkcRFJo38X9XEP8kGExm",
+  "voice_name": "Vincent",
+  "model": "eleven-v4",
+  "acting_type": "smooth_talker"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "WkcRFJo38X9XEP8kGExm",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/rafael.zh.json

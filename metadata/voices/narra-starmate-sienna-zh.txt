@@ -1,0 +1,49 @@
+﻿Sienna Lark · Anna Su
+项目：Narra · 大明星应征了我的室友招募
+角色：Sienna Lark / Sienna Lark
+年龄设计：角色26岁
+身份用途：女主角
+音色标签：清亮微哑的年轻女声，咬字利落，带一点舞台上练出来的气息控制
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（大明星应征了我的室友招募 · Sienna Lark）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/starmate.Sienna.zh.mp3
+试听/下载文件SHA256：2a53fd64b1debe0eb9d6b9de0ed534f66d3ee047f6e81ec9252f17f61b8cb231
+原始音频（保留）：assets/voices/narra-live-20261209/narra-starmate-sienna-zh.mp3
+原始SHA256：0946dab7763a6843dc5c07d8b3d3c132e239adba809b543bf80736bfa9896cfb
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-22.75 LUFS；真实峰值：-4.22 dBTP
+响度处理记录：metadata/voice-loudness/narra-starmate-sienna-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.14秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.76秒
+
+试听台词：
+我要安静，要隐私，别让我重复第二遍。
+
+声音描述：
+短句利落，命令口吻，不等回答；讽刺时轻轻冷笑；被戳中先顶回去，最后一句不自觉放慢放软；累了话变少，气声多。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "r6qgCCGI7RWKXCagm158",
+  "voice_name": "Anna Su",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "hot_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "r6qgCCGI7RWKXCagm158",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/starmate.zh.json

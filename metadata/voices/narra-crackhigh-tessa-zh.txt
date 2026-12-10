@@ -1,0 +1,48 @@
+﻿泰莎 · Karo Yang
+项目：Narra · 擂台之下
+角色：泰莎 / Tessa
+年龄设计：角色24岁
+身份用途：剧集角色
+音色标签：低沉慵懒的御姐音，带一丝气声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（擂台之下 · 泰莎）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/crackhigh.Tessa.zh.mp3
+试听/下载文件SHA256：381914590531d1a31bff21324f50dd108343919e9ce2a6966fda4d2390195869
+原始音频（保留）：assets/voices/narra-live-20261209/narra-crackhigh-tessa-zh.mp3
+原始SHA256：85dcc751c89cb0ea2d8ab5681eca1aa6fcc0802d34643345d051f16e7f07834f
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.42 LUFS；真实峰值：-2.48 dBTP
+响度处理记录：metadata/voice-loudness/narra-crackhigh-tessa-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.08秒
+
+试听台词：
+新人，你看起来……很耐打的样子。
+
+声音描述：
+低、慢、慵懒带气声，句尾挂一点笑；爱用问句施压，问完留停顿等你发怵；从不提高音量，越生气越温柔，像在耳边哄。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "5mZxJZhSmJTjL7GoYfYI",
+  "voice_name": "Karo Yang",
+  "model": "eleven-v4",
+  "acting_type": "silk_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "5mZxJZhSmJTjL7GoYfYI",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/crackhigh.zh.json

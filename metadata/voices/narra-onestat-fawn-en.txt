@@ -1,0 +1,48 @@
+﻿小鹿 · Jessica
+项目：Narra · 一项属性称霸天下
+角色：小鹿 / Fawn
+年龄设计：角色22岁
+身份用途：剧集角色
+音色标签：甜润活泼的年轻女声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（一项属性称霸天下 · 小鹿）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/onestat.Fawn.en.mp3
+试听/下载文件SHA256：539f72a6b529d350e98216a4d7d81423d086d311cc48af6d016d7e01daa064e3
+原始音频（保留）：assets/voices/narra-live-20261209/narra-onestat-fawn-en.mp3
+原始SHA256：15321cbdd7dcaa4b960d4549aa76360f31c061701d6b7c13cd568024f1299096
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.9 LUFS；真实峰值：-2.84 dBTP
+响度处理记录：metadata/voice-loudness/narra-onestat-fawn-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.76秒
+
+试听台词：
+Hey, you okay? Don't be scared, stick with us!
+
+声音描述：
+Light and sweet, rising endings, little 'mm' and giggles. Laughs while smoothing over fights. When comforting, she slows down and softens. Never harsh.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "voice_name": "Jessica",
+  "model": "eleven-v4",
+  "acting_type": "bright_friend"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "cgSgspJ2msm6clMCkdW9",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/onestat.en.json

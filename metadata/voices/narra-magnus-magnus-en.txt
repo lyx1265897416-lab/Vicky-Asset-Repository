@@ -1,0 +1,49 @@
+﻿马格努斯·索恩 · Brian
+项目：Narra · 与狼为伍
+角色：马格努斯·索恩 / Magnus Thorne
+年龄设计：角色34岁
+身份用途：男主角
+音色标签：低沉的男中音，略带沙哑，胸腔共鸣明显，语速不紧不慢，像在下结论。贴近她时压低音量，但咬字清楚，不是全程耳语。
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（与狼为伍 · 马格努斯·索恩）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/magnus.Magnus.en.mp3
+试听/下载文件SHA256：2de577d3d2cb6686efcc227b849951ef0f9b93b08764dcf67efe027ef2a360ce
+原始音频（保留）：assets/voices/narra-live-20261209/narra-magnus-magnus-en.mp3
+原始SHA256：6a7086c9ebd345c0b5aa1b4e85deb11ecdb42d50ce02af9c99615a0a889451d3
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.79 LUFS；真实峰值：-2.31 dBTP
+响度处理记录：metadata/voice-loudness/narra-magnus-magnus-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.0秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.64秒
+
+试听台词：
+Don't move. Let me make sure you're real.
+
+声音描述：
+Low, gravelly, chest-deep; short declarative lines, no explanations. Drops quieter with her but stays crisp, a restrained beat after each command. Never laughs; anger shows as heavier breath and a throat-deep growl.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "voice_name": "Brian",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "cool_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "nPczCjzI2devNBz1zQrb",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/magnus.en.json

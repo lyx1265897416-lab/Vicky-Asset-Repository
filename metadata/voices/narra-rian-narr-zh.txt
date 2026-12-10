@@ -1,0 +1,48 @@
+﻿旁白 · Susan
+项目：Narra · 人鱼王子的假新娘
+角色：旁白 / Narrator
+年龄设计：旁白
+身份用途：旁白
+音色标签：旁白
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（人鱼王子的假新娘 · 旁白）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/rian.NARR.zh.mp3
+试听/下载文件SHA256：eedbaf9da2902fe44d0f12b98d9128f1d9eb3706a513a51bf98ff832aacd1704
+原始音频（保留）：assets/voices/narra-live-20261209/narra-rian-narr-zh.mp3
+原始SHA256：f00e0d3cff167ff36076a1c10baed2b21545e9887061f82cc556465ea6b2670d
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.49 LUFS；真实峰值：-2.62 dBTP
+响度处理记录：metadata/voice-loudness/narra-rian-narr-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.05秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.96秒
+
+试听台词：
+清晨的潮池忽然发光，你跟着她跳进了海里。
+
+声音描述：
+清透轻盈，像海水里的光；开场稍紧凑带悬念，夜晚放轻放慢，宫廷段落平稳有序，不渲染不煽情。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "kAIqZ7fZv234ClKXwzDx",
+  "voice_name": "Susan",
+  "model": "eleven-v4",
+  "acting_type": "narrator"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "kAIqZ7fZv234ClKXwzDx",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/rian.zh.json

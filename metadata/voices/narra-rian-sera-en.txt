@@ -1,0 +1,48 @@
+﻿赛拉 · Matilda
+项目：Narra · 人鱼王子的假新娘
+角色：赛拉 / Sera
+年龄设计：角色25岁
+身份用途：剧集角色
+音色标签：干练明亮、略带锋芒的女中音
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（人鱼王子的假新娘 · 赛拉）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/rian.Sera.en.mp3
+试听/下载文件SHA256：80a35091c34f6a524753c2d80cd7396c6bcd4c7820ecdd3bd311af6aa594ad21
+原始音频（保留）：assets/voices/narra-live-20261209/narra-rian-sera-en.mp3
+原始SHA256：a69b0e3b50ff7f6cbc65500b9e5b8bc3fd0c112326aa2a35f5179826747e6a2c
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-22.81 LUFS；真实峰值：-2.4 dBTP
+响度处理记录：metadata/voice-loudness/narra-rian-sera-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.07秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.84秒
+
+试听台词：
+I don't want the prince. I want command of the fleet.
+
+声音描述：
+Crisp, bright alto with an edge; brisk, negotiating rhythm. Lays out terms and leverage directly. Never jealous or petty; a short laugh means she's seen through you.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "XrExE9yKIg1WjnnlVkGX",
+  "voice_name": "Matilda",
+  "model": "eleven-v4",
+  "acting_type": "cool_pro"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "XrExE9yKIg1WjnnlVkGX",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/rian.en.json

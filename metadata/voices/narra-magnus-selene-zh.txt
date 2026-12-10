@@ -1,0 +1,48 @@
+﻿塞琳·阿克赖特 · Stella Gu
+项目：Narra · 与狼为伍
+角色：塞琳·阿克赖特 / Selene Arkwright
+年龄设计：角色30岁
+身份用途：剧集角色
+音色标签：低而丝滑的女中音，带着上流社会的冷意
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（与狼为伍 · 塞琳·阿克赖特）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/magnus.Selene.zh.mp3
+试听/下载文件SHA256：5ba90d2a66d2bd75c52bb2ecfd682dac518399ec5b057d2d9a0f69cdfc6309d5
+原始音频（保留）：assets/voices/narra-live-20261209/narra-magnus-selene-zh.mp3
+原始SHA256：bc153f094fa4cc63524f820683a9014d6df33dd5fc3f60ce8d4dceaed4f29e6c
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.58 LUFS；真实峰值：-2.61 dBTP
+响度处理记录：metadata/voice-loudness/narra-magnus-selene-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.04秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：3.68秒
+
+试听台词：
+一个人类？马格努斯，你在开玩笑吗。
+
+声音描述：
+低而丝滑，慢条斯理，居高临下；爱用反问，轻蔑的话说得越轻越冷；从不提高音量，被冒犯时只一声短促冷笑，然后更慢地落刀。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "BqljjWyTnrioXPCNkCd4",
+  "voice_name": "Stella Gu",
+  "model": "eleven-v4",
+  "acting_type": "silk_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "BqljjWyTnrioXPCNkCd4",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/magnus.zh.json

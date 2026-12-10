@@ -1,0 +1,48 @@
+﻿亚瑟 · Xin
+项目：Narra · 擂台之下
+角色：亚瑟 / Asher
+年龄设计：角色25岁
+身份用途：剧集角色
+音色标签：冷硬低沉的青年男声，压迫感强
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（擂台之下 · 亚瑟）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/crackhigh.Asher.zh.mp3
+试听/下载文件SHA256：1365f2d0d5605f626b18d1e4aa60fa1b21c41e3a15d50429ad8da13af2b040e7
+原始音频（保留）：assets/voices/narra-live-20261209/narra-crackhigh-asher-zh.mp3
+原始SHA256：43be713242c3d1e7cfa4b1b2e8d3b7ed537cf14c33ed37b861de30da67eeb8f1
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.47 LUFS；真实峰值：-3.72 dBTP
+响度处理记录：metadata/voice-loudness/narra-crackhigh-asher-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.02秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：2.64秒
+
+试听台词：
+排名表上没有你。滚。
+
+声音描述：
+冷硬低沉，句子极短，命令式，每句落地即止，不笑不解释不重复；停顿就是压迫；不屑时连情绪都不给，结尾一个字砸下去。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "D9bZgM9Er0PhIxuW9Jqa",
+  "voice_name": "Xin",
+  "model": "eleven-v4",
+  "acting_type": "cool_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "D9bZgM9Er0PhIxuW9Jqa",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/crackhigh.zh.json

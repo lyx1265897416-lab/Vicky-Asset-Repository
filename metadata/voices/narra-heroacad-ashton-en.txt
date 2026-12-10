@@ -1,0 +1,49 @@
+﻿阿什顿 · Chris
+项目：Narra · 地平线岛：未登记者
+角色：阿什顿 / Ashton
+年龄设计：角色25岁
+身份用途：男主角
+音色标签：低沉慵懒的年轻男声，带点鼻音和睡意
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（地平线岛：未登记者 · 阿什顿）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/heroacad.Ashton.en.mp3
+试听/下载文件SHA256：20f3bfab37a02b5b1c5adb1f02af75b292222dac1250fc406a9a879a29155709
+原始音频（保留）：assets/voices/narra-live-20261209/narra-heroacad-ashton-en.mp3
+原始SHA256：89679eaf8641c136e46d71ab07a7e953f4d0b01389952e3434a5d77f9613fcca
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-21.63 LUFS；真实峰值：-2.25 dBTP
+响度处理记录：metadata/voice-loudness/narra-heroacad-ashton-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.12秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：4.16秒
+
+试听台词：
+Huh... you're sitting here? Fine, just don't wake me up.
+
+声音描述：
+Low, sleepy drawl with trailing ends and yawns mid-sentence, often trailing off into 'fine.' Barely laughs. When it's serious, he turns suddenly fast, crisp, no pauses.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "voice_name": "Chris",
+  "model": "eleven-v4",
+  "lead_line_prefix": "[quietly]",
+  "acting_type": "rogue_lead"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "iP95p4xoKVk53GoZ742B",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/heroacad.en.json

@@ -1,0 +1,48 @@
+﻿波西娅·霍尔 · Dorothy
+项目：Narra · 公爵的附加条款
+角色：波西娅·霍尔 / Portia Hale
+年龄设计：角色24岁
+身份用途：剧集角色
+音色标签：年轻、明亮的英式女声
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（公爵的附加条款 · 波西娅·霍尔）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/fineprint.Portia.zh.mp3
+试听/下载文件SHA256：c983cd7f2f63dd872a91d576f65cc2955a77fd0c132a643b43bd8f14d6ea112b
+原始音频（保留）：assets/voices/narra-live-20261209/narra-fineprint-portia-zh.mp3
+原始SHA256：6e5de0a7815834b31dcd494124514fc7f0c0d6bf057081130f94c8b3701891c9
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-18.42 LUFS；真实峰值：-3.48 dBTP
+响度处理记录：metadata/voice-loudness/narra-fineprint-portia-zh-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.6秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：5.486秒
+
+试听台词：
+妈咪，他跑楼上来干什么呀？戒指还在他口袋里呢！
+
+声音描述：
+亮、快、带点娇，句尾上扬；一慌就抢着说、越说越快，带出哭腔。委屈时声音突然变小变软，像在等人回头看她。
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "ThT5KcBeYPX3keUQqHPh",
+  "voice_name": "Dorothy",
+  "model": "eleven-v4",
+  "acting_type": "bright_friend"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "ThT5KcBeYPX3keUQqHPh",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/fineprint.zh.json

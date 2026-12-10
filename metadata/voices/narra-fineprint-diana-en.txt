@@ -1,0 +1,48 @@
+﻿黛安娜·霍尔 · Serena
+项目：Narra · 公爵的附加条款
+角色：黛安娜·霍尔 / Diana Hale
+年龄设计：角色52岁
+身份用途：剧集角色
+音色标签：成熟女声，轻柔、冷
+模型：elevenlabs/eleven-v4（Narra 配音表统一模型）
+入库依据：Narra 正式环境线上在用的角色音色（公爵的附加条款 · 黛安娜·霍尔）；2026-12-09 用户要求把确认过的线上全部音色入库
+原始样音：https://storage.googleapis.com/narra-pv-media/quote/fineprint.Diana.en.mp3
+试听/下载文件SHA256：237ecbf4d1af6de18261d01894d756b1b863ccb950eee7373795d3197ec832cb
+原始音频（保留）：assets/voices/narra-live-20261209/narra-fineprint-diana-en.mp3
+原始SHA256：a4dd48f14c47d453d3fc14aae1e5a55cfa8fe4d99f64b0722f924908d4e6e17f
+播放规则：保留用户选定的试听文件；不再裁剪停顿或呼吸
+实测响度：-20.31 LUFS；真实峰值：-2.31 dBTP
+响度处理记录：metadata/voice-loudness/narra-fineprint-diana-en-approved.json
+去除开头等待：0秒；处理后有效声音起点：0.17秒
+缩短过长静音：0处；去除结尾空白：0秒；总计去除：0秒
+当前试听时长：5.407秒
+
+试听台词：
+Darling. Sign anything tonight and you never set foot in this house again.
+
+声音描述：
+Light, soft, unfailingly polite, like pouring tea for guests. The crueller the line, the gentler; she drops half a tone. Never shouts; pauses a beat, sometimes a faint laugh.
+
+自动台词检查：
+见来源记录
+
+
+已有生成参数：
+{
+  "voice_id": "pMsXgVXv3BLzUgSXRplE",
+  "voice_name": "Serena",
+  "model": "eleven-v4",
+  "acting_type": "silk_villain"
+}
+
+原始音频保留。试听与下载保留已确认试听版本的原字节、完整停顿与呼吸。现成音色请使用相同模型版本与预设 ID 复用。
+商用许可与复用信息：
+{
+  "preset_id": "pMsXgVXv3BLzUgSXRplE",
+  "provider": "ElevenLabs",
+  "reuse_note": "复用时用同一 ElevenLabs voice_id + eleven-v4；Narra 中文实时集另用 OmniVoice 以这个声音的参考克隆（表演可变、音色不变）。",
+  "quality_note": "试听是 App 介绍页这个角色的一句话试听（线上同一文件），不是整集对白。"
+}
+确认记录：imports/narra-voices-20261209/approval-evidence.json
+imports/narra-voices-20261209/source-records/voices.prod.json
+imports/narra-voices-20261209/source-records/series/fineprint.en.json
