@@ -7,13 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，黑长发齐刘海，灰眼、叠戴耳钉，保留细密睫毛。炭灰V领针织衫、黑色及膝铅笔裙，黑高跟鞋。横幅全身三视图，正面、朝左正侧面、背面等高并排，脚底对齐，服装鞋履一致。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年女性，黑色齐刘海长卷发、灰瞳，精细韩漫画风。黑银包耳耳机完全遮住双耳和耳饰，黑色双条纹水手领夹克、右臂白色火焰臂章、黑颈圈、白衬衫、十字吊坠、骷髅手腰带、灰色水洗牛仔裤与黑色厚底靴。横版全身三视图，完全等高的正面、朝右纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚略微分开，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：冬日正视20人 · 08
 
 原始生成提示词：
-Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. First image definitive for outfit, proportions, silhouette and shoes, second for face. One landscape model sheet exactly THREE full-length views side by side, front, strict 90 degree profile facing left, direct back. Straight relaxed standing arms at sides. Identical tall proportions, same size and baseline, all three from crown to soles fully in frame.
+严格局部修图，只修正左边正面人物右侧的耳机穿模。观察画面右眼外眼角和耳罩之间露出一只浅色耳朵和耳钉，这是错误，完全移除这一小处露出的耳朵、耳廓、耳垂和所有耳饰，在原处画上与画面左侧相同的连续深黑色鬓发，贴着脸颊从眉尾垂落。黑银色包耳耳机两边的耳罩应完全罩住耳朵，两边均看不到耳朵或耳饰。耳罩紧贴头部，耳罩与脸之间只有深色发丝。Do not show any part of either ear. Keep headphones visible. Match the opposite side. 除此之外完全保持原图像素级布局与高清晰度、五官和细腻画风、头身比、服装、手指与鞋子、白色背景、原画幅、全身构图都不变。原图三人正侧背三视图完整保留，侧面和背面也不露出耳朵。
 
 生成依据：
-imports/portrait20-20261221/receipts/08-body_turnaround.json
+imports/sailor-headphones-20261221/receipts/3616.json
