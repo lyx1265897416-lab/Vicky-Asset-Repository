@@ -1,0 +1,19 @@
+﻿银耳圈·开领白衫 · 全身三视图
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-21
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-21
+
+文生图提示词：
+独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年男性，暖麦肤色，黑色后梳发、浓眉深茶眼、画面左侧嘴角痣，银色耳圈耳骨钉，敞领白衬衫黑西装，暖色墨线韩漫。黑色敞襟西装外套、白色开领衬衫、黑色皮带、黑西裤与黑皮鞋，保留银色耳饰。横幅全身三视图，正面、朝左正侧面、背面等高并排，脚底对齐，服装鞋履一致。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+
+以正面头像为人物依据，全身正视图为服装与比例依据。
+来源：黑发男角四人 · 03
+
+原始生成提示词：
+暖麦肤色，黑色后梳发、浓眉深茶眼、画面左侧嘴角痣，银色耳圈耳骨钉，敞领白衬衫黑西装，暖色墨线韩漫。Exact same adult man as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. First image definitive for outfit, proportions, silhouette and shoes, second for face. One landscape model sheet exactly THREE full-length views side by side, front, strict 90 degree profile facing left, direct back. Straight relaxed standing arms at sides. Identical tall proportions, same size and baseline, all three from crown to soles fully in frame.
+
+生成依据：
+imports/blackhair4-20261221/receipts/03-body_turnaround.json
