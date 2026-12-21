@@ -7,13 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年男性，暖麦肤色，黑色后梳发、浓眉深茶眼、画面左侧嘴角痣，银色耳圈耳骨钉，敞领白衬衫黑西装，暖色墨线韩漫。黑色敞襟西装外套、白色开领衬衫、黑色皮带、黑西裤与黑皮鞋，保留银色耳饰。横幅全身三视图，正面、朝左正侧面、背面等高并排，脚底对齐，服装鞋履一致。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年男性，暖麦肤色，黑色后梳发、浓眉深茶眼、画面左侧嘴角痣，银色耳圈耳骨钉，敞领白衬衫黑西装，暖色墨线韩漫。黑色敞襟西装外套、白色开领衬衫、黑色皮带、黑西裤与黑皮鞋，保留银色耳饰。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚略微分开，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：黑发男角四人 · 03
 
 原始生成提示词：
-暖麦肤色，黑色后梳发、浓眉深茶眼、画面左侧嘴角痣，银色耳圈耳骨钉，敞领白衬衫黑西装，暖色墨线韩漫。Exact same adult man as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. First image definitive for outfit, proportions, silhouette and shoes, second for face. One landscape model sheet exactly THREE full-length views side by side, front, strict 90 degree profile facing left, direct back. Straight relaxed standing arms at sides. Identical tall proportions, same size and baseline, all three from crown to soles fully in frame.
+依据图一已经定稿的单人全身正视图生成同一个成年男性的全身三视图。图二仅作脸部五官和发丝细节的高清参考。Single high-definition character model sheet, landscape 3:2, pure white. Exactly THREE separate full standing figures across one row: LEFT exact front looking directly forward, CENTER strict 90 degree side profile facing toward the left edge of the sheet, RIGHT direct BACK with no visible face. Orthographic eye-level, neutral standing, arms resting straight down, hands relaxed. Copy the FIRST reference precisely for all body measurements and the left figure. All three align at crown, chin, shoulders, waist, crotch, knees and soles, same head size, leg length, torso length, athletic build, and outfit on all views. Preserve the exact proportions from first reference, no extra elongation, no enlarged head. Complete head to toe, small clear white margins above and below, maximize figure height. Sharp detailed face, crisp hair strands, same distinctive original illustration style, colors, clothes, seams, footwear and accessories in every view. No text, lines, guides, shadows on ground, borders, props, extra faces or panels. 暖麦肤色、浓黑眉、银耳圈、嘴角痣、黑西装敞开，开领白衬衣、黑腰带黑西裤、黑皮鞋。
 
 生成依据：
-imports/blackhair4-20261221/receipts/03-body_turnaround.json
+imports/approved-bodies4-20261221/receipts/3712.json
