@@ -1,0 +1,19 @@
+﻿墨发·银耳线 · 头部六角度
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-21
+时区：America/Los_Angeles
+图像尺寸：1536 × 1024
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-21
+
+文生图提示词：
+独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，墨黑长直发、细长银耳线、灰棕眼、黑高领，极简柔和。两排三列六幅头肩像，正面、左转四十五度、左侧面、右转四十五度、右侧面、背面。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+
+以正面头像为人物依据，全身正视图为服装与比例依据。
+来源：冬日正视20人 · 07
+
+原始生成提示词：
+Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. Landscape 3 columns x 2 rows exactly SIX head and shoulder portraits. Top: front, three-quarter nose left, strict left profile. Bottom: three-quarter nose right, strict right profile, direct back. Equal head size, white margins, neutral expression.
+
+生成依据：
+imports/portrait20-20261221/receipts/07-head_angles.json

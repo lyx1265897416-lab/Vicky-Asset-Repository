@@ -1,0 +1,19 @@
+﻿黑碎发·深灰西装 · 正面全身
+生图模型：内置 ImageGen（版本未披露）
+生成日期：2026-12-21
+时区：America/Los_Angeles
+图像尺寸：1024 × 1536
+提示词类型：按成图重建的独立文生图提示词
+提示词整理日期：2026-12-21
+
+文生图提示词：
+独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年男性，小麦肤、凌乱黑短发额前几缕长发、粗眉窄眼黑西装领带，硬边平涂，去汗。深灰黑西装套装，白衬衫黑领带黑皮鞋。竖幅正面平视自然站立，双手放松，修长比例，从头顶至鞋底完整留白。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+
+以正面头像为人物依据，全身正视图为服装与比例依据。
+来源：冬日正视20人 · 14
+
+原始生成提示词：
+Exact same adult man as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. Vertical 2:3 single full-length front view, standing straight facing viewer, neutral, arms relaxed at sides, fingers natural, feet slightly apart. Tall elegant fashion proportions 7.6 heads high, long legs, small head. Entire figure from crown to shoe soles clearly within frame. 深灰黑西装套装，白衬衫黑领带黑皮鞋
+
+生成依据：
+imports/portrait20-20261221/receipts/14-full_body.json
