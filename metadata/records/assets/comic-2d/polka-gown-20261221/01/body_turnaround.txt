@@ -7,13 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-成年女性，浅灰绿眼，齐刘海与浅亚麻金色及腰披发，无头饰，细长耳坠，多圈浅色颈带，八头身，精细韩漫画风。白底黑波点细吊带束身衣、斜褶短裙与白蕾丝衬裙，左胯黑底白点薄纱蝴蝶结和环绕两胯与整个后腰的黑底白点层叠薄纱长裙摆，正前敞开，背面完整连成一片，覆盖双腿并曳地，半透明黑色过膝袜和漆皮尖头高跟鞋。背面长发自然垂于背中，双臂双手完整可见，后裙连续包覆。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
+成年女性，浅灰绿眼，齐刘海与浅亚麻金色及腰披发，无头饰，细长耳坠，多圈浅色颈带，八头身，精细韩漫画风。白底黑波点细吊带束身衣、斜褶短裙与白蕾丝衬裙，左胯黑底白点薄纱蝴蝶结和仅左侧曳地的长拖尾，后腰黑底白点短荷叶边横向连接左右两胯，下方露出白色斜裹短裙和蕾丝边，半透明黑色过膝袜和漆皮尖头高跟鞋。背面长发自然垂于背中，双臂双手完整可见，后裙连续包覆。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以此前的3724三视图为参考，保留人物比例与发型，将黑色波点纱裙在背面连成完整裙摆。
+原版三视图左侧996像素保留，右侧540像素采用新生成的背视图，短荷叶边连过后腰，单侧拖尾。
 来源：亚麻金·墨青缎裙 · 黑白波点礼裙
 
 原始生成提示词：
-Correct the black overskirt construction of this exact three-view character turnaround. Same landscape composition, three aligned full length views, pure white background, same detailed sharp manhwa rendering, proportions and facial identity. The existing back is WRONG. The black chiffon with white polka dots is a continuous wraparound overskirt with a full train, NOT a narrow strip on one hip. MOST IMPORTANT: on rightmost REAR view draw a broad unbroken BLACK white-dotted chiffon waterfall skirt spanning the ENTIRE rear from left hip to right hip, gathered all across the back waist directly under the ends of her hair, cascading all the way down over BOTH legs and heels, flaring into a wide flowing pooled hem. Rich gathered overlapping translucent ruffles, NO white back miniskirt visible, NO center gap or exposed rear legs. Connect the little ruffle at right hip into the big bow on left across the whole back. Middle profile show a wide continuous full length mass of black dotted fabric from hip around the back sweeping backward to floor. Leftmost FRONT keep the white black-dotted ruched mini wrap dress visible exactly as shown, with black dotted tulle wrapping from both hips around the back, visible BEHIND both legs through the front opening, same large bow on viewer right. Keep long blonde loose hair, bangs, bare relaxed arms and hands, no headpiece. No text, no annotations. Full figures and hems within frame, no overlap.
+Local edit of the supplied ORIGINAL 1536x1024 turnaround sheet. Preserve the image exactly outside a small region on the RIGHTMOST figure only. Left front view and middle side profile must be completely identical to the reference. Only change the back view upper hip area under the ends of the hair, x 1190 to 1390, y 365 to 500. Bridge the two disconnected pieces of black chiffon ruffle by adding a continuous SHORT gathered flounce of the same sheer black fabric with WHITE polka dots wrapping horizontally all the way across the back hips. Connect it from the small ruffle on viewer right to the big bow on viewer left as one fluid curved, pleated, layered short peplum with gently undulating edges. Keep the white black-dot miniskirt and its white lace hem clearly visible BELOW this black flounce. Only the existing single narrow tail on viewer left goes to floor. Both legs, stockings and shoes completely visible from behind exactly as original. No long fabric behind legs. No other changes. Preserve white background, alignment, original dimensions, fine linework and crisp facial features.
 
 生成依据：
-imports/polka-wrap-20261221/receipts/3724.json
+imports/polka-rear-20261221/receipts/3724.json
