@@ -2,18 +2,18 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-21
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：1086 × 1448
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，银白半束长发，画面左眼红右眼蓝紫异瞳，长金耳坠和白金衣领。白金镶边希腊式长裙与金色凉鞋。竖幅正面平视自然站立，双手放松，修长比例，从头顶至鞋底完整留白。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年女性，浅金近白中分半挽长卷发，正面画面左红右蓝异色瞳，金色流苏耳坠，浅暖白肤色，约八头身、腿型纤细，精致韩漫画风。本人右肩烟粉花瓣纱、左肩裸露，心形珠边鱼骨胸衣，斜褶在左腰以水晶花簇收束。象牙白欧根纱瀑布裙前短后长，玫瑰粉内衬、金色珠绣裙缘与曳地拖尾，镶珠金色尖头高跟鞋。单人正面全身立绘，平视镜头，肩宽自然，腰胯与膝盖比例协调，体型挺拔匀称。人物从发顶至鞋底完整入画，双臂自然垂下，双脚略微分开，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：冬日正视20人 · 03
 
 原始生成提示词：
-Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. Vertical 2:3 single full-length front view, standing straight facing viewer, neutral, arms relaxed at sides, fingers natural, feet slightly apart. Tall elegant fashion proportions 7.6 heads high, long legs, small head. Entire figure from crown to shoe soles clearly within frame. 白金镶边希腊式长裙与金色凉鞋
+从空白画布重新精绘一张最高原生分辨率的3:4竖幅高清全身正视角色正式立绘。图1仅作为精确的人体比例、服装和构图蓝本，图2作为人物身份和高清绘画品质标准。全新绘制每一笔，避免放大旧图、滤镜、柔焦和涂抹。严格复现图1现在的轮廓与各部位尺寸：发顶约在画面1%，下巴约12.7%，肩线16.5%，腰侧宝石31%，指尖50%，膝盖63%，鞋底97%。八头身，头部大小保持图1，完全保留图1纤细匀称的腿宽和腿长，膝盖自然靠拢、脚踝相邻，肩颈舒展，双臂垂下，双手空空。面部、肩颈、双臂、双手和腿脚都保持同样的浅暖象牙白底色与柔和立体光影。图2精美细腻的韩漫线稿，清晰精确重绘同一成年女性的脸：平静直视，画面左眼红宝石色、右眼蓝紫色，清晰瞳孔和高光、根根可辨的睫毛、精细的眉眼与淡粉唇，清晰金色长耳坠。浅香槟金中分半挽及腰波浪长发，鬓边透亮碎发，细如发丝的边线。严格复现图1整套礼裙：画面左侧烟粉色花瓣纱斜肩，右肩裸露，心形珠边、细褶鱼骨胸衣、右腰放射水晶花簇和垂珠，前短后长的象牙粉欧根纱瀑布荷叶裙，翻卷的玫瑰粉内衬、纱边细密金珠刺绣，精致金色尖头高跟鞋。全身均匀清晰，线条锐利干净但不生硬，薄纱纹理和珠饰刻画分明。纯白无字背景，正面平视，整个人从发顶到鞋底和两侧曳地裙摆完整入画，只画一人，不插入头像特写。
 
 生成依据：
-imports/portrait20-20261221/receipts/03-full_body.json
+imports/rose-gold-20261221/receipts/3591.json
