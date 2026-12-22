@@ -7,13 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，奶油金八字刘海长发、蓝灰眼、珍珠耳坠与蓝黑叠穿。蓝色背带中长裙，黑长袖，黑色玛丽珍鞋。竖幅正面平视自然站立，双手放松，修长比例，从头顶至鞋底完整留白。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年女性，浅蓝瞳，奶金色八字刘海与颈后低盘发，无头饰，珍珠耳坠、双层钻石项链，约八头半，精致韩漫画风。香槟金缎面一字领鱼尾礼裙，胸前立体扭结缎带在本人右上臂处更宽，竖向鱼骨束身衣，裹臀斜褶收向左胯，膝下展开宽阔曳地裙摆，象牙白过肘手套。单人正面全身立绘，平视镜头，肩宽自然，腰胯与膝盖比例协调，体型挺拔匀称。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：冬日正视20人 · 04
 
 原始生成提示词：
-Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. Vertical 2:3 single full-length front view, standing straight facing viewer, neutral, arms relaxed at sides, fingers natural, feet slightly apart. Tall elegant fashion proportions 7.6 heads high, long legs, small head. Entire figure from crown to shoe soles clearly within frame. 蓝色背带中长裙，黑长袖，黑色玛丽珍鞋
+生成一张高清竖幅单人全身正视立绘。图1是唯一人物身份与绘画风格参考，图2是礼服、发髻和身体比例参考，彻底去掉头饰。准确保留图1成年女性清冷精致的韩漫五官、浅蓝色眼睛、柔和的淡粉唇、浅香槟金发色、轻盈中分八字刘海和珍珠耳坠。长发整齐挽成复古的低位发髻，保留修饰脸颊的少量细发。头顶干净，只出现自然头发，禁止任何花冠、花朵、发饰、帽子或头纱。纯正面平视，头正肩平，直视镜头，神情平静，双臂自然垂在身侧，戴手套的双手放松，手指清晰。参考图2高挑修长的高级时装模特比例，约八头半，小巧头部、舒展肩线、纤长颈项，修身收腰，四肢比例匀称，脸颈肩臂统一白皙肤色。完全复现图2的香槟金色光泽缎面高级晚礼服：露出双肩与锁骨，胸前一整幅结构感强的巨型立体折叠蝴蝶结式一字领，宽大不对称的折纸般缎带从胸前中心交叠扭结后向左右上臂蓬开，画面左侧蝴蝶结更大更长；束身胸衣有细致纵向裁片，腰线以下光滑裹臀，斜向垂褶收在一侧胯部，裙身收至膝部后大幅向地面自然展开，形成华丽宽阔的扇形曳地鱼尾裙摆，柔美长褶，温润浅金丝缎高光与深金阴影。双手戴象牙白色过肘长缎手套，颈部佩戴图2的精致双层钻石短项链。全图保持图1清晰精细的线稿与柔和细腻的韩漫上色。纯白背景，只画一个人，发顶和整个裙摆拖尾左右最宽处及下沿全部入画，四周留少许干净白边。没有飘散花瓣、金色弧线、文字、手持物或装饰背景。
 
 生成依据：
-imports/portrait20-20261221/receipts/04-full_body.json
+imports/champagne-20261221/receipts/3597.json

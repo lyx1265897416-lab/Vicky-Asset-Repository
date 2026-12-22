@@ -7,13 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，奶油金八字刘海长发、蓝灰眼、珍珠耳坠与蓝黑叠穿。蓝色背带中长裙，黑长袖，黑色玛丽珍鞋。横幅全身三视图，正面、朝左正侧面、背面等高并排，脚底对齐，服装鞋履一致。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年女性，浅蓝瞳，奶金色八字刘海与颈后低盘发，无头饰，珍珠耳坠、双层钻石项链，约八头半，精致韩漫画风。香槟金缎面一字领鱼尾礼裙，胸前立体扭结缎带在本人右上臂处更宽，竖向鱼骨束身衣，裹臀斜褶收向左胯，膝下展开宽阔曳地裙摆，象牙白过肘手套。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：冬日正视20人 · 04
 
 原始生成提示词：
-Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. First image definitive for outfit, proportions, silhouette and shoes, second for face. One landscape model sheet exactly THREE full-length views side by side, front, strict 90 degree profile facing left, direct back. Straight relaxed standing arms at sides. Identical tall proportions, same size and baseline, all three from crown to soles fully in frame.
+以所附已确认的全身正视定稿为唯一依据，生成高清宽幅横版角色全身三视图。纯白无字背景上横排同一位成年女性三个等高完整的全身，从左至右严格正面、鼻尖朝画面左边的90度纯侧面、严格背面。头顶、肩线、腰、膝盖与地面分别对齐，保持原图修长的八头半身、自然肩宽和腰胯比例，双臂放松垂在身侧。三幅各自完整显示发顶和宽阔铺地的长裙拖尾，裙摆间留窄白空隙，不能重叠裁切。正面与参考图完全一致，精致韩漫画风，浅蓝眼睛，白皙肤色，平静直视。浅金发色八字刘海、颈后一个优雅的低位盘发，完全无头饰，珍珠耳坠，双层钻石短项链。精确复现香槟金亮缎鱼尾礼裙，露肩，胸前一整幅立体扭结交叠的巨大折叠蝴蝶结一字领，人物本人右上臂的缎带更宽更长（正面画面左侧，背面画面右侧）。背面露肩胛，平整的收腰后中缝与两侧上臂延续的折叠缎带。竖向鱼骨束身胸衣，裹臀斜褶在本人左胯收拢，自膝下展开宽大的曳地鱼尾裙摆，侧面朝画面左，裙尾在身后向画面右铺展。裙摆完全盖住鞋。双手戴同款象牙白过肘长手套。清晰发丝，柔和光影，精细的金色缎面褶皱和珠宝。无道具、花朵、头饰、文字、分隔线。
 
 生成依据：
-imports/portrait20-20261221/receipts/04-body_turnaround.json
+imports/champagne-20261221/receipts/3598.json
