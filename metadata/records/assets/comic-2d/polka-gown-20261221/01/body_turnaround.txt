@@ -7,14 +7,13 @@
 提示词整理日期：2026-12-21
 
 文生图提示词：
-成年女性，浅灰绿眼，齐刘海与浅亚麻金色及腰披发，无头饰，细长耳坠，多圈浅色颈带，八头身，精细韩漫画风。白底黑波点细吊带束身衣、斜褶短裙与白蕾丝衬裙，左胯黑底白点薄纱蝴蝶结和单侧曳地长拖尾，半透明黑色过膝袜和漆皮尖头高跟鞋。背面长发自然垂于背中，双臂双手完整可见，后裙连续包覆。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
+成年女性，浅灰绿眼，齐刘海与浅亚麻金色及腰披发，无头饰，细长耳坠，多圈浅色颈带，八头身，精细韩漫画风。白底黑波点细吊带束身衣、斜褶短裙与白蕾丝衬裙，左胯黑底白点薄纱蝴蝶结和环绕两胯与整个后腰的黑底白点层叠薄纱长裙摆，正前敞开，背面完整连成一片，覆盖双腿并曳地，半透明黑色过膝袜和漆皮尖头高跟鞋。背面长发自然垂于背中，双臂双手完整可见，后裙连续包覆。横版全身三视图，完全等高的正面、朝左纯侧面、背面，统一头身比及服装鞋履，三人脚底对齐。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
+以此前的3724三视图为参考，保留人物比例与发型，将黑色波点纱裙在背面连成完整裙摆。
 来源：亚麻金·墨青缎裙 · 黑白波点礼裙
 
 原始生成提示词：
-根据参考正面图从头绘制一张横向高清正交全身三视图，纯白底三人等高等间距，左为纯正面，中为面朝画面左的90度纯侧面，右为完全背向镜头的背面。三人均完整发顶到鞋底，拖尾留足空间不重叠。最重要是背视图结构正确。背面必须完整看到两条手臂、两个手腕、两只手背和手指！背面人物把双臂稍微向外放松，画面左侧手臂从肩到指尖完整画在蝴蝶结前面，蝴蝶结系于左髋外侧，不能挡住手臂或代替手臂。背面是自然平整的白底黑圆点束身后片，两条细黑肩带，背中隐形拉链，后裙片为连续完整的白底黑圆点包臀裙、带轻微横褶和斜裁下摆，画面左侧稍短露一点白蕾丝，绝不把正面的胸杯、V形束腰尖角或交叉开口复制到背面。背面画面左侧髋骨外侧是大蝴蝶结，系出的黑底白圆点薄纱拖尾沿着画面左腿外侧向外垂落地面，不能遮住手或两腿，画面右侧胯部只有小片短褶饰。黑色细高跟鞋后跟可见。正面保持参考原图，正面画面右胯对应背面画面左胯、侧面靠观者的左胯，手臂都清晰可见。三人均是参考图同一位成年女性，八头身，肩腰膝水平对齐，浅亚麻金柔顺披发至腰，轻薄齐刘海、灰绿眼、耳坠，无任何头饰。浅色多圈颈带，细肩带白底黑波点鱼骨衣，白底黑波点斜褶短裙、白色蕾丝衬裙、半透明黑色过膝长袜宽黑袜口、尖头漆皮高跟鞋。精美清晰韩漫线稿细腻光影，纯白无字。
-背面修正：请精确重绘这张全身三视图的最右边背影人物的头发，修正头发朝向。最右边女性的奶茶浅亚麻金色长发必须从后脑勺沿着脊柱中央自然垂落到后腰，浓密长发垂在后背衣服外侧，遮住脊柱、肩胛骨中央和上衣后背拉链，发尾在腰线处轻微收尖。不要将头发拨到肩前，不要露出后背中央皮肤。保持双臂和双手都完整可见，双手可略向身体靠拢一些，左胯蝴蝶结和长拖尾不变。其余严格保留原三视图的布局、前两个人物、衣服、鞋子、每个人体比例、画风和精细画质。横版高清，左正面、中纯侧面、右背面都是同一位披散及腰长发的成年女性，白底三人完整无裁切，无文字。
+Correct the black overskirt construction of this exact three-view character turnaround. Same landscape composition, three aligned full length views, pure white background, same detailed sharp manhwa rendering, proportions and facial identity. The existing back is WRONG. The black chiffon with white polka dots is a continuous wraparound overskirt with a full train, NOT a narrow strip on one hip. MOST IMPORTANT: on rightmost REAR view draw a broad unbroken BLACK white-dotted chiffon waterfall skirt spanning the ENTIRE rear from left hip to right hip, gathered all across the back waist directly under the ends of her hair, cascading all the way down over BOTH legs and heels, flaring into a wide flowing pooled hem. Rich gathered overlapping translucent ruffles, NO white back miniskirt visible, NO center gap or exposed rear legs. Connect the little ruffle at right hip into the big bow on left across the whole back. Middle profile show a wide continuous full length mass of black dotted fabric from hip around the back sweeping backward to floor. Leftmost FRONT keep the white black-dotted ruched mini wrap dress visible exactly as shown, with black dotted tulle wrapping from both hips around the back, visible BEHIND both legs through the front opening, same large bow on viewer right. Keep long blonde loose hair, bangs, bare relaxed arms and hands, no headpiece. No text, no annotations. Full figures and hems within frame, no overlap.
 
 生成依据：
-imports/polka-back-20261221/receipts/3724.json
+imports/polka-wrap-20261221/receipts/3724.json
