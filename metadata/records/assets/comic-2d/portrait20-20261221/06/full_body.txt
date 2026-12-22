@@ -2,18 +2,18 @@
 生图模型：内置 ImageGen（版本未披露）
 生成日期：2026-12-21
 时区：America/Los_Angeles
-图像尺寸：1024 × 1536
+图像尺寸：941 × 1672
 提示词类型：按成图重建的独立文生图提示词
 提示词整理日期：2026-12-21
 
 文生图提示词：
-独立白底角色设定插画，精细韩漫画风，清晰勾线与分层明暗，保留发丝和服装质感。成年女性，深蓝黑波浪、额心弯发丝、灰瞳银耳环，舒展眉心。黑色背心，深蓝高腰直筒牛仔裤，黑短靴。竖幅正面平视自然站立，双手放松，修长比例，从头顶至鞋底完整留白。完整呈现发型，所有画面统一脸型、服饰和瞳色，背景纯白，无文字、边框或水印。
+成年女性，灰瞳冷白肤色，复古蓝黑短卷发，约八头半，精致韩漫画风。黑色宽檐帽斜戴，左侧低檐配蝴蝶结，水晶耳坠与左腕手链。古铜橄榄绿弧形抹胸鱼骨束衣，纵向金珠绣，酒红与深橄榄缎面鱼尾裙，前胯放射抽褶和圆底长饰片，膝下曳地拖尾，黑色漆皮尖头高跟鞋。单人正面全身立绘，平视镜头，肩宽自然，腰胯与膝盖比例协调，体型挺拔匀称。人物从发顶至鞋底完整入画，双臂自然垂下，双脚靠近，面部平静，五官清晰，纯白背景，无标注，无道具。
 
-以正面头像为人物依据，全身正视图为服装与比例依据。
+以正面头像为五官与画风依据，以已确认全身正视图为比例和服装依据。
 来源：冬日正视20人 · 06
 
 原始生成提示词：
-Exact same adult woman as reference, faithfully replicate original illustration technique, facial proportions, eye and hair colors, hairstyle and length, skin, clothing and jewelry. Pure white background, no text, borders, numbers, props, or watermarks. Entire hair visible. Vertical 2:3 single full-length front view, standing straight facing viewer, neutral, arms relaxed at sides, fingers natural, feet slightly apart. Tall elegant fashion proportions 7.6 heads high, long legs, small head. Entire figure from crown to shoe soles clearly within frame. 黑色背心，深蓝高腰直筒牛仔裤，黑短靴
+全新绘制一张高清竖版单人全身正视角色立绘。图1仅为人物身份、五官和精细韩漫画风依据，图2是发型、服装、首饰和身材比例的设计依据。保留图1成年女性清冷精致的脸、浅灰虹膜、眼尾、淡粉唇，脸部和颈肩手臂统一冷白肤色，平静闭唇正视镜头，细腻清晰的发丝线稿、柔和立体光影。身材如图2高挑修长的成年时装模特，约八头半身，小巧头部、舒展肩线、纤腰修长四肢，站直，脸和身体正对镜头，头不歪。将图1深蓝黑发改为图2造型的偏分复古大波浪短卷发，蓬松内卷至下颌和颈侧，发尾不到肩。黑色浅顶宽平檐圆礼帽大幅斜戴，从画面左高到右低，右侧一枚黑色细缎带蝴蝶结，露出双眼。小巧水晶耳坠，左腕水晶手链。准确还原图2高级定制晚礼服：无肩带、露肩锁骨，暗橄榄古铜色硬挺扇面抹胸鱼骨束衣，上缘呈不对称弧线，画面左高右低，收腰，下缘中间圆尖，密布极细竖排金属珠绣和放射状结构线。深黑樱桃酒棕色和暗橄榄绿交织的缎面鱼尾长裙，胯部正中央有圆底细长的深酒棕饰片，两侧布料朝此处密集放射抽褶，贴合臀腿，膝下散开为丝滑大波浪曳地拖尾，大幅向画面右侧铺展，绘出酒棕与深橄榄交替的长褶和丝光，裙前下缘稍露一只黑色漆皮尖头高跟鞋。双手空空，双臂自然放松垂下，手指自然舒展，绝对没有手杖、手持物、包。纯白背景，没有图2的金色椭圆线，没有任何装饰或文字。帽顶、双手、拖尾左右最远端和鞋尖完整入画，四周少量白边。
 
 生成依据：
-imports/portrait20-20261221/receipts/06-full_body.json
+imports/olive-burgundy-20261221/receipts/3603.json
